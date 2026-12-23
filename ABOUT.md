@@ -21,8 +21,8 @@ Besides my own name I have used *Voodoo Man*. Some works are registered with *Mo
 
 ## The Planets
 
-*Planeterna* in Swedish: a set with one piece for each planet. I began it before I knew Holst's *The Planets*. *Merkurius* and
-*Venus* are published, and *Saturnus* is next. [Read about the set](https://www.christopheryamba.com/posts/the-planets-on-musescore/).
+*Planeterna* in Swedish: a set with one piece for each planet. I began it before I knew Holst's *The Planets*. *Merkurius*,
+*Venus* and [Saturnus](works/1996-saturnus.md) are published. [Read about the set](https://www.christopheryamba.com/posts/the-planets-on-musescore/).
 
 ## Mathematics in the music
 

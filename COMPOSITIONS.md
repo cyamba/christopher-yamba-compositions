@@ -12,7 +12,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1995 | [Fantasi för flöjt](#1995-fantasi-for-flojt) | Flute | 5:30 |  |  |
 | 1996 | [Merkurius](#1996-merkurius) | Piano | 1:32 | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
 | 1996 | [Venus](#1996-venus) | Piano | 2:22 | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
-| 1996 | [Saturnus](#1996-saturnus) | Piano |  |  |  |
+| 1996 | [Saturnus](#1996-saturnus) | Piano | 1:24 | [YouTube](https://www.youtube.com/watch?v=tF4mwa2Cs2Q) |  |
 | 1998 | [Charon](#1998-charon) | Piano | 6:03 | [YouTube](https://www.youtube.com/watch?v=cVNLJLpzenE) |  |
 | 1998 | [Colour Etude No. 1](#1998-colour-etude-1) | Guitar |  |  |  |
 | 1998 | [Lost Caravan](#1998-lost-caravan) | MIDI orchestra | 3:39 |  |  |
@@ -332,11 +332,44 @@ and the sound is sampled instruments. The piano still plays every note of the or
 | Kind | Solo |
 | Part of | The Planets, No. 6 |
 | Written at | Kapellsberg music school, Härnösand, Sweden |
+| Length | 1:24 |
 | Bars | 58 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=tF4mwa2Cs2Q) |
 | STIM | Work number 202614086 |
 | Checked by me | not yet |
 
-Marked *vivace*. The score is being restored from the printed pages, and a recording is planned.
+### About the piece
+
+In my own words: The powerful yet energetic impression of Saturn and its characteristic rings. Energetic progressions. The piano
+piece was composed along with "The Planets" compositions, same year, 1996.
+
+### Story
+
+In 2026 the score was restored from my printed pages with help from an AI assistant. I settled the open places in the old print, the
+tempo and the sound of the piano by ear. The print says *vivace*, without a number.
+
+### What to listen for
+
+The opening is twelve figures of six notes, and each one starts on a different one of the twelve notes. The same twelve come back at
+the end.
+
+- 0:00 twelve figures climb from the lowest C of the piano almost to its top, and fall again
+- 0:15 the tune, over C
+- 0:28 the tune higher up, over A flat, then in octaves
+- 0:48 the tune over C again
+- 1:01 the figures at full strength
+- 1:13 the twelve figures again, and one low C
+
+### Arrangements
+
+The composition is mine in all of them. The orchestrations were made with an AI assistant (Claude) from my score in December 2026,
+and the sound is sampled instruments.
+
+| Version | For | Length | Listen | Score |
+|---|---|---|---|---|
+| Rings | Orchestra, as fast as the piano | 1:28 | [YouTube](https://www.youtube.com/watch?v=Uv-WS0sK_UU) | |
+| Moons | Orchestra, at two thirds of the speed | 2:13 | [YouTube](https://www.youtube.com/watch?v=TyI_orUq8s4) | |
+| Giant | Orchestra, a little slower than the piano | 1:45 | [YouTube](https://www.youtube.com/watch?v=05-8cYgqsTk) | |
 
 <a id="1998-charon"></a>
 

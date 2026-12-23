@@ -220,6 +220,11 @@
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Saturnus",
+    "url": "https://www.youtube.com/watch?v=tF4mwa2Cs2Q"
    }
   },
   {
