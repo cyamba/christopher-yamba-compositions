@@ -1,0 +1,18 @@
+# The compositions of Christopher Yamba
+
+> The public catalogue of music by the composer Christopher Yamba: piano, chamber, choir, orchestral and electronic works from 1994 until today, with links to listen. All rights reserved.
+
+- [Listening guide](https://github.com/cyamba/christopher-yamba-compositions/blob/main/LISTEN.md): where to begin, by mood and length
+- [All compositions](https://github.com/cyamba/christopher-yamba-compositions/blob/main/COMPOSITIONS.md): year, instruments, story, links
+- [Recordings](https://github.com/cyamba/christopher-yamba-compositions/blob/main/RECORDINGS.md): improvisations and playing of other composers
+- [About the composer](https://github.com/cyamba/christopher-yamba-compositions/blob/main/ABOUT.md)
+- [Perform the music or work together](https://github.com/cyamba/christopher-yamba-compositions/blob/main/WORK-WITH-ME.md)
+- [Guide for AI assistants](https://github.com/cyamba/christopher-yamba-compositions/blob/main/AGENTS.md)
+- [Catalogue as schema.org JSON-LD](https://raw.githubusercontent.com/cyamba/christopher-yamba-compositions/main/catalog.json)
+
+## Elsewhere
+
+- [Playlists](https://www.christopheryamba.com/compositions/)
+- [The study of Merkurius](https://github.com/cyamba/merkurius-mathematical-study): how one of the pieces is built
+- [YouTube](https://www.youtube.com/@ChristopherYamba)
+- [MuseScore](https://musescore.com/user/37966796)

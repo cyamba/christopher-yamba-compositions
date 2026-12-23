@@ -1,0 +1,607 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Collection",
+ "name": "Compositions by Christopher Yamba",
+ "url": "https://github.com/cyamba/christopher-yamba-compositions",
+ "creator": {
+  "@type": "Person",
+  "name": "Christopher Yamba",
+  "url": "https://www.christopheryamba.com/",
+  "sameAs": [
+   "https://www.youtube.com/@ChristopherYamba",
+   "https://www.youtube.com/@VoodooMan625",
+   "https://musescore.com/user/37966796",
+   "https://github.com/cyamba"
+  ]
+ },
+ "license": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/LICENSE",
+ "hasPart": [
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1990s-ganymedes.md",
+   "name": "Ganymedes",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano, piccolo and cello",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1994-guitar-piece.md",
+   "name": "Guitar piece (title to be found)",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Guitar",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1994"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1995-experiment-nr-1.md",
+   "name": "Experiment nr 1, för klarinett",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Clarinet",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1995"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1995-fantasi-for-flojt.md",
+   "name": "Fantasi för flöjt",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Flute",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1995"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-saturnus.md",
+   "name": "Saturnus",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-merkurius.md",
+   "name": "Merkurius",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Merkurius",
+    "url": "https://www.youtube.com/watch?v=4FjGE0QK_YU"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42342861",
+    "https://www.christopheryamba.com/posts/merkurius/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-venus.md",
+   "name": "Venus",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Venus",
+    "url": "https://www.youtube.com/watch?v=uqWlmXXAO0A"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42315264",
+    "https://www.christopheryamba.com/posts/the-planets-on-musescore/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-charon.md",
+   "name": "Charon",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1998",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Charon",
+    "url": "https://www.youtube.com/watch?v=cVNLJLpzenE"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-colour-etude-1.md",
+   "name": "Colour Etude No. 1",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Guitar",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1998"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-lost-caravan.md",
+   "name": "Lost Caravan",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For MIDI orchestra",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1998"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-never-finished.md",
+   "name": "Never Finished",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For 8-part choir",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1998"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-ron-rhodes-do.md",
+   "name": "Ron Rhodes Do",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Two Rhodes pianos",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1998"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-sleep-restless-sleep.md",
+   "name": "Sleep Restless Sleep",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For MIDI orchestra",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1998"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-tellus.md",
+   "name": "(Tell us,) Tellus",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-blue-encryption.md",
+   "name": "Blue Encryption",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Tenor saxophone",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-echo.md",
+   "name": "Echo",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Three horns in F",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-move-on.md",
+   "name": "Move On",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Band",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-nocturnal-contemplation.md",
+   "name": "Nocturnal Contemplation",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For String quartet",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-the-path.md",
+   "name": "The Path",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Band with drums, bass, electric guitar and Rhodes",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-through-the-smoke.md",
+   "name": "Through the Smoke",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano and tenor saxophone",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-twelve.md",
+   "name": "Twelve",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano or harpsichord",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-vooda.md",
+   "name": "Vooda",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Computer and MIDI saxophone quartet",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "1999"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2004-internal-war.md",
+   "name": "Internal War",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Electric guitar",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "2004",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Internal War",
+    "url": "https://www.youtube.com/watch?v=dQJsfWKTrAk"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-deja-vu-circles.md",
+   "name": "Deja Vu Circles",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "2006",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Deja Vu Circles",
+    "url": "https://www.youtube.com/watch?v=4Yy7LkvZUuA"
+   },
+   "subjectOf": [
+    "https://www.christopheryamba.com/compositions/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-external-peace.md",
+   "name": "External Peace",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Electric guitar",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "2006",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "External Peace",
+    "url": "https://www.youtube.com/watch?v=clzeMb4QDTI"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-honesty.md",
+   "name": "Honesty",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "2006",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Honesty",
+    "url": "https://www.youtube.com/watch?v=3t5OgeW2wVY"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-symphony-no-1.md",
+   "name": "Symphony No. 1 (excerpt)",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Orchestra, made on a computer",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "2006",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Symphony No. 1 (excerpt)",
+    "url": "https://www.youtube.com/watch?v=AHnYoazJGto"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-forgotten-mysteries.md",
+   "name": "Forgotten Mysteries",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For To be added",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "2007",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Forgotten Mysteries",
+    "url": "https://www.youtube.com/watch?v=6oslZeqAU2Q"
+   },
+   "subjectOf": [
+    "https://www.christopheryamba.com/compositions/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2012-upside-down-blues.md",
+   "name": "Upside Down Blues",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Upside Down Blues",
+    "url": "https://www.youtube.com/watch?v=UbRH-VUNn4M"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2020-circadian-light-cycles.md",
+   "name": "Circadian Light Cycles",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "dateCreated": "2020",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Circadian Light Cycles",
+    "url": "https://www.youtube.com/watch?v=MjcTy4WUFDA"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/the-yamba-code.md",
+   "name": "The Yamba Code",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "description": "For Piano",
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "The Yamba Code",
+    "url": "https://www.youtube.com/watch?v=oy-liQX0hzk"
+   }
+  }
+ ]
+}
