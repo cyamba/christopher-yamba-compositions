@@ -223,7 +223,7 @@ The title is Swedish for "Fantasy for flute". The handwritten manuscript is pres
 | For | Piano |
 | Kind | Solo |
 | Part of | The Planets, No. 1 |
-| Written at | Kapellsberg music school, Härnösand, Sweden |
+| Written at | Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola |
 | Length | 1:32 |
 | Bars | 51 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) |
@@ -283,7 +283,7 @@ and the sound is sampled instruments.
 | For | Piano |
 | Kind | Solo |
 | Part of | The Planets, No. 2 |
-| Written at | Kapellsberg music school, Härnösand, Sweden |
+| Written at | Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola |
 | Length | 2:22 |
 | Bars | 64 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) |
@@ -331,7 +331,7 @@ and the sound is sampled instruments. The piano still plays every note of the or
 | For | Piano |
 | Kind | Solo |
 | Part of | The Planets, No. 6 |
-| Written at | Kapellsberg music school, Härnösand, Sweden |
+| Written at | Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola |
 | Length | 1:24 |
 | Bars | 58 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=tF4mwa2Cs2Q) |

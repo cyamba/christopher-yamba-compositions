@@ -4,7 +4,7 @@ year: 1996
 instruments: Piano
 kind: Solo
 year_basis: my own account
-written_at: Kapellsberg music school, Härnösand, Sweden
+written_at: Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola
 set: The Planets, No. 2
 duration: 2:22
 bars: 64
