@@ -11,12 +11,12 @@ bars:
 listen:
 score:
 page:
-stim: not registered yet
-stim_title:
-stim_id:
+stim: registered
+stim_title: GANYMEDES
+stim_id: 202614077
 iswc:
 stim_alt:
-stim_artist:
+stim_artist: Christopher Yamba
 checked: no
 ---
 

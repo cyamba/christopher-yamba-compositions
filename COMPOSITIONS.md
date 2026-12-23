@@ -141,7 +141,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | Kind | Chamber |
 | Part of | The Planets |
 | Written at | To be added |
-| STIM | Not registered yet |
+| STIM | Work number 202614077 |
 | Checked by me | not yet |
 
 Named after one of Jupiter's moons. It belongs with *The Planets*.
@@ -333,7 +333,7 @@ and the sound is sampled instruments. The piano still plays every note of the or
 | Part of | The Planets, No. 6 |
 | Written at | Kapellsberg music school, Härnösand, Sweden |
 | Bars | 58 |
-| STIM | Not registered yet |
+| STIM | Work number 202614086 |
 | Checked by me | not yet |
 
 Marked *vivace*. The score is being restored from the printed pages, and a recording is planned.
@@ -411,7 +411,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | 8-part choir |
 | Kind | Choir |
 | Written at | To be added |
-| STIM | Not registered yet |
+| STIM | Work number 202614058 |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. It is unfinished, as the title says, and parts of it live on in *Nocturnal Contemplation*.

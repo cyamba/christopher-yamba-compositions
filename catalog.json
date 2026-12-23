@@ -30,6 +30,11 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano, piccolo and cello",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202614077"
+   },
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -203,6 +208,14 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano",
+   "alternateName": [
+    "Saturnus (The Planets No. 6)"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202614086"
+   },
    "dateCreated": "1996",
    "isPartOf": {
     "@type": "CreativeWork",
@@ -295,6 +308,11 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For 8-part choir",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202614058"
+   },
    "dateCreated": "1998"
   },
   {

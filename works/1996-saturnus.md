@@ -11,12 +11,12 @@ bars: 58
 listen:
 score:
 page:
-stim: not registered yet
-stim_title:
-stim_id:
+stim: registered
+stim_title: SATURNUS
+stim_id: 202614086
 iswc:
-stim_alt:
-stim_artist:
+stim_alt: Saturnus (The Planets No. 6)
+stim_artist: Christopher Yamba
 checked: no
 ---
 

@@ -8,7 +8,7 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 108 works
+## Registered: 111 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -53,6 +53,7 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | FORGOTTEN MYSTERIES | [Forgotten Mysteries](works/2007-forgotten-mysteries.md) | 201956111 | T-346.955.409-0 |  | Christopher Yamba |
 | FROM SYMPHONY NO. 1 | [Symphony No. 1 (excerpt)](works/2006-symphony-no-1.md) | 201956113 | T-346.956.915-7 |  | Christopher Yamba |
 | FUNKADELIC BEACHIOLOGY | [Funkadelic Beachiology](works/funkadelic-beachiology.md) | 3338059 | T-912.197.575-5 | Beachadelic Funkiology |  |
+| GANYMEDES | [Ganymedes](works/1990s-ganymedes.md) | 202614077 |  |  | Christopher Yamba |
 | GOOD NIGHTY BLUES | [Good Nighty Blues](works/good-nighty-blues.md) | 201956140 | T-346.956.917-9 |  | Christopher Yamba |
 | GOT TO | [Got To](works/got-to.md) | 201956159 | T-346.956.919-1 |  | Christopher Yamba |
 | H ADD JAZZ | [H Add Jazz](works/h-add-jazz.md) | 5984697 | T-912.279.083-4 | J-As-Z Add Adhd |  |
@@ -83,6 +84,7 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | MR KEEP TRYIN MAN | [Mr Keep Tryin Man](works/mr-keep-tryin-man.md) | 5958376 | T-912.278.132-2 |  | Modjo Sweet |
 | MULTIDIMENSIONALL GENIUS | [Multidimensionall Genius](works/multidimensionall-genius.md) | 3338298 | T-912.197.605-4 |  | Voodoo Man |
 | NEAR DEATH EXPERIENCE | [Near Death Experience](works/near-death-experience.md) | 3338310 | T-912.197.607-6 |  | Voodoo Man |
+| NEVER FINISHED | [Never Finished](works/1998-never-finished.md) | 202614058 |  |  | Christopher Yamba |
 | NO MORE INNOCENSE | [No More Innocense](works/no-more-innocense.md) | 5984733 | T-912.279.089-0 |  |  |
 | NO WHERE TO GO AGAIN | [No Where to Go Again](works/no-where-to-go-again.md) | 5958357 | T-912.278.128-6 |  |  |
 | NOTHING BUT EXISTING | [Nothing but Existing](works/nothing-but-existing.md) | 3823623 | T-912.206.632-4 |  | Voodoo Man |
@@ -101,6 +103,7 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | REBORN ONCE AGAIN II | [Reborn Once Again II](works/reborn-once-again-ii.md) | 3400770 | T-912.198.956-8 | Second Reborn Child |  |
 | RIGHT | [Right](works/right.md) | 5984702 | T-912.279.084-5 | Left Out |  |
 | RUNNING FROM THE ANGEL | [Running from the Angel](works/running-from-the-angel.md) | 5984874 | T-912.279.107-5 | Running | Voodoo Man |
+| SATURNUS | [Saturnus](works/1996-saturnus.md) | 202614086 |  | Saturnus (The Planets No. 6) | Christopher Yamba |
 | SEA OF SUNLIGHT | [Sea of Sunlight](works/sea-of-sunlight.md) | 5958380 | T-912.278.134-4 |  |  |
 | SILENT (SOLITUDE) EUPHORIA 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | 5984791 | T-912.279.098-1 | In Your Life, Silent Euphoria 2007, Solitude |  |
 | SILENT ACCIDENTS | [Silent Accidents](works/silent-accidents.md) | 3308762 | T-912.196.323-3 | Unforseen |  |
@@ -121,16 +124,13 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 15 works
+## Not registered yet: 12 works
 
 | Composition | Year | For |
 |---|---|---|
-| [Ganymedes](works/1990s-ganymedes.md) | 1990s | Piano, piccolo and cello |
 | [Guitar piece (title to be found)](works/1994-guitar-piece.md) | 1994 | Guitar |
 | [Experiment nr 1, för klarinett](works/1995-experiment-nr-1.md) | 1995 | Clarinet |
-| [Saturnus](works/1996-saturnus.md) | 1996 | Piano |
 | [Colour Etude No. 1](works/1998-colour-etude-1.md) | 1998 | Guitar |
-| [Never Finished](works/1998-never-finished.md) | 1998 | 8-part choir |
 | [Ron Rhodes Do](works/1998-ron-rhodes-do.md) | 1998 | Two Rhodes pianos |
 | [Blue Encryption](works/1999-blue-encryption.md) | 1999 | Tenor saxophone |
 | [Echo](works/1999-echo.md) | 1999 | Three horns in F |
