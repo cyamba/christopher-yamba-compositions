@@ -11,11 +11,13 @@ bars:
 listen:
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: INTERSTELLAR LOVE PATH
+stim_id: 3338288
+iswc: T-912.197.604-3
+stim_alt: The Path
+stim_artist: Voodoo Man
 checked: no
 ---
 
-Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
+At STIM, *The Path* is the alternative title of *Interstellar Love Path*. Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.

@@ -11,10 +11,12 @@ bars: 51
 listen: https://www.youtube.com/watch?v=4FjGE0QK_YU
 score: https://musescore.com/user/37966796/scores/42342861
 page: https://www.christopheryamba.com/posts/merkurius/
-stim: sent in on 2026-12-22
+stim: registered
 stim_title: MERKURIUS
-stim_id:
+stim_id: 202555080
 iswc:
+stim_alt: The Planets No 1 Merkurius
+stim_artist: Christopher Yamba
 checked: no
 ---
 

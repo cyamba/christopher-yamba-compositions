@@ -28,12 +28,38 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano, piccolo and cello",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano, piccolo and cello",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
    }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1994-epic.md",
+   "name": "Epic",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano and orchestra",
+   "alternateName": [
+    "1994",
+    "Epic - Piano Konsert Foer Orkester Och Piano"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "392908"
+   },
+   "dateCreated": "1994",
+   "iswcCode": "T-347.244.671-8"
   },
   {
    "@type": "MusicComposition",
@@ -47,8 +73,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Guitar",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Guitar",
    "dateCreated": "1994"
   },
   {
@@ -63,8 +89,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Clarinet",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Clarinet",
    "dateCreated": "1995"
   },
   {
@@ -79,29 +105,18 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
+   "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Flute",
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "dateCreated": "1995"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-saturnus.md",
-   "name": "Saturnus",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
+   "alternateName": [
+    "Fantasi Foer Foeljt - 1995"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "392926"
    },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "description": "For Piano",
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "dateCreated": "1996",
-   "isPartOf": {
-    "@type": "CreativeWork",
-    "name": "The Planets"
-   }
+   "dateCreated": "1995",
+   "iswcCode": "T-347.244.845-2"
   },
   {
    "@type": "MusicComposition",
@@ -115,8 +130,16 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "alternateName": [
+    "The Planets No 1 Merkurius"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202555080"
+   },
    "dateCreated": "1996",
    "isPartOf": {
     "@type": "CreativeWork",
@@ -144,8 +167,13 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202555068"
+   },
    "dateCreated": "1996",
    "isPartOf": {
     "@type": "CreativeWork",
@@ -163,6 +191,26 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-saturnus.md",
+   "name": "Saturnus",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   }
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-charon.md",
    "name": "Charon",
    "composer": {
@@ -173,9 +221,18 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "alternateName": [
+    "Charon"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338333"
+   },
    "dateCreated": "1998",
+   "iswcCode": "T-912.197.610-1",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -198,8 +255,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Guitar",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Guitar",
    "dateCreated": "1998"
   },
   {
@@ -214,9 +271,15 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For MIDI orchestra",
    "creditText": "© Christopher Yamba. All rights reserved.",
-   "dateCreated": "1998"
+   "description": "For MIDI orchestra",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338360"
+   },
+   "dateCreated": "1998",
+   "iswcCode": "T-912.197.616-7"
   },
   {
    "@type": "MusicComposition",
@@ -230,8 +293,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For 8-part choir",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For 8-part choir",
    "dateCreated": "1998"
   },
   {
@@ -246,8 +309,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Two Rhodes pianos",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Two Rhodes pianos",
    "dateCreated": "1998"
   },
   {
@@ -262,9 +325,15 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For MIDI orchestra",
    "creditText": "© Christopher Yamba. All rights reserved.",
-   "dateCreated": "1998"
+   "description": "For MIDI orchestra",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338319"
+   },
+   "dateCreated": "1998",
+   "iswcCode": "T-912.197.609-8"
   },
   {
    "@type": "MusicComposition",
@@ -278,9 +347,15 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
-   "dateCreated": "1999"
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958301"
+   },
+   "dateCreated": "1999",
+   "iswcCode": "T-912.278.109-3"
   },
   {
    "@type": "MusicComposition",
@@ -294,8 +369,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Tenor saxophone",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Tenor saxophone",
    "dateCreated": "1999"
   },
   {
@@ -310,8 +385,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Three horns in F",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Three horns in F",
    "dateCreated": "1999"
   },
   {
@@ -326,9 +401,15 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Band",
    "creditText": "© Christopher Yamba. All rights reserved.",
-   "dateCreated": "1999"
+   "description": "For Band",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338370"
+   },
+   "dateCreated": "1999",
+   "iswcCode": "T-002.968.159-1"
   },
   {
    "@type": "MusicComposition",
@@ -342,8 +423,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For String quartet",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For String quartet",
    "dateCreated": "1999"
   },
   {
@@ -358,9 +439,18 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Band with drums, bass, electric guitar and Rhodes",
    "creditText": "© Christopher Yamba. All rights reserved.",
-   "dateCreated": "1999"
+   "description": "For Band with drums, bass, electric guitar and Rhodes",
+   "alternateName": [
+    "The Path"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338288"
+   },
+   "dateCreated": "1999",
+   "iswcCode": "T-912.197.604-3"
   },
   {
    "@type": "MusicComposition",
@@ -374,8 +464,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano and tenor saxophone",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano and tenor saxophone",
    "dateCreated": "1999"
   },
   {
@@ -390,8 +480,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano or harpsichord",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano or harpsichord",
    "dateCreated": "1999"
   },
   {
@@ -406,8 +496,8 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Computer and MIDI saxophone quartet",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Computer and MIDI saxophone quartet",
    "dateCreated": "1999"
   },
   {
@@ -422,13 +512,232 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Electric guitar",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Electric guitar",
+   "alternateName": [
+    "Loop Mil Potest"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338397"
+   },
    "dateCreated": "2004",
+   "iswcCode": "T-001.615.792-8",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Internal War",
     "url": "https://www.youtube.com/watch?v=dQJsfWKTrAk"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-back-to-voodoo.md",
+   "name": "Back to Voodoo",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Sacrifice To Naa-Wuni"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338197"
+   },
+   "iswcCode": "T-912.197.591-5",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Voodoo IV"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-backward-path.md",
+   "name": "Backward Path",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Cosmic Circle Of Love"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338185"
+   },
+   "iswcCode": "T-912.197.589-1",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Voodoo IV"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-cosmic-love-is-invariant-under-reversion.md",
+   "name": "Cosmic Love Is Invariant Under Reversion",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Cosmic Love"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338174"
+   },
+   "iswcCode": "T-912.197.587-9",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Voodoo IV"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-intergalactic-revolutions.md",
+   "name": "Intergalactic Revolutions",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338253"
+   },
+   "iswcCode": "T-912.197.598-2",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Voodoo IV"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-rapid-eye-movement.md",
+   "name": "Rapid Eye Movement",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338244"
+   },
+   "iswcCode": "T-912.197.597-1",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Voodoo IV"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-spirits-awakening.md",
+   "name": "Spirits Awakening",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Awakening Spirits"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338206"
+   },
+   "iswcCode": "T-912.197.592-6",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Voodoo IV"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-twelvelings.md",
+   "name": "Twelvelings",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Twelvetone Invention Nr3"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338220"
+   },
+   "iswcCode": "T-912.197.594-8",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Voodoo IV"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-back-to-the-blues.md",
+   "name": "Back to the Blues",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Electric guitar",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956122"
+   },
+   "dateCreated": "2006",
+   "iswcCode": "T-346.957.318-6",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Back to the Blues",
+    "url": "https://www.youtube.com/watch?v=1vhogD133R0"
    }
   },
   {
@@ -443,9 +752,18 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "alternateName": [
+    "The Deja Vu Circles I"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3308787"
+   },
    "dateCreated": "2006",
+   "iswcCode": "T-912.196.327-7",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Deja Vu Circles",
@@ -467,9 +785,15 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Electric guitar",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Electric guitar",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956114"
+   },
    "dateCreated": "2006",
+   "iswcCode": "T-346.956.193-7",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "External Peace",
@@ -488,9 +812,15 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958338"
+   },
    "dateCreated": "2006",
+   "iswcCode": "T-912.278.122-0",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Honesty",
@@ -509,9 +839,15 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Orchestra, made on a computer",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Orchestra, made on a computer",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956113"
+   },
    "dateCreated": "2006",
+   "iswcCode": "T-346.956.915-7",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Symphony No. 1 (excerpt)",
@@ -530,9 +866,14 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For To be added",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956111"
+   },
    "dateCreated": "2007",
+   "iswcCode": "T-346.955.409-0",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Forgotten Mysteries",
@@ -541,6 +882,79 @@
    "subjectOf": [
     "https://www.christopheryamba.com/compositions/"
    ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-insomnia-2007.md",
+   "name": "Insomnia 2007",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984823"
+   },
+   "dateCreated": "2007",
+   "iswcCode": "T-912.279.104-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-silent-solitude-euphoria-2007.md",
+   "name": "Silent (Solitude) Euphoria 2007",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "In Your Life",
+    "Silent Euphoria 2007",
+    "Solitude"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984791"
+   },
+   "dateCreated": "2007",
+   "iswcCode": "T-912.279.098-1"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2012-tiredness.md",
+   "name": "Tiredness",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956129"
+   },
+   "iswcCode": "T-346.956.916-8",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Tiredness",
+    "url": "https://www.youtube.com/watch?v=kbhfrbug8fE"
+   }
   },
   {
    "@type": "MusicComposition",
@@ -554,12 +968,98 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956120"
+   },
+   "iswcCode": "T-346.959.512-4",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Upside Down Blues",
     "url": "https://www.youtube.com/watch?v=UbRH-VUNn4M"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2012-winter-day-blues-1.md",
+   "name": "Winter Day Blues 1",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956121"
+   },
+   "iswcCode": "T-346.959.514-6",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Winter Day Blues 1",
+    "url": "https://www.youtube.com/watch?v=BePTCk1cy-8"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2014-piano-improvisation-09-05.md",
+   "name": "Piano Improvisation 2014-09-05",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956136"
+   },
+   "dateCreated": "2014",
+   "iswcCode": "T-346.959.515-7",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Piano Improvisation 2014-09-05",
+    "url": "https://www.youtube.com/watch?v=5-0HQjApumk"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2014-piano-improvisation-09-09.md",
+   "name": "Piano Improvisation 2014-09-09",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956135"
+   },
+   "dateCreated": "2014",
+   "iswcCode": "T-346.957.319-7",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Piano Improvisation 2014-09-09",
+    "url": "https://www.youtube.com/watch?v=0mQkh0MqzTs"
    }
   },
   {
@@ -574,14 +1074,1488 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956119"
+   },
    "dateCreated": "2020",
+   "iswcCode": "T-346.958.863-0",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Circadian Light Cycles",
     "url": "https://www.youtube.com/watch?v=MjcTy4WUFDA"
    }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/a-dream-of-something-else.md",
+   "name": "A Dream of Something Else",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958331"
+   },
+   "iswcCode": "T-912.278.120-8"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/above-it-all.md",
+   "name": "Above It All",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Morning Dreams"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984808"
+   },
+   "iswcCode": "T-912.279.101-9"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/accepting-you.md",
+   "name": "Accepting You",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984863"
+   },
+   "iswcCode": "T-912.279.106-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/adhdaesssymphonietta-i.md",
+   "name": "Adhdaesssymphonietta I",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Symphonietta I"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3586753"
+   },
+   "iswcCode": "T-912.202.800-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/after-life.md",
+   "name": "After Life",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3308769"
+   },
+   "iswcCode": "T-912.196.324-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/asadhdasa.md",
+   "name": "Asadhdasa",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984688"
+   },
+   "iswcCode": "T-912.279.082-3"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/before-death.md",
+   "name": "Before Death",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3308777"
+   },
+   "iswcCode": "T-912.196.325-5"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/birmingham-night-walk.md",
+   "name": "Birmingham Night Walk",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956141"
+   },
+   "iswcCode": "T-346.959.516-8"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/boo-boo-blues-i.md",
+   "name": "Boo Boo Blues I",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984756"
+   },
+   "iswcCode": "T-002.969.428-7"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/boo-boo-blues-ii.md",
+   "name": "Boo Boo Blues II",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984763"
+   },
+   "iswcCode": "T-002.969.429-8"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/broken-shirt.md",
+   "name": "Broken Shirt",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956164"
+   },
+   "iswcCode": "T-346.956.195-9"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/c-child.md",
+   "name": "C-Child",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "New Kind Of Blues."
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958371"
+   },
+   "iswcCode": "T-912.278.130-0"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/cosmic-twin.md",
+   "name": "Cosmic Twin",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Twelvetone Invention Ii"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338342"
+   },
+   "iswcCode": "T-912.197.611-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/cottonfield-blues.md",
+   "name": "Cottonfield Blues",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Amazing Grace Backwards"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3821173"
+   },
+   "iswcCode": "T-912.206.530-9"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/crystal-harp-ideas.md",
+   "name": "Crystal Harp Ideas",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956149"
+   },
+   "iswcCode": "T-346.958.927-9"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/dad-adds-ha.md",
+   "name": "Dad Adds Ha",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "As Add Adhd I"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984674"
+   },
+   "iswcCode": "T-002.969.425-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/dad-had-sad.md",
+   "name": "Dad Had Sad",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "As Add Adhd Ii"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984679"
+   },
+   "iswcCode": "T-002.969.426-5"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/death-wish.md",
+   "name": "Death Wish",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984880"
+   },
+   "iswcCode": "T-912.279.108-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/distant-colors.md",
+   "name": "Distant Colors",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956161"
+   },
+   "iswcCode": "T-346.958.929-1"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/dont-forget.md",
+   "name": "Don't Forget",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958326"
+   },
+   "iswcCode": "T-912.278.118-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/drifting-draft.md",
+   "name": "Drifting Draft",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956170"
+   },
+   "iswcCode": "T-346.955.413-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/electric-guitar-fantasy.md",
+   "name": "Electric Guitar Fantasy",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984957"
+   },
+   "iswcCode": "T-912.279.116-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/end-of-the-world.md",
+   "name": "End of the World",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "End Of This World/End Of The Worlds"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3308783"
+   },
+   "iswcCode": "T-912.196.326-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/est-blues.md",
+   "name": "EST Blues",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Esbjoern Svensson Blues"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3586764"
+   },
+   "iswcCode": "T-912.202.801-7"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/eternal-morning-hymn.md",
+   "name": "Eternal Morning Hymn",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984909"
+   },
+   "iswcCode": "T-912.279.110-0"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/explore-and-collect.md",
+   "name": "Explore and Collect",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956151"
+   },
+   "iswcCode": "T-346.955.411-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/far-away-galaxy.md",
+   "name": "Far Away Galaxy",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5997959"
+   },
+   "iswcCode": "T-912.279.660-5"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/finite-universe-of-infinite-solitude.md",
+   "name": "Finite Universe of Infinite Solitude",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984891"
+   },
+   "iswcCode": "T-912.279.109-7"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/funkadelic-beachiology.md",
+   "name": "Funkadelic Beachiology",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Beachadelic Funkiology"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338059"
+   },
+   "iswcCode": "T-912.197.575-5"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/good-nighty-blues.md",
+   "name": "Good Nighty Blues",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956140"
+   },
+   "iswcCode": "T-346.956.917-9"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/got-to.md",
+   "name": "Got To",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956159"
+   },
+   "iswcCode": "T-346.956.919-1"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/h-add-jazz.md",
+   "name": "H Add Jazz",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "J-As-Z Add Adhd"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984697"
+   },
+   "iswcCode": "T-912.279.083-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/hello-and-goodbye-world.md",
+   "name": "Hello and Goodbye World",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984926"
+   },
+   "iswcCode": "T-912.279.112-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/hello-world.md",
+   "name": "Hello World",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984920"
+   },
+   "iswcCode": "T-912.279.111-1"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/hymn-of-morning-eternity.md",
+   "name": "Hymn of Morning Eternity",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984931"
+   },
+   "iswcCode": "T-912.279.113-3"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/hymn-of-morning-infinity.md",
+   "name": "Hymn of Morning Infinity",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984804"
+   },
+   "iswcCode": "T-912.279.100-8"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/in-no-sense.md",
+   "name": "In No Sense",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Inside Nonsens"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "4317080"
+   },
+   "iswcCode": "T-912.219.702-8"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/in-raindrops-of-blood.md",
+   "name": "In Raindrops of Blood",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984952"
+   },
+   "iswcCode": "T-912.279.115-5"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/inner-foundation.md",
+   "name": "Inner Foundation",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3823644"
+   },
+   "iswcCode": "T-912.206.634-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/innocence.md",
+   "name": "Innocence",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Innocence Unified"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338076"
+   },
+   "iswcCode": "T-912.197.577-7"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/intergalactic-evolution.md",
+   "name": "Intergalactic Evolution",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338264"
+   },
+   "iswcCode": "T-912.197.600-9"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/internal-war-instrumental-version.md",
+   "name": "Internal War (Instrumental Version)",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3729378"
+   },
+   "iswcCode": "T-001.615.799-5"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/into-the-light.md",
+   "name": "Into the Light",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "As.. The Unsolved Equation Gets Solved."
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984681"
+   },
+   "iswcCode": "T-912.279.081-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/introspective-archeology.md",
+   "name": "Introspective Archeology",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3823613"
+   },
+   "iswcCode": "T-912.206.631-3"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/invisible-sounds.md",
+   "name": "Invisible Sounds",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Invisible Sounds",
+    "Sounds Prelude 1"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "4317069"
+   },
+   "iswcCode": "T-002.970.025-1"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/kat-song-i.md",
+   "name": "Kat Song I",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Kat"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984797"
+   },
+   "iswcCode": "T-912.279.099-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/listen-to-me.md",
+   "name": "Listen to Me",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958322"
+   },
+   "iswcCode": "T-912.278.116-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/lonely-dance.md",
+   "name": "Lonely Dance",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958342"
+   },
+   "iswcCode": "T-912.278.124-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/mr-keep-tryin-man.md",
+   "name": "Mr Keep Tryin Man",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958376"
+   },
+   "iswcCode": "T-912.278.132-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/multidimensionall-genius.md",
+   "name": "Multidimensionall Genius",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338298"
+   },
+   "iswcCode": "T-912.197.605-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/near-death-experience.md",
+   "name": "Near Death Experience",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338310"
+   },
+   "iswcCode": "T-912.197.607-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/no-more-innocense.md",
+   "name": "No More Innocense",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984733"
+   },
+   "iswcCode": "T-912.279.089-0"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/no-where-to-go-again.md",
+   "name": "No Where to Go Again",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958357"
+   },
+   "iswcCode": "T-912.278.128-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/nothing-but-existing.md",
+   "name": "Nothing but Existing",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3823623"
+   },
+   "iswcCode": "T-912.206.632-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/one-mind.md",
+   "name": "One Mind",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5997960"
+   },
+   "iswcCode": "T-912.279.661-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/orchestral-june-7.md",
+   "name": "Orchestral June 7",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956145"
+   },
+   "iswcCode": "T-346.957.320-0"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/out-of-disorder.md",
+   "name": "Out of Disorder",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3198474"
+   },
+   "iswcCode": "T-000.882.920-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/out-of-spacetime.md",
+   "name": "Out of Spacetime",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984848"
+   },
+   "iswcCode": "T-912.279.105-3"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/phrygianity.md",
+   "name": "Phrygianity",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958315"
+   },
+   "iswcCode": "T-912.278.114-0"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/preludium-ad-requiem.md",
+   "name": "Preludium ad Requiem",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956166"
+   },
+   "iswcCode": "T-346.959.517-9"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/primal.md",
+   "name": "Primal",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5997965"
+   },
+   "iswcCode": "T-912.279.662-7"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/python-island.md",
+   "name": "Python Island",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Yambaleon"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5997952"
+   },
+   "iswcCode": "T-912.279.659-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/reborn-once-again.md",
+   "name": "Reborn Once Again",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3400763"
+   },
+   "iswcCode": "T-912.198.955-7"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/reborn-once-again-ii.md",
+   "name": "Reborn Once Again II",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Second Reborn Child"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3400770"
+   },
+   "iswcCode": "T-912.198.956-8"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/right.md",
+   "name": "Right",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Left Out"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984702"
+   },
+   "iswcCode": "T-912.279.084-5"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/running-from-the-angel.md",
+   "name": "Running from the Angel",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Running"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984874"
+   },
+   "iswcCode": "T-912.279.107-5"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/sea-of-sunlight.md",
+   "name": "Sea of Sunlight",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5958380"
+   },
+   "iswcCode": "T-912.278.134-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/silent-accidents.md",
+   "name": "Silent Accidents",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Unforseen"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3308762"
+   },
+   "iswcCode": "T-912.196.323-3"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/symphonia-v.md",
+   "name": "Symphonia V",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Tien Courage",
+    "Mon Ami!"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3308798"
+   },
+   "iswcCode": "T-912.196.329-9"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/the-deja-vu-circles-ii.md",
+   "name": "The Deja Vu Circles II",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3308794"
+   },
+   "iswcCode": "T-912.196.328-8"
   },
   {
    "@type": "MusicComposition",
@@ -595,13 +2569,131 @@
     "@type": "Person",
     "name": "Christopher Yamba"
    },
-   "description": "For Piano",
    "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "alternateName": [
+    "The Da Yamba Code"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338232"
+   },
+   "iswcCode": "T-912.197.595-9",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "The Yamba Code",
     "url": "https://www.youtube.com/watch?v=oy-liQX0hzk"
    }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/tomorrow-i-will-believe-in-today.md",
+   "name": "Tomorrow I Will Believe in Today",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "And Today I Believe In Tomorrow"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984813"
+   },
+   "iswcCode": "T-912.279.102-0"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/too-long.md",
+   "name": "Too Long",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Too Long"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "4745919"
+   },
+   "iswcCode": "T-912.235.756-6"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/unhappy-happiness.md",
+   "name": "Unhappy Happiness",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956150"
+   },
+   "iswcCode": "T-346.958.928-0"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/voodoom.md",
+   "name": "Voodoom",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "Na-Wuni"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338350"
+   },
+   "iswcCode": "T-912.197.613-4"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/wings-of-freedom-dream-deserts.md",
+   "name": "Wings of Freedom Dream Deserts",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984945"
+   },
+   "iswcCode": "T-912.279.114-4"
   }
  ]
 }

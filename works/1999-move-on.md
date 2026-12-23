@@ -6,15 +6,17 @@ kind: Jazz and fusion
 year_basis: my composition portfolio, April 1999
 written_at:
 set:
-duration:
+duration: 6:00
 bars:
 listen:
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: MOVE ON
+stim_id: 3338370
+iswc: T-002.968.159-1
+stim_alt:
+stim_artist: Modjo Sweet
 checked: no
 ---
 

@@ -11,10 +11,12 @@ bars:
 listen: https://www.youtube.com/watch?v=6oslZeqAU2Q
 score:
 page: https://www.christopheryamba.com/compositions/
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: FORGOTTEN MYSTERIES
+stim_id: 201956111
+iswc: T-346.955.409-0
+stim_alt:
+stim_artist: Christopher Yamba
 checked: no
 ---
 

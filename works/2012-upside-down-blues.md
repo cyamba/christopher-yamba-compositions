@@ -11,10 +11,12 @@ bars:
 listen: https://www.youtube.com/watch?v=UbRH-VUNn4M
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: UPSIDE DOWN BLUES
+stim_id: 201956120
+iswc: T-346.959.512-4
+stim_alt:
+stim_artist: Christopher Yamba
 checked: no
 ---
 

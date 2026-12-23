@@ -11,10 +11,12 @@ bars:
 listen: https://www.youtube.com/watch?v=3t5OgeW2wVY
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: HONESTY
+stim_id: 5958338
+iswc: T-912.278.122-0
+stim_alt:
+stim_artist:
 checked: no
 ---
 

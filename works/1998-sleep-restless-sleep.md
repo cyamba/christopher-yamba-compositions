@@ -6,15 +6,17 @@ kind: Electronic
 year_basis: my composition portfolio, April 1999
 written_at:
 set:
-duration:
+duration: 5:19
 bars:
 listen:
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: SLEEP RESTLESS SLEEP
+stim_id: 3338319
+iswc: T-912.197.609-8
+stim_alt:
+stim_artist:
 checked: no
 ---
 

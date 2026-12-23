@@ -11,10 +11,12 @@ bars:
 listen: https://www.youtube.com/watch?v=cVNLJLpzenE
 score:
 page:
-stim: registered, as an alternative title
+stim: registered
 stim_title: THE LOVE BETWEEN CHARON AND PLUTO
-stim_id:
-iswc:
+stim_id: 3338333
+iswc: T-912.197.610-1
+stim_alt: Charon
+stim_artist:
 checked: no
 ---
 

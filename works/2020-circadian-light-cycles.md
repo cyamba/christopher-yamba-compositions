@@ -11,10 +11,12 @@ bars:
 listen: https://www.youtube.com/watch?v=MjcTy4WUFDA
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: CIRCADIAN LIGHT CYCLES
+stim_id: 201956119
+iswc: T-346.958.863-0
+stim_alt:
+stim_artist: Christopher Yamba
 checked: no
 ---
 

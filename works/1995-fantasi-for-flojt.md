@@ -6,15 +6,17 @@ kind: Solo
 year_basis: the date on the manuscript
 written_at:
 set:
-duration:
+duration: 5:30
 bars:
 listen:
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: FANTASI FÖR FÖLJT
+stim_id: 392926
+iswc: T-347.244.845-2
+stim_alt: Fantasi Foer Foeljt - 1995
+stim_artist: Christopher Yamba
 checked: no
 ---
 

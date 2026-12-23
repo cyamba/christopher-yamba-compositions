@@ -11,10 +11,12 @@ bars: 64
 listen: https://www.youtube.com/watch?v=uqWlmXXAO0A
 score: https://musescore.com/user/37966796/scores/42315264
 page: https://www.christopheryamba.com/posts/the-planets-on-musescore/
-stim: sent in on 2026-12-22
+stim: registered
 stim_title: VENUS
-stim_id:
+stim_id: 202555068
 iswc:
+stim_alt:
+stim_artist: Christopher Yamba
 checked: no
 ---
 

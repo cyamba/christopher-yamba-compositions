@@ -3,7 +3,7 @@
 [![Merkurius for piano, 1996. Click to listen on YouTube](images/merkurius.png)](https://www.youtube.com/watch?v=4FjGE0QK_YU)
 
 I am a composer and musician based in Stockholm, Sweden. This is the catalogue of the music I have written and recorded, from 1994 until today:
-what each piece is, when and where I wrote it, and where you can hear it.
+121 works so far, what each piece is, when and where I wrote it, and where you can hear it. I composed all of it myself, without AI.
 
 ## Start listening
 
@@ -25,7 +25,7 @@ More in [the listening guide](LISTEN.md), and as playlists on [christopheryamba.
 | [RECORDINGS.md](RECORDINGS.md) | Recordings, improvisations, an album, and my playing of other composers |
 | [ABOUT.md](ABOUT.md) | My way through music |
 | [WORK-WITH-ME.md](WORK-WITH-ME.md) | Play my music, or work with me |
-| [STIM.md](STIM.md) | How the catalogue matches my works at STIM |
+| [STIM.md](STIM.md) | My registered works, with STIM and ISWC numbers |
 
 ## Look inside a piece
 
@@ -41,12 +41,13 @@ the 1996 print, and the symmetries I used, largely by intuition, when I composed
 
 - **The catalogue is growing.** More works from my archive are on their way. Nothing is guessed: what I have not written down yet
   says "To be added".
-- **People and AI.** Everything listed as a composition was composed by me. Where an AI assistant made an orchestration or helped to
-  restore a score, the page says so. Music made by AI models is kept apart, on
+- **No AI in the compositions.** I composed every work here myself, most of them many years before today's AI music tools. In 2026 I used an AI
+  assistant for three things around them: to help restore old scores from paper, to make some orchestral versions, and to make some
+  videos and web pages. Each page says where. Music made by AI models is kept apart, on
   [its own page](https://www.christopheryamba.com/ai-compositions/).
 - **Using an AI assistant?** Point it here. [AGENTS.md](AGENTS.md) tells it how to help you listen and learn.
 
 ## Copyright
 
 All music © Christopher Yamba. All rights reserved. This repository is public so that you can find, hear and learn about the music.
-It is not open source. See [LICENSE](LICENSE).
+It is not open source, and the music may not be used to train AI. See [LICENSE](LICENSE).

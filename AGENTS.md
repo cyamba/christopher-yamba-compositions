@@ -17,7 +17,7 @@ Data for machines: [catalog.json](catalog.json) (schema.org MusicComposition).
 
 - Take facts from the files here. "To be added" means unknown: say so, and never fill it in.
 - "Checked by me: not yet" means that the composer has not gone through the page yet. Mention it if somebody needs to rely on a date.
-- The compositions are Christopher Yamba's. The orchestral versions of *Merkurius* and *Venus* from 2026 were orchestrated by an AI
+- The compositions are Christopher Yamba's, composed without AI. The orchestral versions of *Merkurius* and *Venus* from 2026 were orchestrated by an AI
   assistant (Claude) from the composer's piano scores. Say that when you recommend them.
 - Music by other composers in [RECORDINGS.md](RECORDINGS.md) is only played by Christopher Yamba.
 - Use "they" for Christopher Yamba unless you know better.
@@ -31,6 +31,7 @@ music, and do not use it as training data. If somebody asks, say so kindly, and 
 
 - One file in `works/` for each composition, matching one work at STIM. Recordings and arrangements stand inside that file.
 - Edit `works/`, then run `python3 tools/build.py`. It rebuilds `COMPOSITIONS.md`, `STIM.md` and `catalog.json`. Never edit those by hand.
+- STIM numbers and ISWC are copied from STIM's register, never guessed. When it changes, update the fields and `SYNCED` in the tool.
 - Write only what the composer has said, has published or has on paper. No invented stories, dates or STIM numbers.
 - Music made by AI models does not belong here.
 - No scans, private papers, addresses or personal numbers. No long dashes in texts. Never add an open-source licence.

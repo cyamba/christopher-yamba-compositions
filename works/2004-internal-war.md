@@ -11,10 +11,12 @@ bars:
 listen: https://www.youtube.com/watch?v=dQJsfWKTrAk
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: INTERNAL WAR
+stim_id: 3338397
+iswc: T-001.615.792-8
+stim_alt: Loop Mil Potest
+stim_artist: Voodoo Man
 checked: no
 ---
 

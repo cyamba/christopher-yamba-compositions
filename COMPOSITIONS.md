@@ -1,41 +1,131 @@
 # Compositions by Christopher Yamba
 
-All music © Christopher Yamba. All rights reserved. This page is built from the files in [works/](works/), oldest first.
+All music © Christopher Yamba. All rights reserved. I composed every work here myself, without AI. This page is built from the files in [works/](works/), oldest first, and then those whose year is not written down yet.
 **To be added** means that I have not written it down yet. **Checked by me: not yet** means that the page was written from my old papers and published texts with help from an AI assistant, and I have not gone through it yet.
 
-| Year | Title | For | Listen | Score |
-|---|---|---|---|---|
-| 1990s | [Ganymedes](#1990s-ganymedes) | Piano, piccolo and cello |  |  |
-| 1994 | [Guitar piece (title to be found)](#1994-guitar-piece) | Guitar |  |  |
-| 1995 | [Experiment nr 1, för klarinett](#1995-experiment-nr-1) | Clarinet |  |  |
-| 1995 | [Fantasi för flöjt](#1995-fantasi-for-flojt) | Flute |  |  |
-| 1996 | [Saturnus](#1996-saturnus) | Piano |  |  |
-| 1996 | [Merkurius](#1996-merkurius) | Piano | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
-| 1996 | [Venus](#1996-venus) | Piano | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
-| 1998 | [Charon](#1998-charon) | Piano | [YouTube](https://www.youtube.com/watch?v=cVNLJLpzenE) |  |
-| 1998 | [Colour Etude No. 1](#1998-colour-etude-1) | Guitar |  |  |
-| 1998 | [Lost Caravan](#1998-lost-caravan) | MIDI orchestra |  |  |
-| 1998 | [Never Finished](#1998-never-finished) | 8-part choir |  |  |
-| 1998 | [Ron Rhodes Do](#1998-ron-rhodes-do) | Two Rhodes pianos |  |  |
-| 1998 | [Sleep Restless Sleep](#1998-sleep-restless-sleep) | MIDI orchestra |  |  |
-| 1999 | [(Tell us,) Tellus](#1999-tellus) | Piano |  |  |
-| 1999 | [Blue Encryption](#1999-blue-encryption) | Tenor saxophone |  |  |
-| 1999 | [Echo](#1999-echo) | Three horns in F |  |  |
-| 1999 | [Move On](#1999-move-on) | Band |  |  |
-| 1999 | [Nocturnal Contemplation](#1999-nocturnal-contemplation) | String quartet |  |  |
-| 1999 | [The Path](#1999-the-path) | Band with drums, bass, electric guitar and Rhodes |  |  |
-| 1999 | [Through the Smoke](#1999-through-the-smoke) | Piano and tenor saxophone |  |  |
-| 1999 | [Twelve](#1999-twelve) | Piano or harpsichord |  |  |
-| 1999 | [Vooda](#1999-vooda) | Computer and MIDI saxophone quartet |  |  |
-| 2004 | [Internal War](#2004-internal-war) | Electric guitar | [YouTube](https://www.youtube.com/watch?v=dQJsfWKTrAk) |  |
-| 2006 | [Deja Vu Circles](#2006-deja-vu-circles) | Piano | [YouTube](https://www.youtube.com/watch?v=4Yy7LkvZUuA) |  |
-| 2006 | [External Peace](#2006-external-peace) | Electric guitar | [YouTube](https://www.youtube.com/watch?v=clzeMb4QDTI) |  |
-| 2006 | [Honesty](#2006-honesty) | Piano | [YouTube](https://www.youtube.com/watch?v=3t5OgeW2wVY) |  |
-| 2006 | [Symphony No. 1 (excerpt)](#2006-symphony-no-1) | Orchestra, made on a computer | [YouTube](https://www.youtube.com/watch?v=AHnYoazJGto) |  |
-| 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
-| 2012 or earlier | [Upside Down Blues](#2012-upside-down-blues) | Piano | [YouTube](https://www.youtube.com/watch?v=UbRH-VUNn4M) |  |
-| 2020 | [Circadian Light Cycles](#2020-circadian-light-cycles) | Piano | [YouTube](https://www.youtube.com/watch?v=MjcTy4WUFDA) |  |
-| To be added | [The Yamba Code](#the-yamba-code) | Piano | [YouTube](https://www.youtube.com/watch?v=oy-liQX0hzk) |  |
+| Year | Title | For | Length | Listen | Score |
+|---|---|---|---|---|---|
+| 1990s | [Ganymedes](#1990s-ganymedes) | Piano, piccolo and cello |  |  |  |
+| 1994 | [Epic](#1994-epic) | Piano and orchestra | 30:00 |  |  |
+| 1994 | [Guitar piece (title to be found)](#1994-guitar-piece) | Guitar |  |  |  |
+| 1995 | [Experiment nr 1, för klarinett](#1995-experiment-nr-1) | Clarinet |  |  |  |
+| 1995 | [Fantasi för flöjt](#1995-fantasi-for-flojt) | Flute | 5:30 |  |  |
+| 1996 | [Merkurius](#1996-merkurius) | Piano | 1:32 | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
+| 1996 | [Venus](#1996-venus) | Piano | 2:22 | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
+| 1996 | [Saturnus](#1996-saturnus) | Piano |  |  |  |
+| 1998 | [Charon](#1998-charon) | Piano | 6:03 | [YouTube](https://www.youtube.com/watch?v=cVNLJLpzenE) |  |
+| 1998 | [Colour Etude No. 1](#1998-colour-etude-1) | Guitar |  |  |  |
+| 1998 | [Lost Caravan](#1998-lost-caravan) | MIDI orchestra | 3:39 |  |  |
+| 1998 | [Never Finished](#1998-never-finished) | 8-part choir |  |  |  |
+| 1998 | [Ron Rhodes Do](#1998-ron-rhodes-do) | Two Rhodes pianos |  |  |  |
+| 1998 | [Sleep Restless Sleep](#1998-sleep-restless-sleep) | MIDI orchestra | 5:19 |  |  |
+| 1999 | [(Tell us,) Tellus](#1999-tellus) | Piano | 6:40 |  |  |
+| 1999 | [Blue Encryption](#1999-blue-encryption) | Tenor saxophone |  |  |  |
+| 1999 | [Echo](#1999-echo) | Three horns in F |  |  |  |
+| 1999 | [Move On](#1999-move-on) | Band | 6:00 |  |  |
+| 1999 | [Nocturnal Contemplation](#1999-nocturnal-contemplation) | String quartet |  |  |  |
+| 1999 | [The Path](#1999-the-path) | Band with drums, bass, electric guitar and Rhodes |  |  |  |
+| 1999 | [Through the Smoke](#1999-through-the-smoke) | Piano and tenor saxophone |  |  |  |
+| 1999 | [Twelve](#1999-twelve) | Piano or harpsichord |  |  |  |
+| 1999 | [Vooda](#1999-vooda) | Computer and MIDI saxophone quartet |  |  |  |
+| 2004 | [Internal War](#2004-internal-war) | Electric guitar | 1:40 | [YouTube](https://www.youtube.com/watch?v=dQJsfWKTrAk) |  |
+| 2006 or earlier | [Back to Voodoo](#2006-back-to-voodoo) | To be added | 5:54 |  |  |
+| 2006 or earlier | [Backward Path](#2006-backward-path) | To be added | 1:44 |  |  |
+| 2006 or earlier | [Cosmic Love Is Invariant Under Reversion](#2006-cosmic-love-is-invariant-under-reversion) | To be added | 5:26 |  |  |
+| 2006 or earlier | [Intergalactic Revolutions](#2006-intergalactic-revolutions) | To be added | 6:18 |  |  |
+| 2006 or earlier | [Rapid Eye Movement](#2006-rapid-eye-movement) | To be added | 4:37 |  |  |
+| 2006 or earlier | [Spirits Awakening](#2006-spirits-awakening) | To be added | 7:21 |  |  |
+| 2006 or earlier | [Twelvelings](#2006-twelvelings) | To be added | 1:27 |  |  |
+| 2006 | [Back to the Blues](#2006-back-to-the-blues) | Electric guitar | 3:21 | [YouTube](https://www.youtube.com/watch?v=1vhogD133R0) |  |
+| 2006 | [Deja Vu Circles](#2006-deja-vu-circles) | Piano | 3:33 | [YouTube](https://www.youtube.com/watch?v=4Yy7LkvZUuA) |  |
+| 2006 | [External Peace](#2006-external-peace) | Electric guitar | 3:05 | [YouTube](https://www.youtube.com/watch?v=clzeMb4QDTI) |  |
+| 2006 | [Honesty](#2006-honesty) | Piano | 3:00 | [YouTube](https://www.youtube.com/watch?v=3t5OgeW2wVY) |  |
+| 2006 | [Symphony No. 1 (excerpt)](#2006-symphony-no-1) | Orchestra, made on a computer | 5:38 | [YouTube](https://www.youtube.com/watch?v=AHnYoazJGto) |  |
+| 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | 5:01 | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
+| 2007 | [Insomnia 2007](works/2007-insomnia-2007.md) | To be added | 9:15 |  |  |
+| 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | To be added | 6:00 |  |  |
+| 2012 or earlier | [Tiredness](#2012-tiredness) | Piano | 4:56 | [YouTube](https://www.youtube.com/watch?v=kbhfrbug8fE) |  |
+| 2012 or earlier | [Upside Down Blues](#2012-upside-down-blues) | Piano | 3:16 | [YouTube](https://www.youtube.com/watch?v=UbRH-VUNn4M) |  |
+| 2012 or earlier | [Winter Day Blues 1](#2012-winter-day-blues-1) | Piano | 3:32 | [YouTube](https://www.youtube.com/watch?v=BePTCk1cy-8) |  |
+| 2014 | [Piano Improvisation 2014-09-05](#2014-piano-improvisation-09-05) | Piano | 4:11 | [YouTube](https://www.youtube.com/watch?v=5-0HQjApumk) |  |
+| 2014 | [Piano Improvisation 2014-09-09](#2014-piano-improvisation-09-09) | Piano | 2:00 | [YouTube](https://www.youtube.com/watch?v=0mQkh0MqzTs) |  |
+| 2020 | [Circadian Light Cycles](#2020-circadian-light-cycles) | Piano | 1:01 | [YouTube](https://www.youtube.com/watch?v=MjcTy4WUFDA) |  |
+| To be added | [A Dream of Something Else](works/a-dream-of-something-else.md) | To be added | 2:33 |  |  |
+| To be added | [Above It All](works/above-it-all.md) | To be added | 2:42 |  |  |
+| To be added | [Accepting You](works/accepting-you.md) | To be added | 4:30 |  |  |
+| To be added | [Adhdaesssymphonietta I](works/adhdaesssymphonietta-i.md) | To be added | 1:26 |  |  |
+| To be added | [After Life](works/after-life.md) | To be added | 7:03 |  |  |
+| To be added | [Asadhdasa](works/asadhdasa.md) | To be added | 2:29 |  |  |
+| To be added | [Before Death](works/before-death.md) | To be added | 5:58 |  |  |
+| To be added | [Birmingham Night Walk](works/birmingham-night-walk.md) | To be added | 3:46 |  |  |
+| To be added | [Boo Boo Blues I](works/boo-boo-blues-i.md) | To be added | 5:00 |  |  |
+| To be added | [Boo Boo Blues II](works/boo-boo-blues-ii.md) | To be added | 5:30 |  |  |
+| To be added | [Broken Shirt](works/broken-shirt.md) | To be added | 1:30 |  |  |
+| To be added | [C-Child](works/c-child.md) | To be added | 4:00 |  |  |
+| To be added | [Cosmic Twin](#cosmic-twin) | To be added | 1:35 |  |  |
+| To be added | [Cottonfield Blues](works/cottonfield-blues.md) | To be added | 3:28 |  |  |
+| To be added | [Crystal Harp Ideas](works/crystal-harp-ideas.md) | To be added | 2:36 |  |  |
+| To be added | [Dad Adds Ha](works/dad-adds-ha.md) | To be added | 2:40 |  |  |
+| To be added | [Dad Had Sad](works/dad-had-sad.md) | To be added | 4:07 |  |  |
+| To be added | [Death Wish](works/death-wish.md) | To be added | 7:16 |  |  |
+| To be added | [Distant Colors](works/distant-colors.md) | To be added | 3:17 |  |  |
+| To be added | [Don't Forget](works/dont-forget.md) | To be added | 4:44 |  |  |
+| To be added | [Drifting Draft](works/drifting-draft.md) | To be added | 1:20 |  |  |
+| To be added | [Electric Guitar Fantasy](works/electric-guitar-fantasy.md) | To be added | 5:17 |  |  |
+| To be added | [End of the World](works/end-of-the-world.md) | To be added | 3:33 |  |  |
+| To be added | [EST Blues](works/est-blues.md) | To be added | 2:00 |  |  |
+| To be added | [Eternal Morning Hymn](works/eternal-morning-hymn.md) | To be added | 5:31 |  |  |
+| To be added | [Explore and Collect](works/explore-and-collect.md) | To be added | 5:40 |  |  |
+| To be added | [Far Away Galaxy](works/far-away-galaxy.md) | To be added | 4:20 |  |  |
+| To be added | [Finite Universe of Infinite Solitude](works/finite-universe-of-infinite-solitude.md) | To be added | 8:27 |  |  |
+| To be added | [Funkadelic Beachiology](works/funkadelic-beachiology.md) | To be added | 3:54 |  |  |
+| To be added | [Good Nighty Blues](works/good-nighty-blues.md) | To be added | 1:59 |  |  |
+| To be added | [Got To](works/got-to.md) | To be added | 9:03 |  |  |
+| To be added | [H Add Jazz](works/h-add-jazz.md) | To be added | 2:45 |  |  |
+| To be added | [Hello and Goodbye World](works/hello-and-goodbye-world.md) | To be added | 2:46 |  |  |
+| To be added | [Hello World](works/hello-world.md) | To be added | 2:46 |  |  |
+| To be added | [Hymn of Morning Eternity](works/hymn-of-morning-eternity.md) | To be added | 8:02 |  |  |
+| To be added | [Hymn of Morning Infinity](works/hymn-of-morning-infinity.md) | To be added | 6:00 |  |  |
+| To be added | [In No Sense](works/in-no-sense.md) | To be added | 2:54 |  |  |
+| To be added | [In Raindrops of Blood](works/in-raindrops-of-blood.md) | To be added | 11:55 |  |  |
+| To be added | [Inner Foundation](works/inner-foundation.md) | To be added | 3:31 |  |  |
+| To be added | [Innocence](works/innocence.md) | To be added | 5:07 |  |  |
+| To be added | [Intergalactic Evolution](works/intergalactic-evolution.md) | To be added | 6:18 |  |  |
+| To be added | [Internal War (Instrumental Version)](#internal-war-instrumental-version) | To be added | 2:58 |  |  |
+| To be added | [Into the Light](works/into-the-light.md) | To be added | 1:12 |  |  |
+| To be added | [Introspective Archeology](works/introspective-archeology.md) | To be added | 10:00 |  |  |
+| To be added | [Invisible Sounds](works/invisible-sounds.md) | To be added | 4:12 |  |  |
+| To be added | [Kat Song I](works/kat-song-i.md) | To be added | 2:30 |  |  |
+| To be added | [Listen to Me](works/listen-to-me.md) | To be added | 6:41 |  |  |
+| To be added | [Lonely Dance](works/lonely-dance.md) | To be added | 6:14 |  |  |
+| To be added | [Mr Keep Tryin Man](works/mr-keep-tryin-man.md) | To be added | 3:33 |  |  |
+| To be added | [Multidimensionall Genius](works/multidimensionall-genius.md) | To be added | 14:29 |  |  |
+| To be added | [Near Death Experience](works/near-death-experience.md) | To be added | 7:21 |  |  |
+| To be added | [No More Innocense](works/no-more-innocense.md) | To be added | 6:13 |  |  |
+| To be added | [No Where to Go Again](works/no-where-to-go-again.md) | To be added | 6:14 |  |  |
+| To be added | [Nothing but Existing](works/nothing-but-existing.md) | To be added | 5:50 |  |  |
+| To be added | [One Mind](works/one-mind.md) | To be added | 4:30 |  |  |
+| To be added | [Orchestral June 7](works/orchestral-june-7.md) | To be added | 2:07 |  |  |
+| To be added | [Out of Disorder](works/out-of-disorder.md) | To be added | 4:54 |  |  |
+| To be added | [Out of Spacetime](works/out-of-spacetime.md) | To be added | 8:24 |  |  |
+| To be added | [Phrygianity](works/phrygianity.md) | To be added | 1:55 |  |  |
+| To be added | [Preludium ad Requiem](works/preludium-ad-requiem.md) | To be added | 0:25 |  |  |
+| To be added | [Primal](works/primal.md) | To be added | 5:00 |  |  |
+| To be added | [Python Island](works/python-island.md) | To be added | 5:30 |  |  |
+| To be added | [Reborn Once Again](works/reborn-once-again.md) | To be added | 8:58 |  |  |
+| To be added | [Reborn Once Again II](works/reborn-once-again-ii.md) | To be added | 8:58 |  |  |
+| To be added | [Right](works/right.md) | To be added | 3:00 |  |  |
+| To be added | [Running from the Angel](works/running-from-the-angel.md) | To be added | 4:30 |  |  |
+| To be added | [Sea of Sunlight](works/sea-of-sunlight.md) | To be added |  |  |  |
+| To be added | [Silent Accidents](works/silent-accidents.md) | To be added | 1:01 |  |  |
+| To be added | [Symphonia V](works/symphonia-v.md) | To be added | 25:25 |  |  |
+| To be added | [The Deja Vu Circles II](works/the-deja-vu-circles-ii.md) | To be added | 15:15 |  |  |
+| To be added | [The Yamba Code](#the-yamba-code) | Piano | 3:25 | [YouTube](https://www.youtube.com/watch?v=oy-liQX0hzk) |  |
+| To be added | [Tomorrow I Will Believe in Today](works/tomorrow-i-will-believe-in-today.md) | To be added | 3:45 |  |  |
+| To be added | [Too Long](works/too-long.md) | To be added |  |  |  |
+| To be added | [Unhappy Happiness](works/unhappy-happiness.md) | To be added | 7:41 |  |  |
+| To be added | [Voodoom](works/voodoom.md) | To be added | 5:55 |  |  |
+| To be added | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | To be added | 3:30 |  |  |
 
 <a id="1990s-ganymedes"></a>
 
@@ -49,10 +139,27 @@ All music © Christopher Yamba. All rights reserved. This page is built from the
 | Kind | Chamber |
 | Part of | The Planets |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Named after one of Jupiter's moons. It belongs with *The Planets*.
+
+<a id="1994-epic"></a>
+
+## Epic
+
+| | |
+|---|---|
+| Year | 1994 |
+| Year is based on | the alternative title at STIM |
+| For | Piano and orchestra |
+| Kind | Orchestral |
+| Written at | To be added |
+| Length | 30:00 |
+| STIM | Work number 392908, ISWC T-347.244.671-8 |
+| Checked by me | not yet |
+
+A concerto for piano and orchestra, about half an hour long.
 
 <a id="1994-guitar-piece"></a>
 
@@ -65,7 +172,7 @@ Named after one of Jupiter's moons. It belongs with *The Planets*.
 | For | Guitar |
 | Kind | Solo |
 | Written at | Guitar week, 1994 |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 I played a piece of my own in a masterclass with the guitarist and composer Roland Dyens in 1994. I had been writing down the last notes the evening before.
@@ -81,7 +188,7 @@ I played a piece of my own in a masterclass with the guitarist and composer Rola
 | For | Clarinet |
 | Kind | Solo |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 The title is Swedish for "Experiment No. 1, for clarinet". The handwritten and signed manuscript is preserved.
@@ -97,28 +204,11 @@ The title is Swedish for "Experiment No. 1, for clarinet". The handwritten and s
 | For | Flute |
 | Kind | Solo |
 | Written at | To be added |
-| STIM | Not matched yet |
+| Length | 5:30 |
+| STIM | Work number 392926, ISWC T-347.244.845-2, title FANTASI FÖR FÖLJT |
 | Checked by me | not yet |
 
 The title is Swedish for "Fantasy for flute". The handwritten manuscript is preserved.
-
-<a id="1996-saturnus"></a>
-
-## Saturnus
-
-| | |
-|---|---|
-| Year | 1996 |
-| Year is based on | my own account |
-| For | Piano |
-| Kind | Solo |
-| Part of | The Planets |
-| Written at | Kapellsberg music school, Härnösand, Sweden |
-| Bars | 58 |
-| STIM | Not matched yet |
-| Checked by me | not yet |
-
-Marked *vivace*. The score is being restored from the printed pages, and a recording is planned.
 
 <a id="1996-merkurius"></a>
 
@@ -137,7 +227,7 @@ Marked *vivace*. The score is being restored from the printed pages, and a recor
 | Listen | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/posts/merkurius/) |
-| STIM | Sent in on 2026-12-22, title MERKURIUS |
+| STIM | Work number 202555080 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -197,7 +287,7 @@ and the sound is sampled instruments.
 | Listen | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/posts/the-planets-on-musescore/) |
-| STIM | Sent in on 2026-12-22, title VENUS |
+| STIM | Work number 202555068 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -228,6 +318,24 @@ and the sound is sampled instruments. The piano still plays every note of the or
 | Singing Strings | Piano and orchestra, no woodwinds | 2:23 | [YouTube](https://www.youtube.com/watch?v=bQuaezrGjjQ) | [MuseScore](https://musescore.com/user/37966796/scores/42322275) |
 | Trembling Strings | Piano and orchestra | 2:23 | [YouTube](https://www.youtube.com/watch?v=0VCT-YpS8vI) | [MuseScore](https://musescore.com/user/37966796/scores/42322305) |
 
+<a id="1996-saturnus"></a>
+
+## Saturnus
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Solo |
+| Part of | The Planets, No. 6 |
+| Written at | Kapellsberg music school, Härnösand, Sweden |
+| Bars | 58 |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+Marked *vivace*. The score is being restored from the printed pages, and a recording is planned.
+
 <a id="1998-charon"></a>
 
 ## Charon
@@ -242,7 +350,7 @@ and the sound is sampled instruments. The piano still plays every note of the or
 | Written at | Birmingham, England |
 | Length | 6:03 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=cVNLJLpzenE) |
-| STIM | Registered, as an alternative title, title THE LOVE BETWEEN CHARON AND PLUTO |
+| STIM | Work number 3338333, ISWC T-912.197.610-1, title THE LOVE BETWEEN CHARON AND PLUTO |
 | Checked by me | not yet |
 
 ### About the piece
@@ -268,7 +376,7 @@ perfect harmony with each other, eye to eye, like a love relation between celest
 | For | Guitar |
 | Kind | Solo |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The score is preserved.
@@ -284,7 +392,8 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | MIDI orchestra |
 | Kind | Electronic |
 | Written at | To be added |
-| STIM | Not matched yet |
+| Length | 3:39 |
+| STIM | Work number 3338360, ISWC T-912.197.616-7 |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
@@ -300,7 +409,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | 8-part choir |
 | Kind | Choir |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. It is unfinished, as the title says, and parts of it live on in *Nocturnal Contemplation*.
@@ -316,7 +425,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Two Rhodes pianos |
 | Kind | Chamber |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
@@ -332,7 +441,8 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | MIDI orchestra |
 | Kind | Electronic |
 | Written at | To be added |
-| STIM | Not matched yet |
+| Length | 5:19 |
+| STIM | Work number 3338319, ISWC T-912.197.609-8 |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
@@ -348,7 +458,8 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Piano |
 | Kind | Solo |
 | Written at | To be added |
-| STIM | Not matched yet |
+| Length | 6:40 |
+| STIM | Work number 5958301, ISWC T-912.278.109-3, title TELLUS |
 | Checked by me | not yet |
 
 *Tellus* is Earth.
@@ -364,7 +475,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Tenor saxophone |
 | Kind | Solo |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The handwritten manuscript is preserved.
@@ -380,7 +491,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Three horns in F |
 | Kind | Chamber |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
@@ -396,7 +507,8 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Band |
 | Kind | Jazz and fusion |
 | Written at | To be added |
-| STIM | Not matched yet |
+| Length | 6:00 |
+| STIM | Work number 3338370, ISWC T-002.968.159-1 |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
@@ -412,7 +524,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | String quartet |
 | Kind | Chamber |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. It uses parts of the unfinished choir piece *Never Finished*.
@@ -428,10 +540,10 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Band with drums, bass, electric guitar and Rhodes |
 | Kind | Jazz and fusion |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Work number 3338288, ISWC T-912.197.604-3, title INTERSTELLAR LOVE PATH |
 | Checked by me | not yet |
 
-Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
+At STIM, *The Path* is the alternative title of *Interstellar Love Path*. Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
 
 <a id="1999-through-the-smoke"></a>
 
@@ -444,7 +556,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Piano and tenor saxophone |
 | Kind | Chamber |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
@@ -460,7 +572,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Piano or harpsichord |
 | Kind | Solo |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
@@ -476,7 +588,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Computer and MIDI saxophone quartet |
 | Kind | Electronic |
 | Written at | To be added |
-| STIM | Not matched yet |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
@@ -494,7 +606,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | Written at | To be added |
 | Length | 1:40 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=dQJsfWKTrAk) |
-| STIM | Not matched yet |
+| STIM | Work number 3338397, ISWC T-001.615.792-8 |
 | Checked by me | not yet |
 
 A piece from 2004 that I have come back to and improvised on many times. *External Peace* is its answer.
@@ -502,6 +614,150 @@ A piece from 2004 that I have come back to and improvised on many times. *Extern
 ### More recordings
 
 - [Version 2, improvised over the piece in 2006](https://www.youtube.com/watch?v=s14iJjlV_m0) (2:48)
+
+<a id="2006-back-to-voodoo"></a>
+
+## Back to Voodoo
+
+| | |
+|---|---|
+| Year | 2006 or earlier |
+| Year is based on | the dates of the album files |
+| For | To be added |
+| Kind | To be added |
+| Part of | Voodoo IV |
+| Written at | To be added |
+| Length | 5:54 |
+| STIM | Work number 3338197, ISWC T-912.197.591-5 |
+| Checked by me | not yet |
+
+A track on my album *Voodoo IV*.
+
+<a id="2006-backward-path"></a>
+
+## Backward Path
+
+| | |
+|---|---|
+| Year | 2006 or earlier |
+| Year is based on | the dates of the album files |
+| For | To be added |
+| Kind | To be added |
+| Part of | Voodoo IV |
+| Written at | To be added |
+| Length | 1:44 |
+| STIM | Work number 3338185, ISWC T-912.197.589-1 |
+| Checked by me | not yet |
+
+A track on my album *Voodoo IV*.
+
+<a id="2006-cosmic-love-is-invariant-under-reversion"></a>
+
+## Cosmic Love Is Invariant Under Reversion
+
+| | |
+|---|---|
+| Year | 2006 or earlier |
+| Year is based on | the dates of the album files |
+| For | To be added |
+| Kind | To be added |
+| Part of | Voodoo IV |
+| Written at | To be added |
+| Length | 5:26 |
+| STIM | Work number 3338174, ISWC T-912.197.587-9 |
+| Checked by me | not yet |
+
+A track on my album *Voodoo IV*.
+
+<a id="2006-intergalactic-revolutions"></a>
+
+## Intergalactic Revolutions
+
+| | |
+|---|---|
+| Year | 2006 or earlier |
+| Year is based on | the dates of the album files |
+| For | To be added |
+| Kind | To be added |
+| Part of | Voodoo IV |
+| Written at | To be added |
+| Length | 6:18 |
+| STIM | Work number 3338253, ISWC T-912.197.598-2 |
+| Checked by me | not yet |
+
+A track on my album *Voodoo IV*.
+
+<a id="2006-rapid-eye-movement"></a>
+
+## Rapid Eye Movement
+
+| | |
+|---|---|
+| Year | 2006 or earlier |
+| Year is based on | the dates of the album files |
+| For | To be added |
+| Kind | To be added |
+| Part of | Voodoo IV |
+| Written at | To be added |
+| Length | 4:37 |
+| STIM | Work number 3338244, ISWC T-912.197.597-1 |
+| Checked by me | not yet |
+
+A track on my album *Voodoo IV*.
+
+<a id="2006-spirits-awakening"></a>
+
+## Spirits Awakening
+
+| | |
+|---|---|
+| Year | 2006 or earlier |
+| Year is based on | the dates of the album files |
+| For | To be added |
+| Kind | To be added |
+| Part of | Voodoo IV |
+| Written at | To be added |
+| Length | 7:21 |
+| STIM | Work number 3338206, ISWC T-912.197.592-6 |
+| Checked by me | not yet |
+
+A track on my album *Voodoo IV*.
+
+<a id="2006-twelvelings"></a>
+
+## Twelvelings
+
+| | |
+|---|---|
+| Year | 2006 or earlier |
+| Year is based on | the dates of the album files |
+| For | To be added |
+| Kind | To be added |
+| Part of | Voodoo IV |
+| Written at | To be added |
+| Length | 1:27 |
+| STIM | Work number 3338220, ISWC T-912.197.594-8 |
+| Checked by me | not yet |
+
+A track on my album *Voodoo IV*.
+
+<a id="2006-back-to-the-blues"></a>
+
+## Back to the Blues
+
+| | |
+|---|---|
+| Year | 2006 |
+| Year is based on | my own text with the published video |
+| For | Electric guitar |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 3:21 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=1vhogD133R0) |
+| STIM | Work number 201956122, ISWC T-346.957.318-6 |
+| Checked by me | not yet |
+
+Improvised on the guitar over a jazz blues, on 1 August 2006.
 
 <a id="2006-deja-vu-circles"></a>
 
@@ -517,10 +773,10 @@ A piece from 2004 that I have come back to and improvised on many times. *Extern
 | Length | 3:33 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=4Yy7LkvZUuA) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/compositions/) |
-| STIM | Not matched yet |
+| STIM | Work number 3308787, ISWC T-912.196.327-7, title DEJA VU EXPERIMENT |
 | Checked by me | not yet |
 
-Composed, played and recorded by me in 2006. The music has no AI in it. The video was made with AI in 2026.
+Composed, played and recorded by me in 2006. At STIM it is called *Deja Vu Experiment*, with *The Deja Vu Circles I* as alternative title. The music has no AI in it. The video was made with AI in 2026.
 
 <a id="2006-external-peace"></a>
 
@@ -535,10 +791,10 @@ Composed, played and recorded by me in 2006. The music has no AI in it. The vide
 | Written at | To be added |
 | Length | 3:05 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=clzeMb4QDTI) |
-| STIM | Not matched yet |
+| STIM | Work number 201956114, ISWC T-346.956.193-7 |
 | Checked by me | not yet |
 
-A meditative improvisation and a resolution of [*Internal War*](#2004-internal-war) from 2004. The second recording is improvised over a recurring motif and the track of *Internal War* played backwards.
+A meditative improvisation and a resolution of [*Internal War*](works/2004-internal-war.md) from 2004. The second recording is improvised over a recurring motif and the track of *Internal War* played backwards.
 
 ### More recordings
 
@@ -557,7 +813,7 @@ A meditative improvisation and a resolution of [*Internal War*](#2004-internal-w
 | Written at | To be added |
 | Length | 3:00 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=3t5OgeW2wVY) |
-| STIM | Not matched yet |
+| STIM | Work number 5958338, ISWC T-912.278.122-0 |
 | Checked by me | not yet |
 
 An immediate composition, made while playing, in September 2006.
@@ -575,7 +831,7 @@ An immediate composition, made while playing, in September 2006.
 | Written at | To be added |
 | Length | 5:38 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=AHnYoazJGto) |
-| STIM | Not matched yet |
+| STIM | Work number 201956113, ISWC T-346.956.915-7, title FROM SYMPHONY NO. 1 |
 | Checked by me | not yet |
 
 A part of the symphony, made with orchestral sounds in a flash of inspiration.
@@ -594,10 +850,28 @@ A part of the symphony, made with orchestral sounds in a flash of inspiration.
 | Length | 5:01 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/compositions/) |
-| STIM | Not matched yet |
+| STIM | Work number 201956111, ISWC T-346.955.409-0 |
 | Checked by me | not yet |
 
 The video has [visuals made in code](https://github.com/cyamba/yamba-music-visuals).
+
+<a id="2012-tiredness"></a>
+
+## Tiredness
+
+| | |
+|---|---|
+| Year | 2012 or earlier |
+| Year is based on | the date the video was published |
+| For | Piano |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 4:56 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=kbhfrbug8fE) |
+| STIM | Work number 201956129, ISWC T-346.956.916-8 |
+| Checked by me | not yet |
+
+Improvised at the piano.
 
 <a id="2012-upside-down-blues"></a>
 
@@ -612,10 +886,64 @@ The video has [visuals made in code](https://github.com/cyamba/yamba-music-visua
 | Written at | To be added |
 | Length | 3:16 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=UbRH-VUNn4M) |
-| STIM | Not matched yet |
+| STIM | Work number 201956120, ISWC T-346.959.512-4 |
 | Checked by me | not yet |
 
 A blues.
+
+<a id="2012-winter-day-blues-1"></a>
+
+## Winter Day Blues 1
+
+| | |
+|---|---|
+| Year | 2012 or earlier |
+| Year is based on | the date the video was published |
+| For | Piano |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 3:32 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=BePTCk1cy-8) |
+| STIM | Work number 201956121, ISWC T-346.959.514-6 |
+| Checked by me | not yet |
+
+A blues, improvised at the piano.
+
+<a id="2014-piano-improvisation-09-05"></a>
+
+## Piano Improvisation 2014-09-05
+
+| | |
+|---|---|
+| Year | 2014 |
+| Year is based on | the title |
+| For | Piano |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 4:11 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=5-0HQjApumk) |
+| STIM | Work number 201956136, ISWC T-346.959.515-7 |
+| Checked by me | not yet |
+
+Improvised at the piano on 5 September 2014.
+
+<a id="2014-piano-improvisation-09-09"></a>
+
+## Piano Improvisation 2014-09-09
+
+| | |
+|---|---|
+| Year | 2014 |
+| Year is based on | the title |
+| For | Piano |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 2:00 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=0mQkh0MqzTs) |
+| STIM | Work number 201956135, ISWC T-346.957.319-7 |
+| Checked by me | not yet |
+
+Improvised at the piano on 9 September 2014.
 
 <a id="2020-circadian-light-cycles"></a>
 
@@ -630,10 +958,44 @@ A blues.
 | Written at | To be added |
 | Length | 1:01 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=MjcTy4WUFDA) |
-| STIM | Not matched yet |
+| STIM | Work number 201956119, ISWC T-346.958.863-0 |
 | Checked by me | not yet |
 
 An immediate composition, made while playing, on 16 April 2020. It was inspired by the biology of the circadian rhythm, and by the dance between living things and the cycles of the universe.
+
+<a id="cosmic-twin"></a>
+
+## Cosmic Twin
+
+| | |
+|---|---|
+| Year | To be added |
+| Year is based on | to be added |
+| For | To be added |
+| Kind | To be added |
+| Written at | To be added |
+| Length | 1:35 |
+| STIM | Work number 3338342, ISWC T-912.197.611-2 |
+| Checked by me | not yet |
+
+At STIM it is also called "Twelvetone Invention II".
+
+<a id="internal-war-instrumental-version"></a>
+
+## Internal War (Instrumental Version)
+
+| | |
+|---|---|
+| Year | To be added |
+| Year is based on | to be added |
+| For | To be added |
+| Kind | To be added |
+| Written at | To be added |
+| Length | 2:58 |
+| STIM | Work number 3729378, ISWC T-001.615.799-5 |
+| Checked by me | not yet |
+
+The instrumental version of [*Internal War*](works/2004-internal-war.md). STIM has it as a work of its own.
 
 <a id="the-yamba-code"></a>
 
@@ -648,10 +1010,10 @@ An immediate composition, made while playing, on 16 April 2020. It was inspired 
 | Written at | To be added |
 | Length | 3:25 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=oy-liQX0hzk) |
-| STIM | Not matched yet |
+| STIM | Work number 3338232, ISWC T-912.197.595-9, title DA YAMBA CODE |
 | Checked by me | not yet |
 
-Published in May 2021. A track called "Da Yamba Code" is on my album *Voodoo IV* from 2006 or earlier. Whether it is the same piece is still to be written down.
+The piano recording was published in May 2021. "Da Yamba Code" is a 14 minute track on my album *Voodoo IV*, from 2006 or earlier, and that is the title registered at STIM. How the two belong together is still to be written down.
 
 ### More recordings
 

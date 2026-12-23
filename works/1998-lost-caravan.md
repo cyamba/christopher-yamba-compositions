@@ -6,15 +6,17 @@ kind: Electronic
 year_basis: my composition portfolio, April 1999
 written_at:
 set:
-duration:
+duration: 3:39
 bars:
 listen:
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: LOST CARAVAN
+stim_id: 3338360
+iswc: T-912.197.616-7
+stim_alt:
+stim_artist:
 checked: no
 ---
 

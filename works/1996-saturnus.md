@@ -5,16 +5,18 @@ instruments: Piano
 kind: Solo
 year_basis: my own account
 written_at: Kapellsberg music school, Härnösand, Sweden
-set: The Planets
+set: The Planets, No. 6
 duration:
 bars: 58
 listen:
 score:
 page:
-stim: not matched yet
+stim: not registered yet
 stim_title:
 stim_id:
 iswc:
+stim_alt:
+stim_artist:
 checked: no
 ---
 

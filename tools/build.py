@@ -13,9 +13,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/cyamba/christopher-yamba-compositions"
 KEYS = ["title", "year", "instruments", "kind", "year_basis", "written_at", "set", "duration", "bars", "listen", "score", "page",
-        "stim", "stim_title", "stim_id", "iswc", "checked"]
+        "stim", "stim_title", "stim_id", "iswc", "stim_alt", "stim_artist", "checked"]
 NEEDED = ["title", "year", "instruments", "kind", "year_basis", "stim", "checked"]
 TBA = "To be added"
+SYNCED = "23 December 2026"
 
 
 def read(path):
@@ -35,7 +36,12 @@ def read(path):
 
 def when(w):
     m = re.search(r"\d{4}", w["year"])
-    return (int(m[0]) if m else 9999, w["set"] or "~", w["title"])
+    return (int(m[0]) if m else 9999, w["set"] or "~", w["title"].lower())
+
+
+def bare(w):
+    """Nothing is written about it yet, so it only stands in the tables."""
+    return w["text"] == "The story of this piece is still to be written." and not w["listen"]
 
 
 def link(text, url):
@@ -44,42 +50,45 @@ def link(text, url):
 
 def compositions(works):
     out = ["# Compositions by Christopher Yamba", "",
-           "All music © Christopher Yamba. All rights reserved. This page is built from the files in [works/](works/), oldest first.",
+           "All music © Christopher Yamba. All rights reserved. I composed every work here myself, without AI. This page is built from the files in [works/](works/), oldest first, and then those whose year is not written down yet.",
            "**To be added** means that I have not written it down yet. **Checked by me: not yet** means that the page was written from my old papers and published texts with help from an AI assistant, and I have not gone through it yet.", "",
-           "| Year | Title | For | Listen | Score |", "|---|---|---|---|---|"]
-    out += [f"| {w['year']} | [{w['title']}](#{w['id']}) | {w['instruments']} | {link('YouTube', w['listen'])} | {link('MuseScore', w['score'])} |" for w in works]
+           "| Year | Title | For | Length | Listen | Score |", "|---|---|---|---|---|---|"]
+    out += [f"| {w['year']} | [{w['title']}]({'works/' + w['id'] + '.md' if bare(w) else '#' + w['id']}) | {w['instruments']} | {w['duration']} "
+            f"| {link('YouTube', w['listen'])} | {link('MuseScore', w['score'])} |" for w in works]
     for w in works:
+        if bare(w):
+            continue
         rows = [("Year", w["year"]), ("Year is based on", w["year_basis"]), ("For", w["instruments"]), ("Kind", w["kind"]), ("Part of", w["set"]),
                 ("Written at", w["written_at"] or TBA), ("Length", w["duration"]), ("Bars", w["bars"]), ("Listen", link("YouTube", w["listen"])),
                 ("Score", link("MuseScore", w["score"])), ("Read more", link("christopheryamba.com", w["page"])), ("STIM", stim(w)),
                 ("Checked by me", "yes" if w["checked"] == "yes" else "not yet")]
-        text = re.sub(r"\]\((?!https?:|#)([^)]+)\.md\)", r"](#\1)", re.sub(r"^#", "##", w["text"], flags=re.M))
+        text = re.sub(r"\]\((?!https?:|#)([^)]+)\.md\)", r"](works/\1.md)", re.sub(r"^#", "##", w["text"], flags=re.M))
         out += ["", f'<a id="{w["id"]}"></a>', "", f"## {w['title']}", "", "| | |", "|---|---|"]
         out += [f"| {k} | {v} |" for k, v in rows if v] + ["", text]
     return "\n".join(out) + "\n"
 
 
 def stim(w):
-    bits = [w["stim"][0].upper() + w["stim"][1:]]
-    if w["stim_title"]:
-        bits.append(f'title {w["stim_title"]}')
-    if w["stim_id"]:
-        bits.append(f'work number {w["stim_id"]}')
-    if w["iswc"]:
-        bits.append(f'ISWC {w["iswc"]}')
-    return ", ".join(bits)
+    if not w["stim_id"]:
+        return w["stim"][0].upper() + w["stim"][1:]
+    same = w["stim_title"].lower() == w["title"].lower()
+    return ", ".join([f'Work number {w["stim_id"]}'] + [f'ISWC {w["iswc"]}'] * bool(w["iswc"]) + [f'title {w["stim_title"]}'] * (not same))
 
 
 def stim_page(works):
+    there = sorted((w for w in works if w["stim_id"]), key=lambda w: w["stim_title"])
+    rest = [w for w in works if not w["stim_id"]]
     out = ["# STIM", "",
-           "[STIM](https://www.stim.se/en) is the Swedish society that looks after the rights of composers. I am a member.", "",
-           "The goal is one record here for each work registered at STIM. The rules:", "",
-           "- **One composition, one row.** Recordings and arrangements stand inside their composition and have no row of their own.",
-           "- **Music made by an AI model is not registered**, and is not in this catalogue.",
-           "- STIM has more of my works than this list has yet. The two will be matched, and missing works added, when I sync them.",
-           "- An empty number means that it has not been copied from STIM yet. It is never guessed.", "",
-           "| Composition | Year | Status | Title at STIM | Work number | ISWC |", "|---|---|---|---|---|---|"]
-    out += [f"| [{w['title']}](works/{w['id']}.md) | {w['year']} | {w['stim']} | {w['stim_title']} | {w['stim_id']} | {w['iswc']} |" for w in works]
+           "[STIM](https://www.stim.se/en) is the Swedish society that looks after the rights of composers. I am a member. This page matches my",
+           f"works in STIM's register, as it was on {SYNCED}, one to one with this catalogue.", "",
+           "- **One work at STIM, one file here.** Recordings and arrangements stand inside their composition.",
+           "- **I composed all of it myself.** No AI took part in composing any work on this page.",
+           "- The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.",
+           "- Nothing is guessed. An empty field is empty at STIM too.", "",
+           f"## Registered: {len(there)} works", "", "| Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |", "|---|---|---|---|---|---|"]
+    out += [f"| {w['stim_title']} | [{w['title']}](works/{w['id']}.md) | {w['stim_id']} | {w['iswc']} | {w['stim_alt']} | {w['stim_artist']} |" for w in there]
+    out += ["", f"## Not registered yet: {len(rest)} works", "", "| Composition | Year | For |", "|---|---|---|"]
+    out += [f"| [{w['title']}](works/{w['id']}.md) | {w['year']} | {w['instruments']} |" for w in rest]
     return "\n".join(out) + "\n"
 
 
@@ -90,7 +99,14 @@ def catalog(works):
     items = []
     for w in works:
         d = {"@type": "MusicComposition", "@id": f"{REPO}/blob/main/works/{w['id']}.md", "name": w["title"], "composer": {"@type": "Person", "name": "Christopher Yamba"},
-             "copyrightHolder": {"@type": "Person", "name": "Christopher Yamba"}, "description": f"For {w['instruments']}", "creditText": "© Christopher Yamba. All rights reserved."}
+             "copyrightHolder": {"@type": "Person", "name": "Christopher Yamba"}, "creditText": "© Christopher Yamba. All rights reserved."}
+        if w["instruments"] != TBA:
+            d["description"] = f"For {w['instruments']}"
+        other = [x for x in w["stim_alt"].split(", ") if x]
+        if other:
+            d["alternateName"] = other
+        if w["stim_id"]:
+            d["identifier"] = {"@type": "PropertyValue", "propertyID": "STIM work number", "value": w["stim_id"]}
         if re.fullmatch(r"\d{4}", w["year"]):
             d["dateCreated"] = w["year"]
         if w["iswc"]:
@@ -114,7 +130,16 @@ def links():
             assert (f.parent / target).exists(), f"{f.relative_to(ROOT)}: no such file: {target}"
 
 
+def numbers(works):
+    for k in ("stim_id", "iswc"):
+        seen = [w[k] for w in works if w[k]]
+        assert len(seen) == len(set(seen)), f"the same {k} stands in two files"
+    for w in works:
+        assert not w["iswc"] or re.fullmatch(r"T-\d{3}\.\d{3}\.\d{3}-\d", w["iswc"]), f"{w['id']}: odd ISWC"
+
+
 works = sorted(map(read, (ROOT / "works").glob("*.md")), key=when)
+numbers(works)
 stale = []
 for name, text in {"COMPOSITIONS.md": compositions(works), "STIM.md": stim_page(works), "catalog.json": catalog(works)}.items():
     path = ROOT / name
@@ -124,4 +149,4 @@ for name, text in {"COMPOSITIONS.md": compositions(works), "STIM.md": stim_page(
         path.write_text(text)
 assert not stale, f"out of date, run tools/build.py: {stale}"
 links()
-print(f"{len(works)} compositions, {sum(bool(w['listen']) for w in works)} to listen to, all checks passed")
+print(f"{len(works)} compositions, {sum(bool(w['stim_id']) for w in works)} at STIM, {sum(bool(w['listen']) for w in works)} to listen to, all checks passed")

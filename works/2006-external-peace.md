@@ -11,10 +11,12 @@ bars:
 listen: https://www.youtube.com/watch?v=clzeMb4QDTI
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: EXTERNAL PEACE
+stim_id: 201956114
+iswc: T-346.956.193-7
+stim_alt:
+stim_artist: Christopher Yamba
 checked: no
 ---
 

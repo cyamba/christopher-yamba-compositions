@@ -6,15 +6,17 @@ kind: Solo
 year_basis: my composition portfolio, April 1999
 written_at:
 set:
-duration:
+duration: 6:40
 bars:
 listen:
 score:
 page:
-stim: not matched yet
-stim_title:
-stim_id:
-iswc:
+stim: registered
+stim_title: TELLUS
+stim_id: 5958301
+iswc: T-912.278.109-3
+stim_alt:
+stim_artist:
 checked: no
 ---
 
