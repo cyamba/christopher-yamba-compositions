@@ -19,7 +19,7 @@ From 2006 or earlier, under the name Voodoo Man. The album is not published yet.
 3. [Back to Voodoo](works/2006-back-to-voodoo.md)
 4. [Spirits Awakening](works/2006-spirits-awakening.md)
 5. [Twelvelings](works/2006-twelvelings.md)
-6. [Da Yamba Code](works/the-yamba-code.md)
+6. [Da Yamba Code](works/2006-da-yamba-code.md)
 7. [Rapid Eye Movement](works/2006-rapid-eye-movement.md)
 8. [Intergalactic Revolutions](works/2006-intergalactic-revolutions.md)
 

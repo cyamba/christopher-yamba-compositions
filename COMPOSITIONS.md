@@ -32,6 +32,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2006 or earlier | [Back to Voodoo](#2006-back-to-voodoo) | To be added | 5:54 |  |  |
 | 2006 or earlier | [Backward Path](#2006-backward-path) | To be added | 1:44 |  |  |
 | 2006 or earlier | [Cosmic Love Is Invariant Under Reversion](#2006-cosmic-love-is-invariant-under-reversion) | To be added | 5:26 |  |  |
+| 2006 or earlier | [Da Yamba Code](#2006-da-yamba-code) | To be added | 14:07 |  |  |
 | 2006 or earlier | [Intergalactic Revolutions](#2006-intergalactic-revolutions) | To be added | 6:18 |  |  |
 | 2006 or earlier | [Rapid Eye Movement](#2006-rapid-eye-movement) | To be added | 4:37 |  |  |
 | 2006 or earlier | [Spirits Awakening](#2006-spirits-awakening) | To be added | 7:21 |  |  |
@@ -92,6 +93,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | To be added | [Innocence](works/innocence.md) | To be added | 5:07 |  |  |
 | To be added | [Intergalactic Evolution](works/intergalactic-evolution.md) | To be added | 6:18 |  |  |
 | To be added | [Internal War (Instrumental Version)](#internal-war-instrumental-version) | To be added | 2:58 |  |  |
+| To be added | [Interstellar Love Path](#interstellar-love-path) | Recording with special effects |  |  |  |
 | To be added | [Into the Light](works/into-the-light.md) | To be added | 1:12 |  |  |
 | To be added | [Introspective Archeology](works/introspective-archeology.md) | To be added | 10:00 |  |  |
 | To be added | [Invisible Sounds](works/invisible-sounds.md) | To be added | 4:12 |  |  |
@@ -379,7 +381,7 @@ perfect harmony with each other, eye to eye, like a love relation between celest
 | STIM | Not registered yet |
 | Checked by me | not yet |
 
-Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The score is preserved.
+Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The score is preserved. The manuscript is dated November 1998 and has a second name, *Ökendimman*, Swedish for "The Desert Mist".
 
 <a id="1998-lost-caravan"></a>
 
@@ -478,7 +480,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | STIM | Not registered yet |
 | Checked by me | not yet |
 
-Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The handwritten manuscript is preserved.
+Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The handwritten manuscript is preserved. It is dated February 1999.
 
 <a id="1999-echo"></a>
 
@@ -540,10 +542,10 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Band with drums, bass, electric guitar and Rhodes |
 | Kind | Jazz and fusion |
 | Written at | To be added |
-| STIM | Work number 3338288, ISWC T-912.197.604-3, title INTERSTELLAR LOVE PATH |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
-At STIM, *The Path* is the alternative title of *Interstellar Love Path*. Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
+Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. Played backwards and with some special effects, its recording became another composition, [Interstellar Love Path](works/interstellar-love-path.md).
 
 <a id="1999-through-the-smoke"></a>
 
@@ -668,6 +670,24 @@ A track on my album *Voodoo IV*.
 | Checked by me | not yet |
 
 A track on my album *Voodoo IV*.
+
+<a id="2006-da-yamba-code"></a>
+
+## Da Yamba Code
+
+| | |
+|---|---|
+| Year | 2006 or earlier |
+| Year is based on | the dates of the album files |
+| For | To be added |
+| Kind | To be added |
+| Part of | Voodoo IV |
+| Written at | To be added |
+| Length | 14:07 |
+| STIM | Work number 3338232, ISWC T-912.197.595-9 |
+| Checked by me | not yet |
+
+A 14 minute track on my album *Voodoo IV*. It is not the same work as my piano piece [The Yamba Code](works/the-yamba-code.md).
 
 <a id="2006-intergalactic-revolutions"></a>
 
@@ -997,6 +1017,24 @@ At STIM it is also called "Twelvetone Invention II".
 
 The instrumental version of [*Internal War*](works/2004-internal-war.md). STIM has it as a work of its own.
 
+<a id="interstellar-love-path"></a>
+
+## Interstellar Love Path
+
+| | |
+|---|---|
+| Year | To be added |
+| Year is based on | to be added |
+| For | Recording with special effects |
+| Kind | To be added |
+| Written at | To be added |
+| STIM | Work number 3338288, ISWC T-912.197.604-3 |
+| Checked by me | not yet |
+
+*Interstellar Love Path* is the recording of [The Path](works/1999-the-path.md) played backwards, with some special effects. The two are distinct compositions.
+
+STIM still lists "The Path" as another title of this work. That is still to be corrected.
+
 <a id="the-yamba-code"></a>
 
 ## The Yamba Code
@@ -1010,10 +1048,10 @@ The instrumental version of [*Internal War*](works/2004-internal-war.md). STIM h
 | Written at | To be added |
 | Length | 3:25 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=oy-liQX0hzk) |
-| STIM | Work number 3338232, ISWC T-912.197.595-9, title DA YAMBA CODE |
+| STIM | Not registered yet |
 | Checked by me | not yet |
 
-The piano recording was published in May 2021. "Da Yamba Code" is a 14 minute track on my album *Voodoo IV*, from 2006 or earlier, and that is the title registered at STIM. How the two belong together is still to be written down.
+The piano recording was published in May 2021. It is not the same work as [Da Yamba Code](works/2006-da-yamba-code.md), a track on my album *Voodoo IV*.
 
 ### More recordings
 

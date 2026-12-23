@@ -441,16 +441,7 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Band with drums, bass, electric guitar and Rhodes",
-   "alternateName": [
-    "The Path"
-   ],
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "3338288"
-   },
-   "dateCreated": "1999",
-   "iswcCode": "T-912.197.604-3"
+   "dateCreated": "1999"
   },
   {
    "@type": "MusicComposition",
@@ -606,6 +597,33 @@
     "value": "3338174"
    },
    "iswcCode": "T-912.197.587-9",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Voodoo IV"
+   }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2006-da-yamba-code.md",
+   "name": "Da Yamba Code",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "alternateName": [
+    "The Da Yamba Code"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338232"
+   },
+   "iswcCode": "T-912.197.595-9",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "Voodoo IV"
@@ -1970,6 +1988,30 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/interstellar-love-path.md",
+   "name": "Interstellar Love Path",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Recording with special effects",
+   "alternateName": [
+    "The Path"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338288"
+   },
+   "iswcCode": "T-912.197.604-3"
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/into-the-light.md",
    "name": "Into the Light",
    "composer": {
@@ -2571,15 +2613,6 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano",
-   "alternateName": [
-    "The Da Yamba Code"
-   ],
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "3338232"
-   },
-   "iswcCode": "T-912.197.595-9",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "The Yamba Code",

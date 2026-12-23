@@ -20,4 +20,4 @@ stim_artist:
 checked: no
 ---
 
-Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The score is preserved.
+Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The score is preserved. The manuscript is dated November 1998 and has a second name, *Ökendimman*, Swedish for "The Desert Mist".

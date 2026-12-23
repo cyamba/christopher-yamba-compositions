@@ -11,13 +11,13 @@ bars:
 listen:
 score:
 page:
-stim: registered
-stim_title: INTERSTELLAR LOVE PATH
-stim_id: 3338288
-iswc: T-912.197.604-3
-stim_alt: The Path
-stim_artist: Voodoo Man
+stim: not registered yet
+stim_title:
+stim_id:
+iswc:
+stim_alt:
+stim_artist:
 checked: no
 ---
 
-At STIM, *The Path* is the alternative title of *Interstellar Love Path*. Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
+Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. Played backwards and with some special effects, its recording became another composition, [Interstellar Love Path](interstellar-love-path.md).

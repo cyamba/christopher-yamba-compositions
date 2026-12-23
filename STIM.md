@@ -32,7 +32,7 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | COSMIC TWIN | [Cosmic Twin](works/cosmic-twin.md) | 3338342 | T-912.197.611-2 | Twelvetone Invention Ii |  |
 | COTTONFIELD BLUES | [Cottonfield Blues](works/cottonfield-blues.md) | 3821173 | T-912.206.530-9 | Amazing Grace Backwards | Voodoo Man |
 | CRYSTAL HARP IDEAS | [Crystal Harp Ideas](works/crystal-harp-ideas.md) | 201956149 | T-346.958.927-9 |  | Christopher Yamba |
-| DA YAMBA CODE | [The Yamba Code](works/the-yamba-code.md) | 3338232 | T-912.197.595-9 | The Da Yamba Code | Voodoo Man |
+| DA YAMBA CODE | [Da Yamba Code](works/2006-da-yamba-code.md) | 3338232 | T-912.197.595-9 | The Da Yamba Code | Voodoo Man |
 | DAD ADDS HA | [Dad Adds Ha](works/dad-adds-ha.md) | 5984674 | T-002.969.425-4 | As Add Adhd I |  |
 | DAD HAD SAD | [Dad Had Sad](works/dad-had-sad.md) | 5984679 | T-002.969.426-5 | As Add Adhd Ii |  |
 | DEATH WISH | [Death Wish](works/death-wish.md) | 5984880 | T-912.279.108-6 |  |  |
@@ -70,7 +70,7 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | INTERGALACTIC REVOLUTIONS | [Intergalactic Revolutions](works/2006-intergalactic-revolutions.md) | 3338253 | T-912.197.598-2 |  | Voodoo Man |
 | INTERNAL WAR | [Internal War](works/2004-internal-war.md) | 3338397 | T-001.615.792-8 | Loop Mil Potest | Voodoo Man |
 | INTERNAL WAR (INSTRUMENTAL VERSION) | [Internal War (Instrumental Version)](works/internal-war-instrumental-version.md) | 3729378 | T-001.615.799-5 |  | Voodoo Man |
-| INTERSTELLAR LOVE PATH | [The Path](works/1999-the-path.md) | 3338288 | T-912.197.604-3 | The Path | Voodoo Man |
+| INTERSTELLAR LOVE PATH | [Interstellar Love Path](works/interstellar-love-path.md) | 3338288 | T-912.197.604-3 | The Path | Voodoo Man |
 | INTO THE LIGHT | [Into the Light](works/into-the-light.md) | 5984681 | T-912.279.081-2 | As.. The Unsolved Equation Gets Solved. |  |
 | INTROSPECTIVE ARCHEOLOGY | [Introspective Archeology](works/introspective-archeology.md) | 3823613 | T-912.206.631-3 |  | Voodoo Man |
 | INVISIBLE SOUNDS | [Invisible Sounds](works/invisible-sounds.md) | 4317069 | T-002.970.025-1 | Invisible Sounds, Sounds Prelude 1 | Christopher Bawa Yamba |
@@ -121,7 +121,7 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 13 works
+## Not registered yet: 15 works
 
 | Composition | Year | For |
 |---|---|---|
@@ -135,6 +135,8 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | [Blue Encryption](works/1999-blue-encryption.md) | 1999 | Tenor saxophone |
 | [Echo](works/1999-echo.md) | 1999 | Three horns in F |
 | [Nocturnal Contemplation](works/1999-nocturnal-contemplation.md) | 1999 | String quartet |
+| [The Path](works/1999-the-path.md) | 1999 | Band with drums, bass, electric guitar and Rhodes |
 | [Through the Smoke](works/1999-through-the-smoke.md) | 1999 | Piano and tenor saxophone |
 | [Twelve](works/1999-twelve.md) | 1999 | Piano or harpsichord |
 | [Vooda](works/1999-vooda.md) | 1999 | Computer and MIDI saxophone quartet |
+| [The Yamba Code](works/the-yamba-code.md) | To be added | Piano |

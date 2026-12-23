@@ -20,4 +20,4 @@ stim_artist:
 checked: no
 ---
 
-Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The handwritten manuscript is preserved.
+Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. The handwritten manuscript is preserved. It is dated February 1999.
