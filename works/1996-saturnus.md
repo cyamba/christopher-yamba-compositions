@@ -27,7 +27,7 @@ piece was composed along with "The Planets" compositions, same year, 1996.
 
 ## Story
 
-In 2026 the score was restored from my printed pages with help from an AI assistant. I settled the open places in the old print, the
+I wrote it while I studied composition with Peter Lyne at Kapellsbergs musikskola. In 2026 the score was restored from my printed pages with help from an AI assistant. I settled the open places in the old print, the
 tempo and the sound of the piano by ear. The print says *vivace*, without a number.
 
 ## What to listen for
