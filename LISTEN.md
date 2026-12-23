@@ -2,6 +2,8 @@
 
 Every link is free to play on YouTube.
 
+[![Venus for piano, 1996. Click to listen on YouTube](images/venus.png)](https://www.youtube.com/watch?v=uqWlmXXAO0A)
+
 ## By mood
 
 | You want | Listen to | Length |

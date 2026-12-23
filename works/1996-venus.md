@@ -43,5 +43,5 @@ and the sound is sampled instruments. The piano still plays every note of the or
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|
 | Warm Strings | Piano and orchestra | 2:23 | [YouTube](https://www.youtube.com/watch?v=jZkbdIt8U1M) | [MuseScore](https://musescore.com/user/37966796/scores/42322210) |
-| Singing Strings | Piano, strings and harp | 2:23 | [YouTube](https://www.youtube.com/watch?v=bQuaezrGjjQ) | [MuseScore](https://musescore.com/user/37966796/scores/42322275) |
+| Singing Strings | Piano and orchestra, no woodwinds | 2:23 | [YouTube](https://www.youtube.com/watch?v=bQuaezrGjjQ) | [MuseScore](https://musescore.com/user/37966796/scores/42322275) |
 | Trembling Strings | Piano and orchestra | 2:23 | [YouTube](https://www.youtube.com/watch?v=0VCT-YpS8vI) | [MuseScore](https://musescore.com/user/37966796/scores/42322305) |
