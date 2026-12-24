@@ -1,6 +1,6 @@
 ---
 title: Ganymedes
-year: 1990s
+year: 1996
 instruments: Piano, piccolo and cello
 kind: Chamber
 year_basis: my own account

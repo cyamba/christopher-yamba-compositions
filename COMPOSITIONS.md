@@ -5,11 +5,11 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 
 | Year | Title | For | Length | Listen | Score |
 |---|---|---|---|---|---|
-| 1990s | [Ganymedes](#1990s-ganymedes) | Piano, piccolo and cello |  |  |  |
 | 1994 | [Epic](#1994-epic) | Piano and orchestra | 30:00 |  |  |
 | 1994 | [Guitar piece (title to be found)](#1994-guitar-piece) | Guitar |  |  |  |
 | 1995 | [Experiment nr 1, för klarinett](#1995-experiment-nr-1) | Clarinet |  |  |  |
 | 1995 | [Fantasi för flöjt](#1995-fantasi-for-flojt) | Flute | 5:30 |  |  |
+| 1996 | [Ganymedes](#1990s-ganymedes) | Piano, piccolo and cello |  |  |  |
 | 1996 | [Merkurius](#1996-merkurius) | Piano | 1:32 | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
 | 1996 | [Venus](#1996-venus) | Piano | 2:22 | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
 | 1996 | [Saturnus](#1996-saturnus) | Piano | 1:24 | [YouTube](https://www.youtube.com/watch?v=tF4mwa2Cs2Q) |  |
@@ -129,23 +129,6 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | To be added | [Voodoom](works/voodoom.md) | To be added | 5:55 |  |  |
 | To be added | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | To be added | 3:30 |  |  |
 
-<a id="1990s-ganymedes"></a>
-
-## Ganymedes
-
-| | |
-|---|---|
-| Year | 1990s |
-| Year is based on | my own account |
-| For | Piano, piccolo and cello |
-| Kind | Chamber |
-| Part of | The Planets |
-| Written at | To be added |
-| STIM | Work number 202614077 |
-| Checked by me | not yet |
-
-Named after one of Jupiter's moons. It belongs with *The Planets*.
-
 <a id="1994-epic"></a>
 
 ## Epic
@@ -211,6 +194,23 @@ The title is Swedish for "Experiment No. 1, for clarinet". The handwritten and s
 | Checked by me | not yet |
 
 The title is Swedish for "Fantasy for flute". The handwritten manuscript is preserved.
+
+<a id="1990s-ganymedes"></a>
+
+## Ganymedes
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | my own account |
+| For | Piano, piccolo and cello |
+| Kind | Chamber |
+| Part of | The Planets |
+| Written at | To be added |
+| STIM | Work number 202614077 |
+| Checked by me | not yet |
+
+Named after one of Jupiter's moons. It belongs with *The Planets*.
 
 <a id="1996-merkurius"></a>
 
