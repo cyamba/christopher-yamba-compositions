@@ -18,30 +18,6 @@
  "hasPart": [
   {
    "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1990s-ganymedes.md",
-   "name": "Ganymedes",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "description": "For Piano, piccolo and cello",
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "202614077"
-   },
-   "isPartOf": {
-    "@type": "CreativeWork",
-    "name": "The Planets"
-   }
-  },
-  {
-   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1994-epic.md",
    "name": "Epic",
    "composer": {
@@ -122,6 +98,31 @@
    },
    "dateCreated": "1995",
    "iswcCode": "T-347.244.845-2"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1990s-ganymedes.md",
+   "name": "Ganymedes",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano, piccolo and cello",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202614077"
+   },
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   }
   },
   {
    "@type": "MusicComposition",
