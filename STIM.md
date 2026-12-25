@@ -1,14 +1,14 @@
 # STIM
 
 [STIM](https://www.stim.se/en) is the Swedish society that looks after the rights of composers. I am a member. This page matches my
-works in STIM's register, as it was on 23 December 2026, one to one with this catalogue.
+works in STIM's register, as it was on 24 December 2026, one to one with this catalogue.
 
 - **One work at STIM, one file here.** Recordings and arrangements stand inside their composition.
-- **I composed all of it myself.** No AI took part in composing any work on this page.
+- **I composed all of it myself.** One work, *King: Jupiter*, is orchestrated with Claude Code, an AI assistant. The others are made without AI.
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 111 works
+## Registered: 114 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -75,10 +75,13 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | INTO THE LIGHT | [Into the Light](works/into-the-light.md) | 5984681 | T-912.279.081-2 | As.. The Unsolved Equation Gets Solved. |  |
 | INTROSPECTIVE ARCHEOLOGY | [Introspective Archeology](works/introspective-archeology.md) | 3823613 | T-912.206.631-3 |  | Voodoo Man |
 | INVISIBLE SOUNDS | [Invisible Sounds](works/invisible-sounds.md) | 4317069 | T-002.970.025-1 | Invisible Sounds, Sounds Prelude 1 | Christopher Bawa Yamba |
+| JUPITER | [Jupiter](works/1996-jupiter.md) | 202659960 |  |  |  |
 | KAT SONG I | [Kat Song I](works/kat-song-i.md) | 5984797 | T-912.279.099-2 | Kat |  |
+| KING: JUPITER | [King: Jupiter](works/2026-king-jupiter.md) | 202661729 |  |  |  |
 | LISTEN TO ME | [Listen to Me](works/listen-to-me.md) | 5958322 | T-912.278.116-2 |  |  |
 | LONELY DANCE | [Lonely Dance](works/lonely-dance.md) | 5958342 | T-912.278.124-2 |  |  |
 | LOST CARAVAN | [Lost Caravan](works/1998-lost-caravan.md) | 3338360 | T-912.197.616-7 |  |  |
+| MARS | [Mars](works/1996-mars.md) | 202659879 |  |  |  |
 | MERKURIUS | [Merkurius](works/1996-merkurius.md) | 202555080 |  | The Planets No 1 Merkurius | Christopher Yamba |
 | MOVE ON | [Move On](works/1999-move-on.md) | 3338370 | T-002.968.159-1 |  | Modjo Sweet |
 | MR KEEP TRYIN MAN | [Mr Keep Tryin Man](works/mr-keep-tryin-man.md) | 5958376 | T-912.278.132-2 |  | Modjo Sweet |
@@ -124,12 +127,15 @@ works in STIM's register, as it was on 23 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 12 works
+## Not registered yet: 15 works
 
 | Composition | Year | For |
 |---|---|---|
 | [Guitar piece (title to be found)](works/1994-guitar-piece.md) | 1994 | Guitar |
 | [Experiment nr 1, för klarinett](works/1995-experiment-nr-1.md) | 1995 | Clarinet |
+| [Uranus](works/1996-uranus.md) | 1996 | Piano |
+| [Neptunus](works/1996-neptunus.md) | 1996 | Piano |
+| [Pluto](works/1996-pluto.md) | 1996 | Piano |
 | [Colour Etude No. 1](works/1998-colour-etude-1.md) | 1998 | Guitar |
 | [Ron Rhodes Do](works/1998-ron-rhodes-do.md) | 1998 | Two Rhodes pianos |
 | [Blue Encryption](works/1999-blue-encryption.md) | 1999 | Tenor saxophone |

@@ -1,6 +1,6 @@
 # Compositions by Christopher Yamba
 
-All music © Christopher Yamba. All rights reserved. I composed every work here myself, without AI. This page is built from the files in [works/](works/), oldest first, and then those whose year is not written down yet.
+All music © Christopher Yamba. All rights reserved. I composed every work here myself. The orchestra versions from 2026 are orchestrated with Claude Code, an AI assistant. The other works are made without AI. This page is built from the files in [works/](works/), oldest first, and then those whose year is not written down yet.
 **To be added** means that I have not written it down yet. **Checked by me: not yet** means that the page was written from my old papers and published texts with help from an AI assistant, and I have not gone through it yet.
 
 | Year | Title | For | Length | Listen | Score |
@@ -12,7 +12,12 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1996 | [Ganymedes](#1990s-ganymedes) | Piano, piccolo and cello |  |  |  |
 | 1996 | [Merkurius](#1996-merkurius) | Piano | 1:32 | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
 | 1996 | [Venus](#1996-venus) | Piano | 2:22 | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
-| 1996 | [Saturnus](#1996-saturnus) | Piano | 1:24 | [YouTube](https://www.youtube.com/watch?v=tF4mwa2Cs2Q) |  |
+| 1996 | [Mars](#1996-mars) | Piano | 3:06 | [YouTube](https://www.youtube.com/watch?v=52Qz0-qN6YE) | [MuseScore](https://musescore.com/user/37966796/scores/42437235) |
+| 1996 | [Jupiter](#1996-jupiter) | Piano | 8:43 | [YouTube](https://www.youtube.com/watch?v=rRmXJ3LJI6I) | [MuseScore](https://musescore.com/user/37966796/scores/42448866) |
+| 1996 | [Saturnus](#1996-saturnus) | Piano | 1:24 | [YouTube](https://www.youtube.com/watch?v=tF4mwa2Cs2Q) | [MuseScore](https://musescore.com/user/37966796/scores/42470121) |
+| 1996 | [Uranus](#1996-uranus) | Piano | 3:06 | [YouTube](https://www.youtube.com/watch?v=56roUkwnPlE) | [MuseScore](https://musescore.com/user/37966796/scores/42453687) |
+| 1996 | [Neptunus](#1996-neptunus) | Piano | 1:21 | [YouTube](https://www.youtube.com/watch?v=td1OabwN8QY) | [MuseScore](https://musescore.com/user/37966796/scores/42468594) |
+| 1996 | [Pluto](#1996-pluto) | Piano | 5:50 | [YouTube](https://www.youtube.com/watch?v=N90-Fs_wEjM) | [MuseScore](https://musescore.com/user/37966796/scores/42449637) |
 | 1998 | [Charon](#1998-charon) | Piano | 6:03 | [YouTube](https://www.youtube.com/watch?v=cVNLJLpzenE) |  |
 | 1998 | [Colour Etude No. 1](#1998-colour-etude-1) | Guitar |  |  |  |
 | 1998 | [Lost Caravan](#1998-lost-caravan) | MIDI orchestra | 3:39 |  |  |
@@ -51,6 +56,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2014 | [Piano Improvisation 2014-09-05](#2014-piano-improvisation-09-05) | Piano | 4:11 | [YouTube](https://www.youtube.com/watch?v=5-0HQjApumk) |  |
 | 2014 | [Piano Improvisation 2014-09-09](#2014-piano-improvisation-09-09) | Piano | 2:00 | [YouTube](https://www.youtube.com/watch?v=0mQkh0MqzTs) |  |
 | 2020 | [Circadian Light Cycles](#2020-circadian-light-cycles) | Piano | 1:01 | [YouTube](https://www.youtube.com/watch?v=MjcTy4WUFDA) |  |
+| 2026 | [King: Jupiter](#2026-king-jupiter) | Orchestra | 10:22 | [YouTube](https://www.youtube.com/watch?v=qDXoYQ8oe38) | [MuseScore](https://musescore.com/user/37966796/scores/42449496) |
 | To be added | [A Dream of Something Else](works/a-dream-of-something-else.md) | To be added | 2:33 |  |  |
 | To be added | [Above It All](works/above-it-all.md) | To be added | 2:42 |  |  |
 | To be added | [Accepting You](works/accepting-you.md) | To be added | 4:30 |  |  |
@@ -263,8 +269,7 @@ scale, each exactly once.
 
 ### Arrangements
 
-The composition is mine in all of them. The orchestrations were made with an AI assistant (Claude) from my score in December 2026,
-and the sound is sampled instruments.
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
 
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|
@@ -311,14 +316,81 @@ concerts there. In 2026 the score was restored from my printed pages with help f
 
 ### Arrangements
 
-The composition is mine in all of them. The orchestrations were made with an AI assistant (Claude) from my score in December 2026,
-and the sound is sampled instruments. The piano still plays every note of the original.
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments. The piano still plays every note of the original.
 
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|
 | Warm Strings | Piano and orchestra | 2:23 | [YouTube](https://www.youtube.com/watch?v=jZkbdIt8U1M) | [MuseScore](https://musescore.com/user/37966796/scores/42322210) |
 | Singing Strings | Piano and orchestra, no woodwinds | 2:23 | [YouTube](https://www.youtube.com/watch?v=bQuaezrGjjQ) | [MuseScore](https://musescore.com/user/37966796/scores/42322275) |
 | Trembling Strings | Piano and orchestra | 2:23 | [YouTube](https://www.youtube.com/watch?v=0VCT-YpS8vI) | [MuseScore](https://musescore.com/user/37966796/scores/42322305) |
+
+<a id="1996-mars"></a>
+
+## Mars
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Solo |
+| Part of | The Planets, No. 4 |
+| Written at | Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola |
+| Length | 3:06 |
+| Bars | 47 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=52Qz0-qN6YE) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42437235) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#mars) |
+| STIM | Work number 202659879 |
+| Checked by me | not yet |
+
+### About the piece
+
+The harsh but beautiful planet that has inspired the imagination of humans throughout decades.
+
+### For orchestra
+
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| Night Winds | 4:14 | [YouTube](https://www.youtube.com/watch?v=pNf80dMsH3g) | [MuseScore](https://musescore.com/user/37966796/scores/42437436) |
+| Phobos | 1:52 | [YouTube](https://www.youtube.com/watch?v=OhI8NKr5c1c) | [MuseScore](https://musescore.com/user/37966796/scores/42437502) |
+| Olympus | 3:21 | [YouTube](https://www.youtube.com/watch?v=LsMNELVW_JU) | [MuseScore](https://musescore.com/user/37966796/scores/42437607) |
+
+<a id="1996-jupiter"></a>
+
+## Jupiter
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Solo |
+| Part of | The Planets, No. 5 |
+| Written at | Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola |
+| Length | 8:43 |
+| Bars | 152 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=rRmXJ3LJI6I) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42448866) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#jupiter) |
+| STIM | Work number 202659960 |
+| Checked by me | not yet |
+
+### About the piece
+
+The largest of planets might have its fragilities.
+
+### For orchestra
+
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| Endymega | 12:01 | [YouTube](https://www.youtube.com/watch?v=RfexwP1Ajvs) | [MuseScore](https://musescore.com/user/37966796/scores/42452736) |
+| Storm | 9:30 | [YouTube](https://www.youtube.com/watch?v=F-Ex006FIds) | [MuseScore](https://musescore.com/user/37966796/scores/42449193) |
+| King, [a work of its own](works/2026-king-jupiter.md) | 10:22 | [YouTube](https://www.youtube.com/watch?v=qDXoYQ8oe38) | [MuseScore](https://musescore.com/user/37966796/scores/42449496) |
 
 <a id="1996-saturnus"></a>
 
@@ -335,6 +407,7 @@ and the sound is sampled instruments. The piano still plays every note of the or
 | Length | 1:24 |
 | Bars | 58 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=tF4mwa2Cs2Q) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42470121) |
 | STIM | Work number 202614086 |
 | Checked by me | not yet |
 
@@ -362,14 +435,105 @@ the end.
 
 ### Arrangements
 
-The composition is mine in all of them. The orchestrations were made with an AI assistant (Claude) from my score in December 2026,
-and the sound is sampled instruments.
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
 
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|
 | Rings | Orchestra, as fast as the piano | 1:28 | [YouTube](https://www.youtube.com/watch?v=Uv-WS0sK_UU) | |
 | Moons | Orchestra, at two thirds of the speed | 2:13 | [YouTube](https://www.youtube.com/watch?v=TyI_orUq8s4) | |
 | Giant | Orchestra, a little slower than the piano | 1:45 | [YouTube](https://www.youtube.com/watch?v=05-8cYgqsTk) | |
+
+<a id="1996-uranus"></a>
+
+## Uranus
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Solo |
+| Part of | The Planets, No. 7 |
+| Written at | Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola |
+| Length | 3:06 |
+| Bars | 91 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=56roUkwnPlE) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42453687) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#uranus) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+### About the piece
+
+*Uranus resurrected* is the original composition, restored. When I printed it out, some of the material was lost, and I wrote that part back from memory. That is why it is called resurrected.
+
+<a id="1996-neptunus"></a>
+
+## Neptunus
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Solo |
+| Part of | The Planets, No. 8 |
+| Written at | Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola |
+| Length | 1:21 |
+| Bars | 20 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=td1OabwN8QY) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42468594) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#neptunus) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+### About the piece
+
+*Neptunus* for piano, No. 8 of The Planets.
+
+### For orchestra
+
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| Tornado | 1:01 | [YouTube](https://www.youtube.com/watch?v=Rgg9tozjNoQ) | [MuseScore](https://musescore.com/user/37966796/scores/42468624) |
+| Sounding | 1:38 | [YouTube](https://www.youtube.com/watch?v=vujOO9myT7Y) | [MuseScore](https://musescore.com/user/37966796/scores/42468660) |
+| Wind | 0:45 | [YouTube](https://www.youtube.com/watch?v=CPmSdW70zeA) | [MuseScore](https://musescore.com/user/37966796/scores/42468738) |
+| Swell | 1:13 | [YouTube](https://www.youtube.com/watch?v=5GRYUUq0SOY) | [MuseScore](https://musescore.com/user/37966796/scores/42468801) |
+
+<a id="1996-pluto"></a>
+
+## Pluto
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Solo |
+| Part of | The Planets, No. 9 |
+| Written at | Stockholm and Härnösand, Sweden, as a student at Kapellsbergs musikskola |
+| Length | 5:50 |
+| Bars | 93 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=N90-Fs_wEjM) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42449637) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#pluto) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+### About the piece
+
+There is a sense of loneliness yet wonder, seeing the rest of the solar system from the far periphery.
+
+### For orchestra
+
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| Undertow | 4:18 | [YouTube](https://www.youtube.com/watch?v=L2lYadXbBfc) | [MuseScore](https://musescore.com/user/37966796/scores/42467247) |
+| Sotto voce | 5:35 | [YouTube](https://www.youtube.com/watch?v=oCTt6d5cmr4) | [MuseScore](https://musescore.com/user/37966796/scores/42469701) |
 
 <a id="1998-charon"></a>
 
@@ -1015,6 +1179,32 @@ Improvised at the piano on 9 September 2014.
 | Checked by me | not yet |
 
 An immediate composition, made while playing, on 16 April 2020. It was inspired by the biology of the circadian rhythm, and by the dance between living things and the cycles of the universe.
+
+<a id="2026-king-jupiter"></a>
+
+## King: Jupiter
+
+| | |
+|---|---|
+| Year | 2026 |
+| Year is based on | published on 24 December 2026 |
+| For | Orchestra |
+| Kind | Orchestral |
+| Part of | The Planets |
+| Written at | To be added |
+| Length | 10:22 |
+| Bars | 152 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=qDXoYQ8oe38) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42449496) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#jupiter) |
+| STIM | Work number 202661729 |
+| Checked by me | not yet |
+
+### About the piece
+
+Composed by Christopher Yamba. Orchestrated with Claude Code.
+
+*King* is my own orchestral composition, made from my piano piece [Jupiter](works/1996-jupiter.md), No. 5 of The Planets. The sound is sampled instruments.
 
 <a id="cosmic-twin"></a>
 

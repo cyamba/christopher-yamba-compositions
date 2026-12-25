@@ -12,4 +12,4 @@ description: Help a listener choose and play music by the composer Christopher Y
 5. If you can open web pages for the person, offer to open the first link.
 
 If a piece has no listening link, say that no recording is published yet, and suggest one that has.
-Say when an orchestral version was orchestrated by an AI assistant. Only link. Never download, convert or copy the music.
+For an orchestra version, give the credit: "Composed by Christopher Yamba. Orchestrated with Claude Code." Only link. Never download, convert or copy the music.

@@ -39,8 +39,7 @@ concerts there. In 2026 the score was restored from my printed pages with help f
 
 ## Arrangements
 
-The composition is mine in all of them. The orchestrations were made with an AI assistant (Claude) from my score in December 2026,
-and the sound is sampled instruments. The piano still plays every note of the original.
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments. The piano still plays every note of the original.
 
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|

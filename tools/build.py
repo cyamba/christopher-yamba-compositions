@@ -16,7 +16,7 @@ KEYS = ["title", "year", "instruments", "kind", "year_basis", "written_at", "set
         "stim", "stim_title", "stim_id", "iswc", "stim_alt", "stim_artist", "checked"]
 NEEDED = ["title", "year", "instruments", "kind", "year_basis", "stim", "checked"]
 TBA = "To be added"
-SYNCED = "23 December 2026"
+SYNCED = "24 December 2026"
 
 
 def read(path):
@@ -50,7 +50,7 @@ def link(text, url):
 
 def compositions(works):
     out = ["# Compositions by Christopher Yamba", "",
-           "All music © Christopher Yamba. All rights reserved. I composed every work here myself, without AI. This page is built from the files in [works/](works/), oldest first, and then those whose year is not written down yet.",
+           "All music © Christopher Yamba. All rights reserved. I composed every work here myself. The orchestra versions from 2026 are orchestrated with Claude Code, an AI assistant. The other works are made without AI. This page is built from the files in [works/](works/), oldest first, and then those whose year is not written down yet.",
            "**To be added** means that I have not written it down yet. **Checked by me: not yet** means that the page was written from my old papers and published texts with help from an AI assistant, and I have not gone through it yet.", "",
            "| Year | Title | For | Length | Listen | Score |", "|---|---|---|---|---|---|"]
     out += [f"| {w['year']} | [{w['title']}]({'works/' + w['id'] + '.md' if bare(w) else '#' + w['id']}) | {w['instruments']} | {w['duration']} "
@@ -82,7 +82,7 @@ def stim_page(works):
            "[STIM](https://www.stim.se/en) is the Swedish society that looks after the rights of composers. I am a member. This page matches my",
            f"works in STIM's register, as it was on {SYNCED}, one to one with this catalogue.", "",
            "- **One work at STIM, one file here.** Recordings and arrangements stand inside their composition.",
-           "- **I composed all of it myself.** No AI took part in composing any work on this page.",
+           "- **I composed all of it myself.** One work, *King: Jupiter*, is orchestrated with Claude Code, an AI assistant. The others are made without AI.",
            "- The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.",
            "- Nothing is guessed. An empty field is empty at STIM too.", "",
            f"## Registered: {len(there)} works", "", "| Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |", "|---|---|---|---|---|---|"]

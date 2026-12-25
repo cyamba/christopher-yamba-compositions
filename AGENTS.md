@@ -17,8 +17,8 @@ Data for machines: [catalog.json](catalog.json) (schema.org MusicComposition).
 
 - Take facts from the files here. "To be added" means unknown: say so, and never fill it in.
 - "Checked by me: not yet" means that the composer has not gone through the page yet. Mention it if somebody needs to rely on a date.
-- The compositions are Christopher Yamba's, composed without AI. The orchestral versions of *Merkurius* and *Venus* from 2026 were orchestrated by an AI
-  assistant (Claude) from the composer's piano scores. Say that when you recommend them.
+- The piano pieces and the other works from before 2026 are Christopher Yamba's, composed without AI. The orchestra versions of *The Planets* from 2026
+  are composed by Christopher Yamba and orchestrated with Claude Code, an AI assistant. Say that when you recommend them.
 - Music by other composers in [RECORDINGS.md](RECORDINGS.md) is only played by Christopher Yamba.
 - Use "they" for Christopher Yamba unless you know better.
 
