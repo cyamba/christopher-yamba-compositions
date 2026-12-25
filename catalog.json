@@ -313,6 +313,14 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano",
+   "alternateName": [
+    "Uranus Resurrected"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202727173"
+   },
    "dateCreated": "1996",
    "isPartOf": {
     "@type": "CreativeWork",
@@ -342,6 +350,14 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano",
+   "alternateName": [
+    "Neptunus (The Planets No. 8)"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202727168"
+   },
    "dateCreated": "1996",
    "isPartOf": {
     "@type": "CreativeWork",
@@ -371,6 +387,14 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano",
+   "alternateName": [
+    "Pluto (The Planets No. 9)"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202727174"
+   },
    "dateCreated": "1996",
    "isPartOf": {
     "@type": "CreativeWork",

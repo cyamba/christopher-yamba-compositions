@@ -48,6 +48,6 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|
-| Rings | Orchestra, as fast as the piano | 1:28 | [YouTube](https://www.youtube.com/watch?v=Uv-WS0sK_UU) | |
-| Moons | Orchestra, at two thirds of the speed | 2:13 | [YouTube](https://www.youtube.com/watch?v=TyI_orUq8s4) | |
-| Giant | Orchestra, a little slower than the piano | 1:45 | [YouTube](https://www.youtube.com/watch?v=05-8cYgqsTk) | |
+| Rings | Orchestra, as fast as the piano | 1:28 | [YouTube](https://www.youtube.com/watch?v=Uv-WS0sK_UU) | [MuseScore](https://musescore.com/user/37966796/scores/42471720) |
+| Moons | Orchestra, at two thirds of the speed | 2:13 | [YouTube](https://www.youtube.com/watch?v=TyI_orUq8s4) | [MuseScore](https://musescore.com/user/37966796/scores/42471684) |
+| Giant | Orchestra, a little slower than the piano | 1:45 | [YouTube](https://www.youtube.com/watch?v=05-8cYgqsTk) | [MuseScore](https://musescore.com/user/37966796/scores/42471774) |
