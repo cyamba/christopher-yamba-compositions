@@ -6,14 +6,14 @@ kind: Electronic
 year_basis: my own memory, Christmas in my first year at Birmingham Conservatoire
 written_at:
 set:
-duration:
+duration: 8:14
 bars:
 listen:
 score:
 page:
-stim: not registered yet
-stim_title:
-stim_id:
+stim: registered
+stim_title: VOODA
+stim_id: 202728476
 iswc:
 stim_alt:
 stim_artist:

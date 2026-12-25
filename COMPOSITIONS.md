@@ -24,7 +24,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1998 | [Never Finished](#1998-never-finished) | 8-part choir |  |  |  |
 | 1998 | [Ron Rhodes Do](#1998-ron-rhodes-do) | Two Rhodes pianos |  |  |  |
 | 1998 | [Sleep Restless Sleep](#1998-sleep-restless-sleep) | MIDI orchestra | 5:19 |  |  |
-| 1998 | [Vooda](#1998-vooda) | Computer and MIDI saxophone quartet |  |  |  |
+| 1998 | [Vooda](#1998-vooda) | Computer and MIDI saxophone quartet | 8:14 |  |  |
 | 1999 | [(Tell us,) Tellus](#1999-tellus) | Piano | 6:40 |  |  |
 | 1999 | [Blue Encryption](#1999-blue-encryption) | Tenor saxophone |  |  |  |
 | 1999 | [Echo](#1999-echo) | Three horns in F |  |  |  |
@@ -670,7 +670,8 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | Computer and MIDI saxophone quartet |
 | Kind | Electronic |
 | Written at | To be added |
-| STIM | Not registered yet |
+| Length | 8:14 |
+| STIM | Work number 202728476 |
 | Checked by me | not yet |
 
 Composed at Christmas 1998, in my first year at Birmingham Conservatoire. Listed in my composition portfolio of April 1999.
