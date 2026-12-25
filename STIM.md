@@ -8,7 +8,7 @@ works in STIM's register, as it was on 25 December 2026, one to one with this ca
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 117 works
+## Registered: 118 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -126,11 +126,12 @@ works in STIM's register, as it was on 25 December 2026, one to one with this ca
 | UPSIDE DOWN BLUES | [Upside Down Blues](works/2012-upside-down-blues.md) | 201956120 | T-346.959.512-4 |  | Christopher Yamba |
 | URANUS | [Uranus](works/1996-uranus.md) | 202727173 |  | Uranus Resurrected | Christopher Yamba |
 | VENUS | [Venus](works/1996-venus.md) | 202555068 |  |  | Christopher Yamba |
+| VOODA | [Vooda](works/1998-vooda.md) | 202728476 |  |  |  |
 | VOODOOM | [Voodoom](works/voodoom.md) | 3338350 | T-912.197.613-4 | Na-Wuni |  |
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 12 works
+## Not registered yet: 11 works
 
 | Composition | Year | For |
 |---|---|---|
@@ -144,5 +145,4 @@ works in STIM's register, as it was on 25 December 2026, one to one with this ca
 | [The Path](works/1999-the-path.md) | 1999 | Band with drums, bass, electric guitar and Rhodes |
 | [Through the Smoke](works/1999-through-the-smoke.md) | 1999 | Piano and tenor saxophone |
 | [Twelve](works/1999-twelve.md) | 1999 | Piano or harpsichord |
-| [Vooda](works/1999-vooda.md) | 1999 | Computer and MIDI saxophone quartet |
 | [The Yamba Code](works/the-yamba-code.md) | To be added | Piano |

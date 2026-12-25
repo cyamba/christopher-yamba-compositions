@@ -24,6 +24,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1998 | [Never Finished](#1998-never-finished) | 8-part choir |  |  |  |
 | 1998 | [Ron Rhodes Do](#1998-ron-rhodes-do) | Two Rhodes pianos |  |  |  |
 | 1998 | [Sleep Restless Sleep](#1998-sleep-restless-sleep) | MIDI orchestra | 5:19 |  |  |
+| 1998 | [Vooda](#1998-vooda) | Computer and MIDI saxophone quartet | 8:14 |  |  |
 | 1999 | [(Tell us,) Tellus](#1999-tellus) | Piano | 6:40 |  |  |
 | 1999 | [Blue Encryption](#1999-blue-encryption) | Tenor saxophone |  |  |  |
 | 1999 | [Echo](#1999-echo) | Three horns in F |  |  |  |
@@ -32,7 +33,6 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1999 | [The Path](#1999-the-path) | Band with drums, bass, electric guitar and Rhodes |  |  |  |
 | 1999 | [Through the Smoke](#1999-through-the-smoke) | Piano and tenor saxophone |  |  |  |
 | 1999 | [Twelve](#1999-twelve) | Piano or harpsichord |  |  |  |
-| 1999 | [Vooda](#1999-vooda) | Computer and MIDI saxophone quartet |  |  |  |
 | 2004 | [Internal War](#2004-internal-war) | Electric guitar | 1:40 | [YouTube](https://www.youtube.com/watch?v=dQJsfWKTrAk) |  |
 | 2006 or earlier | [Back to Voodoo](#2006-back-to-voodoo) | To be added | 5:54 |  |  |
 | 2006 or earlier | [Backward Path](#2006-backward-path) | To be added | 1:44 |  |  |
@@ -659,6 +659,23 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
 
+<a id="1998-vooda"></a>
+
+## Vooda
+
+| | |
+|---|---|
+| Year | 1998 |
+| Year is based on | my own memory, Christmas in my first year at Birmingham Conservatoire |
+| For | Computer and MIDI saxophone quartet |
+| Kind | Electronic |
+| Written at | To be added |
+| Length | 8:14 |
+| STIM | Work number 202728476 |
+| Checked by me | not yet |
+
+Composed at Christmas 1998, in my first year at Birmingham Conservatoire. Listed in my composition portfolio of April 1999.
+
 <a id="1999-tellus"></a>
 
 ## (Tell us,) Tellus
@@ -783,22 +800,6 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | Year is based on | my composition portfolio, April 1999 |
 | For | Piano or harpsichord |
 | Kind | Solo |
-| Written at | To be added |
-| STIM | Not registered yet |
-| Checked by me | not yet |
-
-Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
-
-<a id="1999-vooda"></a>
-
-## Vooda
-
-| | |
-|---|---|
-| Year | 1999 |
-| Year is based on | my composition portfolio, April 1999 |
-| For | Computer and MIDI saxophone quartet |
-| Kind | Electronic |
 | Written at | To be added |
 | STIM | Not registered yet |
 | Checked by me | not yet |
