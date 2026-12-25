@@ -11,12 +11,12 @@ bars: 93
 listen: https://www.youtube.com/watch?v=N90-Fs_wEjM
 score: https://musescore.com/user/37966796/scores/42449637
 page: https://www.christopheryamba.com/music/#pluto
-stim: not registered yet
-stim_title:
-stim_id:
+stim: registered
+stim_title: PLUTO
+stim_id: 202727174
 iswc:
-stim_alt:
-stim_artist:
+stim_alt: Pluto (The Planets No. 9)
+stim_artist: Christopher Yamba
 checked: no
 ---
 
@@ -32,3 +32,4 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 |---|---|---|---|
 | Undertow | 4:18 | [YouTube](https://www.youtube.com/watch?v=L2lYadXbBfc) | [MuseScore](https://musescore.com/user/37966796/scores/42467247) |
 | Sotto voce | 5:35 | [YouTube](https://www.youtube.com/watch?v=oCTt6d5cmr4) | [MuseScore](https://musescore.com/user/37966796/scores/42469701) |
+| Perihelion | 5:00 | [YouTube](https://www.youtube.com/watch?v=3Fy4EeHN9kI) | [MuseScore](https://musescore.com/user/37966796/scores/42471660) |

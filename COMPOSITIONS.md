@@ -439,9 +439,9 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|
-| Rings | Orchestra, as fast as the piano | 1:28 | [YouTube](https://www.youtube.com/watch?v=Uv-WS0sK_UU) | |
-| Moons | Orchestra, at two thirds of the speed | 2:13 | [YouTube](https://www.youtube.com/watch?v=TyI_orUq8s4) | |
-| Giant | Orchestra, a little slower than the piano | 1:45 | [YouTube](https://www.youtube.com/watch?v=05-8cYgqsTk) | |
+| Rings | Orchestra, as fast as the piano | 1:28 | [YouTube](https://www.youtube.com/watch?v=Uv-WS0sK_UU) | [MuseScore](https://musescore.com/user/37966796/scores/42471720) |
+| Moons | Orchestra, at two thirds of the speed | 2:13 | [YouTube](https://www.youtube.com/watch?v=TyI_orUq8s4) | [MuseScore](https://musescore.com/user/37966796/scores/42471684) |
+| Giant | Orchestra, a little slower than the piano | 1:45 | [YouTube](https://www.youtube.com/watch?v=05-8cYgqsTk) | [MuseScore](https://musescore.com/user/37966796/scores/42471774) |
 
 <a id="1996-uranus"></a>
 
@@ -460,12 +460,24 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=56roUkwnPlE) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42453687) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#uranus) |
-| STIM | Not registered yet |
+| STIM | Work number 202727173 |
 | Checked by me | not yet |
 
 ### About the piece
 
 *Uranus resurrected* is the original composition, restored. When I printed it out, some of the material was lost, and I wrote that part back from memory. That is why it is called resurrected.
+
+### For orchestra
+
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| Miranda 1 | 4:02 | [YouTube](https://www.youtube.com/watch?v=Eo76389GSGs) | [MuseScore](https://musescore.com/user/37966796/scores/42470541) |
+| Miranda 2 | 4:02 | [YouTube](https://www.youtube.com/watch?v=nEXySAwHaXI) | [MuseScore](https://musescore.com/user/37966796/scores/42470478) |
+| Oberon 1 | 3:07 | [YouTube](https://www.youtube.com/watch?v=p3IWvYJrEvc) | [MuseScore](https://musescore.com/user/37966796/scores/42470646) |
+| Oberon 2 | 3:07 | [YouTube](https://www.youtube.com/watch?v=DPtFOuBie3U) | [MuseScore](https://musescore.com/user/37966796/scores/42470610) |
+| Puck | 2:09 | [YouTube](https://www.youtube.com/watch?v=xqGWcsWvS60) | [MuseScore](https://musescore.com/user/37966796/scores/42469539) |
 
 <a id="1996-neptunus"></a>
 
@@ -484,7 +496,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=td1OabwN8QY) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42468594) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#neptunus) |
-| STIM | Not registered yet |
+| STIM | Work number 202727168 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -519,7 +531,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=N90-Fs_wEjM) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42449637) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#pluto) |
-| STIM | Not registered yet |
+| STIM | Work number 202727174 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -534,6 +546,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 |---|---|---|---|
 | Undertow | 4:18 | [YouTube](https://www.youtube.com/watch?v=L2lYadXbBfc) | [MuseScore](https://musescore.com/user/37966796/scores/42467247) |
 | Sotto voce | 5:35 | [YouTube](https://www.youtube.com/watch?v=oCTt6d5cmr4) | [MuseScore](https://musescore.com/user/37966796/scores/42469701) |
+| Perihelion | 5:00 | [YouTube](https://www.youtube.com/watch?v=3Fy4EeHN9kI) | [MuseScore](https://musescore.com/user/37966796/scores/42471660) |
 
 <a id="1998-charon"></a>
 

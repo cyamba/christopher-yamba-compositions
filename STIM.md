@@ -1,14 +1,14 @@
 # STIM
 
 [STIM](https://www.stim.se/en) is the Swedish society that looks after the rights of composers. I am a member. This page matches my
-works in STIM's register, as it was on 24 December 2026, one to one with this catalogue.
+works in STIM's register, as it was on 25 December 2026, one to one with this catalogue.
 
 - **One work at STIM, one file here.** Recordings and arrangements stand inside their composition.
 - **I composed all of it myself.** One work, *King: Jupiter*, is orchestrated with Claude Code, an AI assistant. The others are made without AI.
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 114 works
+## Registered: 117 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -87,6 +87,7 @@ works in STIM's register, as it was on 24 December 2026, one to one with this ca
 | MR KEEP TRYIN MAN | [Mr Keep Tryin Man](works/mr-keep-tryin-man.md) | 5958376 | T-912.278.132-2 |  | Modjo Sweet |
 | MULTIDIMENSIONALL GENIUS | [Multidimensionall Genius](works/multidimensionall-genius.md) | 3338298 | T-912.197.605-4 |  | Voodoo Man |
 | NEAR DEATH EXPERIENCE | [Near Death Experience](works/near-death-experience.md) | 3338310 | T-912.197.607-6 |  | Voodoo Man |
+| NEPTUNUS | [Neptunus](works/1996-neptunus.md) | 202727168 |  | Neptunus (The Planets No. 8) | Christopher Yamba |
 | NEVER FINISHED | [Never Finished](works/1998-never-finished.md) | 202614058 |  |  | Christopher Yamba |
 | NO MORE INNOCENSE | [No More Innocense](works/no-more-innocense.md) | 5984733 | T-912.279.089-0 |  |  |
 | NO WHERE TO GO AGAIN | [No Where to Go Again](works/no-where-to-go-again.md) | 5958357 | T-912.278.128-6 |  |  |
@@ -98,6 +99,7 @@ works in STIM's register, as it was on 24 December 2026, one to one with this ca
 | PHRYGIANITY | [Phrygianity](works/phrygianity.md) | 5958315 | T-912.278.114-0 |  |  |
 | PIANO IMPROVISATION 2014-09-05 | [Piano Improvisation 2014-09-05](works/2014-piano-improvisation-09-05.md) | 201956136 | T-346.959.515-7 |  | Christopher Yamba |
 | PIANO IMPROVISATION 2014-09-09 | [Piano Improvisation 2014-09-09](works/2014-piano-improvisation-09-09.md) | 201956135 | T-346.957.319-7 |  | Christopher Yamba |
+| PLUTO | [Pluto](works/1996-pluto.md) | 202727174 |  | Pluto (The Planets No. 9) | Christopher Yamba |
 | PRELUDIUM AD REQUIEM | [Preludium ad Requiem](works/preludium-ad-requiem.md) | 201956166 | T-346.959.517-9 |  | Christopher Yamba |
 | PRIMAL | [Primal](works/primal.md) | 5997965 | T-912.279.662-7 |  |  |
 | PYTHON ISLAND | [Python Island](works/python-island.md) | 5997952 | T-912.279.659-2 | Yambaleon | Modjo Sweet |
@@ -122,20 +124,18 @@ works in STIM's register, as it was on 24 December 2026, one to one with this ca
 | TWELVELINGS | [Twelvelings](works/2006-twelvelings.md) | 3338220 | T-912.197.594-8 | Twelvetone Invention Nr3 | Voodoo Man |
 | UNHAPPY HAPPINESS | [Unhappy Happiness](works/unhappy-happiness.md) | 201956150 | T-346.958.928-0 |  | Christopher Yamba |
 | UPSIDE DOWN BLUES | [Upside Down Blues](works/2012-upside-down-blues.md) | 201956120 | T-346.959.512-4 |  | Christopher Yamba |
+| URANUS | [Uranus](works/1996-uranus.md) | 202727173 |  | Uranus Resurrected | Christopher Yamba |
 | VENUS | [Venus](works/1996-venus.md) | 202555068 |  |  | Christopher Yamba |
 | VOODOOM | [Voodoom](works/voodoom.md) | 3338350 | T-912.197.613-4 | Na-Wuni |  |
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 15 works
+## Not registered yet: 12 works
 
 | Composition | Year | For |
 |---|---|---|
 | [Guitar piece (title to be found)](works/1994-guitar-piece.md) | 1994 | Guitar |
 | [Experiment nr 1, för klarinett](works/1995-experiment-nr-1.md) | 1995 | Clarinet |
-| [Uranus](works/1996-uranus.md) | 1996 | Piano |
-| [Neptunus](works/1996-neptunus.md) | 1996 | Piano |
-| [Pluto](works/1996-pluto.md) | 1996 | Piano |
 | [Colour Etude No. 1](works/1998-colour-etude-1.md) | 1998 | Guitar |
 | [Ron Rhodes Do](works/1998-ron-rhodes-do.md) | 1998 | Two Rhodes pianos |
 | [Blue Encryption](works/1999-blue-encryption.md) | 1999 | Tenor saxophone |

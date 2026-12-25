@@ -11,12 +11,12 @@ bars: 20
 listen: https://www.youtube.com/watch?v=td1OabwN8QY
 score: https://musescore.com/user/37966796/scores/42468594
 page: https://www.christopheryamba.com/music/#neptunus
-stim: not registered yet
-stim_title:
-stim_id:
+stim: registered
+stim_title: NEPTUNUS
+stim_id: 202727168
 iswc:
-stim_alt:
-stim_artist:
+stim_alt: Neptunus (The Planets No. 8)
+stim_artist: Christopher Yamba
 checked: no
 ---
 
