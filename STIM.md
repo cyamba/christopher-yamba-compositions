@@ -138,11 +138,11 @@ works in STIM's register, as it was on 25 December 2026, one to one with this ca
 | [Experiment nr 1, för klarinett](works/1995-experiment-nr-1.md) | 1995 | Clarinet |
 | [Colour Etude No. 1](works/1998-colour-etude-1.md) | 1998 | Guitar |
 | [Ron Rhodes Do](works/1998-ron-rhodes-do.md) | 1998 | Two Rhodes pianos |
+| [Vooda](works/1998-vooda.md) | 1998 | Computer and MIDI saxophone quartet |
 | [Blue Encryption](works/1999-blue-encryption.md) | 1999 | Tenor saxophone |
 | [Echo](works/1999-echo.md) | 1999 | Three horns in F |
 | [Nocturnal Contemplation](works/1999-nocturnal-contemplation.md) | 1999 | String quartet |
 | [The Path](works/1999-the-path.md) | 1999 | Band with drums, bass, electric guitar and Rhodes |
 | [Through the Smoke](works/1999-through-the-smoke.md) | 1999 | Piano and tenor saxophone |
 | [Twelve](works/1999-twelve.md) | 1999 | Piano or harpsichord |
-| [Vooda](works/1999-vooda.md) | 1999 | Computer and MIDI saxophone quartet |
 | [The Yamba Code](works/the-yamba-code.md) | To be added | Piano |

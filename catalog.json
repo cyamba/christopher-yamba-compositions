@@ -543,6 +543,22 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-vooda.md",
+   "name": "Vooda",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Computer and MIDI saxophone quartet",
+   "dateCreated": "1998"
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-tellus.md",
    "name": "(Tell us,) Tellus",
    "composer": {
@@ -679,22 +695,6 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano or harpsichord",
-   "dateCreated": "1999"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1999-vooda.md",
-   "name": "Vooda",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "description": "For Computer and MIDI saxophone quartet",
    "dateCreated": "1999"
   },
   {

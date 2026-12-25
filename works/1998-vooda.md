@@ -1,9 +1,9 @@
 ---
 title: Vooda
-year: 1999
+year: 1998
 instruments: Computer and MIDI saxophone quartet
 kind: Electronic
-year_basis: my composition portfolio, April 1999
+year_basis: my own memory, Christmas in my first year at Birmingham Conservatoire
 written_at:
 set:
 duration:
@@ -20,4 +20,4 @@ stim_artist:
 checked: no
 ---
 
-Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999.
+Composed at Christmas 1998, in my first year at Birmingham Conservatoire. Listed in my composition portfolio of April 1999.
