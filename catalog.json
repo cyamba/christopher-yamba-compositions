@@ -101,6 +101,25 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1995-julfuga-2.md",
+   "name": "Julfuga 2",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Violin and cello",
+   "dateCreated": "1995",
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42481356"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1990s-ganymedes.md",
    "name": "Ganymedes",
    "composer": {

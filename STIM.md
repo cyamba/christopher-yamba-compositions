@@ -131,12 +131,13 @@ works in STIM's register, as it was on 25 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 11 works
+## Not registered yet: 12 works
 
 | Composition | Year | For |
 |---|---|---|
 | [Guitar piece (title to be found)](works/1994-guitar-piece.md) | 1994 | Guitar |
 | [Experiment nr 1, för klarinett](works/1995-experiment-nr-1.md) | 1995 | Clarinet |
+| [Julfuga 2](works/1995-julfuga-2.md) | 1995 | Violin and cello |
 | [Colour Etude No. 1](works/1998-colour-etude-1.md) | 1998 | Guitar |
 | [Ron Rhodes Do](works/1998-ron-rhodes-do.md) | 1998 | Two Rhodes pianos |
 | [Blue Encryption](works/1999-blue-encryption.md) | 1999 | Tenor saxophone |

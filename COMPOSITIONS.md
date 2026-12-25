@@ -9,6 +9,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1994 | [Guitar piece (title to be found)](#1994-guitar-piece) | Guitar |  |  |  |
 | 1995 | [Experiment nr 1, för klarinett](#1995-experiment-nr-1) | Clarinet |  |  |  |
 | 1995 | [Fantasi för flöjt](#1995-fantasi-for-flojt) | Flute | 5:30 |  |  |
+| 1995 | [Julfuga 2](#1995-julfuga-2) | Violin and cello | 1:48 |  | [MuseScore](https://musescore.com/user/37966796/scores/42481356) |
 | 1996 | [Ganymedes](#1990s-ganymedes) | Piano, piccolo and cello |  |  |  |
 | 1996 | [Merkurius](#1996-merkurius) | Piano | 1:32 | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
 | 1996 | [Venus](#1996-venus) | Piano | 2:22 | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
@@ -200,6 +201,25 @@ The title is Swedish for "Experiment No. 1, for clarinet". The handwritten and s
 | Checked by me | not yet |
 
 The title is Swedish for "Fantasy for flute". The handwritten manuscript is preserved.
+
+<a id="1995-julfuga-2"></a>
+
+## Julfuga 2
+
+| | |
+|---|---|
+| Year | 1995 |
+| Year is based on | the year on the print, in handwriting |
+| For | Violin and cello |
+| Kind | Chamber |
+| Written at | Kapellsberg, Härnösand, Sweden |
+| Length | 1:48 |
+| Bars | 36 |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42481356) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+A two-part fugue on the theme "Hej tomtegubbar slå i glasen".
 
 <a id="1990s-ganymedes"></a>
 
