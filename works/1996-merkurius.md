@@ -51,8 +51,7 @@ scale, each exactly once.
 
 ## Arrangements
 
-The composition is mine in all of them. The orchestrations were made with an AI assistant (Claude) from my score in December 2026,
-and the sound is sampled instruments.
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
 
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|

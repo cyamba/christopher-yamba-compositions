@@ -3,7 +3,8 @@
 [![Merkurius for piano, 1996. Click to listen on YouTube](images/merkurius.png)](https://www.youtube.com/watch?v=4FjGE0QK_YU)
 
 I am a composer and musician based in Stockholm, Sweden. This is the catalogue of the music I have written and recorded, from 1994 until today:
-123 works so far, what each piece is, when and where I wrote it, and where you can hear it. I composed all of it myself, without AI.
+129 works so far, what each piece is, when and where I wrote it, and where you can hear it. I composed all of it myself.
+The orchestra versions from 2026 are orchestrated with Claude Code, an AI assistant. The other works are made without AI.
 
 ## Start listening
 
@@ -12,7 +13,7 @@ I am a composer and musician based in Stockholm, Sweden. This is the catalogue o
 | One and a half minutes | [Merkurius](https://www.youtube.com/watch?v=4FjGE0QK_YU) | Piano, 1996. Thirteen bars, heard forwards, upside down, backwards, and both |
 | Two minutes | [Venus](https://www.youtube.com/watch?v=uqWlmXXAO0A) | Piano, 1996. A calm wave that rises and falls |
 | Six minutes | [Charon](https://www.youtube.com/watch?v=cVNLJLpzenE) | Piano, 1998. Pluto and its moon, turning face to face |
-| An orchestra in mind | [Merkurius: Night](https://www.youtube.com/watch?v=37_ScI3t7xE) | My piece at half speed, orchestrated with an AI assistant |
+| An orchestra in mind | [Merkurius: Night](https://www.youtube.com/watch?v=37_ScI3t7xE) | My piece at half speed, for orchestra. Orchestrated with Claude Code |
 
 More in [the listening guide](LISTEN.md), and as playlists on [christopheryamba.com](https://www.christopheryamba.com/compositions/).
 

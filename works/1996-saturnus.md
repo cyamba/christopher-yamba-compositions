@@ -9,7 +9,7 @@ set: The Planets, No. 6
 duration: 1:24
 bars: 58
 listen: https://www.youtube.com/watch?v=tF4mwa2Cs2Q
-score:
+score: https://musescore.com/user/37966796/scores/42470121
 page:
 stim: registered
 stim_title: SATURNUS
@@ -44,8 +44,7 @@ the end.
 
 ## Arrangements
 
-The composition is mine in all of them. The orchestrations were made with an AI assistant (Claude) from my score in December 2026,
-and the sound is sampled instruments.
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
 
 | Version | For | Length | Listen | Score |
 |---|---|---|---|---|

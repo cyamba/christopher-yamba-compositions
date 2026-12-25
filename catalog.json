@@ -197,6 +197,74 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-mars.md",
+   "name": "Mars",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202659879"
+   },
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Mars",
+    "url": "https://www.youtube.com/watch?v=52Qz0-qN6YE"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42437235",
+    "https://www.christopheryamba.com/music/#mars"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-jupiter.md",
+   "name": "Jupiter",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202659960"
+   },
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Jupiter",
+    "url": "https://www.youtube.com/watch?v=rRmXJ3LJI6I"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42448866",
+    "https://www.christopheryamba.com/music/#jupiter"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-saturnus.md",
    "name": "Saturnus",
    "composer": {
@@ -226,7 +294,97 @@
     "@type": "MusicRecording",
     "name": "Saturnus",
     "url": "https://www.youtube.com/watch?v=tF4mwa2Cs2Q"
-   }
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42470121"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-uranus.md",
+   "name": "Uranus",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Uranus",
+    "url": "https://www.youtube.com/watch?v=56roUkwnPlE"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42453687",
+    "https://www.christopheryamba.com/music/#uranus"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-neptunus.md",
+   "name": "Neptunus",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Neptunus",
+    "url": "https://www.youtube.com/watch?v=td1OabwN8QY"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42468594",
+    "https://www.christopheryamba.com/music/#neptunus"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-pluto.md",
+   "name": "Pluto",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "dateCreated": "1996",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Pluto",
+    "url": "https://www.youtube.com/watch?v=N90-Fs_wEjM"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42449637",
+    "https://www.christopheryamba.com/music/#pluto"
+   ]
   },
   {
    "@type": "MusicComposition",
@@ -1130,6 +1288,40 @@
     "name": "Circadian Light Cycles",
     "url": "https://www.youtube.com/watch?v=MjcTy4WUFDA"
    }
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2026-king-jupiter.md",
+   "name": "King: Jupiter",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Orchestra",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202661729"
+   },
+   "dateCreated": "2026",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "The Planets"
+   },
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "King: Jupiter",
+    "url": "https://www.youtube.com/watch?v=qDXoYQ8oe38"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42449496",
+    "https://www.christopheryamba.com/music/#jupiter"
+   ]
   },
   {
    "@type": "MusicComposition",
