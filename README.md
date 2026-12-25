@@ -3,7 +3,7 @@
 [![Merkurius for piano, 1996. Click to listen on YouTube](images/merkurius.png)](https://www.youtube.com/watch?v=4FjGE0QK_YU)
 
 I am a composer and musician based in Stockholm, Sweden. This is the catalogue of the music I have written and recorded, from 1994 until today:
-129 works so far, what each piece is, when and where I wrote it, and where you can hear it. I composed all of it myself.
+130 works so far, what each piece is, when and where I wrote it, and where you can hear it. I composed all of it myself.
 The orchestra versions from 2026 are orchestrated with Claude Code, an AI assistant. The other works are made without AI.
 
 ## Start listening
