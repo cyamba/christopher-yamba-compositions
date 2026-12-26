@@ -114,8 +114,13 @@
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Violin and cello",
    "dateCreated": "1995",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Julfuga 2",
+    "url": "https://www.youtube.com/watch?v=a7g53OOfqS8"
+   },
    "subjectOf": [
-    "https://musescore.com/user/37966796/scores/42481356"
+    "https://musescore.com/user/37966796/scores/42516948"
    ]
   },
   {
