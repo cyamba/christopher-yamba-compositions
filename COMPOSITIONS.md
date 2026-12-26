@@ -9,7 +9,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1994 | [Guitar piece (title to be found)](#1994-guitar-piece) | Guitar |  |  |  |
 | 1995 | [Experiment nr 1, för klarinett](#1995-experiment-nr-1) | Clarinet |  |  |  |
 | 1995 | [Fantasi för flöjt](#1995-fantasi-for-flojt) | Flute | 5:30 |  |  |
-| 1995 | [Julfuga 2](#1995-julfuga-2) | Violin and cello | 1:48 |  | [MuseScore](https://musescore.com/user/37966796/scores/42481356) |
+| 1995 | [Julfuga 2](#1995-julfuga-2) | Violin and cello | 1:49 | [YouTube](https://www.youtube.com/watch?v=a7g53OOfqS8) | [MuseScore](https://musescore.com/user/37966796/scores/42516948) |
 | 1996 | [Ganymedes](#1990s-ganymedes) | Piano, piccolo and cello |  |  |  |
 | 1996 | [Merkurius](#1996-merkurius) | Piano | 1:32 | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
 | 1996 | [Venus](#1996-venus) | Piano | 2:22 | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
@@ -213,9 +213,10 @@ The title is Swedish for "Fantasy for flute". The handwritten manuscript is pres
 | For | Violin and cello |
 | Kind | Chamber |
 | Written at | Kapellsberg, Härnösand, Sweden |
-| Length | 1:48 |
+| Length | 1:49 |
 | Bars | 36 |
-| Score | [MuseScore](https://musescore.com/user/37966796/scores/42481356) |
+| Listen | [YouTube](https://www.youtube.com/watch?v=a7g53OOfqS8) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42516948) |
 | STIM | Not registered yet |
 | Checked by me | not yet |
 
@@ -229,6 +230,18 @@ Composed by Christopher Yamba, December 1995 (bars 1 to 36). Completed with Clau
 |---|---|---|---|
 | Violin and cello | 3:36 | [YouTube](https://www.youtube.com/watch?v=kDYLNP5RqIU) | [MuseScore](https://musescore.com/user/37966796/scores/42501516) |
 | String quartet | 3:36 | [YouTube](https://www.youtube.com/watch?v=Oi6zESJARpo) | [MuseScore](https://musescore.com/user/37966796/scores/42501504) |
+
+### Second editions
+
+Second edition, December 2026. Bowing and expression with Claude Code.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| The piece as I wrote it in 1995 | 1:49 | [YouTube](https://www.youtube.com/watch?v=a7g53OOfqS8) | [MuseScore](https://musescore.com/user/37966796/scores/42516948) |
+| Completed, for violin and cello | 3:38 | [YouTube](https://www.youtube.com/watch?v=JpEJyg2K46c) | [MuseScore](https://musescore.com/user/37966796/scores/42517170) |
+| Completed, for string quartet | 3:38 | [YouTube](https://www.youtube.com/watch?v=YGoTG-1lWR0) | [MuseScore](https://musescore.com/user/37966796/scores/42517206) |
+
+The first edition of the piece: [MuseScore](https://musescore.com/user/37966796/scores/42481356).
 
 <a id="1990s-ganymedes"></a>
 
