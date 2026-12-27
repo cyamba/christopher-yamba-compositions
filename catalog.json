@@ -436,6 +436,30 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-bach-fantasi.md",
+   "name": "BACH FANTASI",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Woodwind sextet",
+   "dateCreated": "1996",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "BACH FANTASI",
+    "url": "https://www.youtube.com/watch?v=9nv9FWNhP5k"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42541095"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-ur-en-vardrom.md",
    "name": "Ur en vårdröm",
    "composer": {

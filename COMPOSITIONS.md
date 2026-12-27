@@ -19,6 +19,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1996 | [Uranus](#1996-uranus) | Piano | 3:06 | [YouTube](https://www.youtube.com/watch?v=56roUkwnPlE) | [MuseScore](https://musescore.com/user/37966796/scores/42453687) |
 | 1996 | [Neptunus](#1996-neptunus) | Piano | 1:21 | [YouTube](https://www.youtube.com/watch?v=td1OabwN8QY) | [MuseScore](https://musescore.com/user/37966796/scores/42468594) |
 | 1996 | [Pluto](#1996-pluto) | Piano | 5:50 | [YouTube](https://www.youtube.com/watch?v=N90-Fs_wEjM) | [MuseScore](https://musescore.com/user/37966796/scores/42449637) |
+| 1996 | [BACH FANTASI](#1996-bach-fantasi) | Woodwind sextet | 7:29 | [YouTube](https://www.youtube.com/watch?v=9nv9FWNhP5k) | [MuseScore](https://musescore.com/user/37966796/scores/42541095) |
 | 1996 | [Ur en vårdröm](#1996-ur-en-vardrom) | Choir | 5:22 | [YouTube](https://www.youtube.com/watch?v=hUR1ZfK6qmA) | [MuseScore](https://musescore.com/user/37966796/scores/42540900) |
 | 1998 | [Charon](#1998-charon) | Piano | 6:03 | [YouTube](https://www.youtube.com/watch?v=cVNLJLpzenE) |  |
 | 1998 | [Colour Etude No. 1](#1998-colour-etude-1) | Guitar |  |  |  |
@@ -590,6 +591,26 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Undertow | 4:18 | [YouTube](https://www.youtube.com/watch?v=L2lYadXbBfc) | [MuseScore](https://musescore.com/user/37966796/scores/42467247) |
 | Sotto voce | 5:35 | [YouTube](https://www.youtube.com/watch?v=oCTt6d5cmr4) | [MuseScore](https://musescore.com/user/37966796/scores/42469701) |
 | Perihelion | 5:00 | [YouTube](https://www.youtube.com/watch?v=3Fy4EeHN9kI) | [MuseScore](https://musescore.com/user/37966796/scores/42471660) |
+
+<a id="1996-bach-fantasi"></a>
+
+## BACH FANTASI
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | the year on the manuscript |
+| For | Woodwind sextet |
+| Kind | Chamber |
+| Written at | To be added |
+| Length | 7:29 |
+| Bars | 194 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=9nv9FWNhP5k) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42541095) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+For woodwind sextet: piccolo (also flute), flute, oboe, clarinet, horn and bassoon (also contrabassoon). The original version from 1996.
 
 <a id="1996-ur-en-vardrom"></a>
 
