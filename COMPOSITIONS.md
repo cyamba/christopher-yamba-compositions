@@ -628,7 +628,7 @@ For woodwind sextet: piccolo (also flute), flute, oboe, clarinet, horn and basso
 | Listen | [YouTube](https://www.youtube.com/watch?v=hUR1ZfK6qmA) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42540900) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/compositions/#ur-en-vardrom) |
-| STIM | Not registered yet |
+| STIM | Work number 202785183 |
 | Checked by me | not yet |
 
 It was written in the spring of 1996 in my room at Kapellsberg during my composition studies there. I had a dream and wrote it down immediately after waking up.
