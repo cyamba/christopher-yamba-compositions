@@ -19,6 +19,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1996 | [Uranus](#1996-uranus) | Piano | 3:06 | [YouTube](https://www.youtube.com/watch?v=56roUkwnPlE) | [MuseScore](https://musescore.com/user/37966796/scores/42453687) |
 | 1996 | [Neptunus](#1996-neptunus) | Piano | 1:21 | [YouTube](https://www.youtube.com/watch?v=td1OabwN8QY) | [MuseScore](https://musescore.com/user/37966796/scores/42468594) |
 | 1996 | [Pluto](#1996-pluto) | Piano | 5:50 | [YouTube](https://www.youtube.com/watch?v=N90-Fs_wEjM) | [MuseScore](https://musescore.com/user/37966796/scores/42449637) |
+| 1996 | [Ur en vårdröm](#1996-ur-en-vardrom) | Choir | 5:22 | [YouTube](https://www.youtube.com/watch?v=hUR1ZfK6qmA) | [MuseScore](https://musescore.com/user/37966796/scores/42540900) |
 | 1998 | [Charon](#1998-charon) | Piano | 6:03 | [YouTube](https://www.youtube.com/watch?v=cVNLJLpzenE) |  |
 | 1998 | [Colour Etude No. 1](#1998-colour-etude-1) | Guitar |  |  |  |
 | 1998 | [Lost Caravan](#1998-lost-caravan) | MIDI orchestra | 3:39 |  |  |
@@ -589,6 +590,27 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Undertow | 4:18 | [YouTube](https://www.youtube.com/watch?v=L2lYadXbBfc) | [MuseScore](https://musescore.com/user/37966796/scores/42467247) |
 | Sotto voce | 5:35 | [YouTube](https://www.youtube.com/watch?v=oCTt6d5cmr4) | [MuseScore](https://musescore.com/user/37966796/scores/42469701) |
 | Perihelion | 5:00 | [YouTube](https://www.youtube.com/watch?v=3Fy4EeHN9kI) | [MuseScore](https://musescore.com/user/37966796/scores/42471660) |
+
+<a id="1996-ur-en-vardrom"></a>
+
+## Ur en vårdröm
+
+| | |
+|---|---|
+| Year | 1996 |
+| Year is based on | the year on the print, in handwriting |
+| For | Choir |
+| Kind | Choir |
+| Written at | Kapellsberg, Härnösand, Sweden |
+| Length | 5:22 |
+| Bars | 67 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=hUR1ZfK6qmA) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42540900) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/compositions/#ur-en-vardrom) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+It was written in the spring of 1996 in my room at Kapellsberg during my composition studies there. I had a dream and wrote it down immediately after waking up.
 
 <a id="1998-charon"></a>
 
