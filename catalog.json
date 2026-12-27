@@ -436,6 +436,31 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1996-ur-en-vardrom.md",
+   "name": "Ur en vårdröm",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Choir",
+   "dateCreated": "1996",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Ur en vårdröm",
+    "url": "https://www.youtube.com/watch?v=hUR1ZfK6qmA"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42540900",
+    "https://www.christopheryamba.com/compositions/#ur-en-vardrom"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1998-charon.md",
    "name": "Charon",
    "composer": {
