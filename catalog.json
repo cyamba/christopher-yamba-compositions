@@ -472,6 +472,11 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Choir",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202785183"
+   },
    "dateCreated": "1996",
    "recordedAs": {
     "@type": "MusicRecording",

@@ -11,12 +11,12 @@ bars: 67
 listen: https://www.youtube.com/watch?v=hUR1ZfK6qmA
 score: https://musescore.com/user/37966796/scores/42540900
 page: https://www.christopheryamba.com/compositions/#ur-en-vardrom
-stim: not registered yet
-stim_title:
-stim_id:
+stim: registered
+stim_title: UR EN VÅRDRÖM
+stim_id: 202785183
 iswc:
 stim_alt:
-stim_artist:
+stim_artist: Christopher Yamba
 checked: no
 ---
 

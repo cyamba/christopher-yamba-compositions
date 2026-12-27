@@ -1,14 +1,14 @@
 # STIM
 
 [STIM](https://www.stim.se/en) is the Swedish society that looks after the rights of composers. I am a member. This page matches my
-works in STIM's register, as it was on 25 December 2026, one to one with this catalogue.
+works in STIM's register, as it was on 27 December 2026, one to one with this catalogue.
 
 - **One work at STIM, one file here.** Recordings and arrangements stand inside their composition.
 - **I composed all of it myself.** One work, *King: Jupiter*, is orchestrated with Claude Code, an AI assistant. The others are made without AI.
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 118 works
+## Registered: 119 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -124,6 +124,7 @@ works in STIM's register, as it was on 25 December 2026, one to one with this ca
 | TWELVELINGS | [Twelvelings](works/2006-twelvelings.md) | 3338220 | T-912.197.594-8 | Twelvetone Invention Nr3 | Voodoo Man |
 | UNHAPPY HAPPINESS | [Unhappy Happiness](works/unhappy-happiness.md) | 201956150 | T-346.958.928-0 |  | Christopher Yamba |
 | UPSIDE DOWN BLUES | [Upside Down Blues](works/2012-upside-down-blues.md) | 201956120 | T-346.959.512-4 |  | Christopher Yamba |
+| UR EN VÅRDRÖM | [Ur en vårdröm](works/1996-ur-en-vardrom.md) | 202785183 |  |  | Christopher Yamba |
 | URANUS | [Uranus](works/1996-uranus.md) | 202727173 |  | Uranus Resurrected | Christopher Yamba |
 | VENUS | [Venus](works/1996-venus.md) | 202555068 |  |  | Christopher Yamba |
 | VOODA | [Vooda](works/1998-vooda.md) | 202728476 |  |  |  |
@@ -131,7 +132,7 @@ works in STIM's register, as it was on 25 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 14 works
+## Not registered yet: 13 works
 
 | Composition | Year | For |
 |---|---|---|
@@ -139,7 +140,6 @@ works in STIM's register, as it was on 25 December 2026, one to one with this ca
 | [Experiment nr 1, för klarinett](works/1995-experiment-nr-1.md) | 1995 | Clarinet |
 | [Julfuga 2](works/1995-julfuga-2.md) | 1995 | Violin and cello |
 | [BACH FANTASI](works/1996-bach-fantasi.md) | 1996 | Woodwind sextet |
-| [Ur en vårdröm](works/1996-ur-en-vardrom.md) | 1996 | Choir |
 | [Colour Etude No. 1](works/1998-colour-etude-1.md) | 1998 | Guitar |
 | [Ron Rhodes Do](works/1998-ron-rhodes-do.md) | 1998 | Two Rhodes pianos |
 | [Blue Encryption](works/1999-blue-encryption.md) | 1999 | Tenor saxophone |
