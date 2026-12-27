@@ -578,13 +578,54 @@
     "name": "Christopher Yamba"
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
-   "description": "For Computer and MIDI saxophone quartet",
+   "description": "For Four bassoons",
    "identifier": {
     "@type": "PropertyValue",
     "propertyID": "STIM work number",
     "value": "202728476"
    },
-   "dateCreated": "1998"
+   "dateCreated": "1998",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Vooda",
+    "url": "https://www.youtube.com/watch?v=gTiZN4v8Tus"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42482550"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/voodoom.md",
+   "name": "Voodoom",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Four bassoons",
+   "alternateName": [
+    "Na-Wuni"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3338350"
+   },
+   "dateCreated": "1998",
+   "iswcCode": "T-912.197.613-4",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Voodoom",
+    "url": "https://www.youtube.com/watch?v=JN-ht_QXETQ"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42523086"
+   ]
   },
   {
    "@type": "MusicComposition",
@@ -2953,29 +2994,6 @@
     "value": "201956150"
    },
    "iswcCode": "T-346.958.928-0"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/voodoom.md",
-   "name": "Voodoom",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "alternateName": [
-    "Na-Wuni"
-   ],
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "3338350"
-   },
-   "iswcCode": "T-912.197.613-4"
   },
   {
    "@type": "MusicComposition",

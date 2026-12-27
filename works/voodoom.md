@@ -1,15 +1,15 @@
 ---
 title: Voodoom
-year: To be added
-instruments: To be added
+year: 1998
+instruments: Four bassoons
 kind: To be added
 year_basis: to be added
 written_at:
 set:
 duration: 5:55
-bars:
-listen:
-score:
+bars: 165
+listen: https://www.youtube.com/watch?v=JN-ht_QXETQ
+score: https://musescore.com/user/37966796/scores/42523086
 page:
 stim: registered
 stim_title: VOODOOM

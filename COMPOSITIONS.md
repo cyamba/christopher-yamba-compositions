@@ -25,7 +25,8 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1998 | [Never Finished](#1998-never-finished) | 8-part choir |  |  |  |
 | 1998 | [Ron Rhodes Do](#1998-ron-rhodes-do) | Two Rhodes pianos |  |  |  |
 | 1998 | [Sleep Restless Sleep](#1998-sleep-restless-sleep) | MIDI orchestra | 5:19 |  |  |
-| 1998 | [Vooda](#1998-vooda) | Computer and MIDI saxophone quartet | 8:14 |  |  |
+| 1998 | [Vooda](#1998-vooda) | Four bassoons | 8:14 | [YouTube](https://www.youtube.com/watch?v=gTiZN4v8Tus) | [MuseScore](https://musescore.com/user/37966796/scores/42482550) |
+| 1998 | [Voodoom](#voodoom) | Four bassoons | 5:55 | [YouTube](https://www.youtube.com/watch?v=JN-ht_QXETQ) | [MuseScore](https://musescore.com/user/37966796/scores/42523086) |
 | 1999 | [(Tell us,) Tellus](#1999-tellus) | Piano | 6:40 |  |  |
 | 1999 | [Blue Encryption](#1999-blue-encryption) | Tenor saxophone |  |  |  |
 | 1999 | [Echo](#1999-echo) | Three horns in F |  |  |  |
@@ -133,7 +134,6 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | To be added | [Tomorrow I Will Believe in Today](works/tomorrow-i-will-believe-in-today.md) | To be added | 3:45 |  |  |
 | To be added | [Too Long](works/too-long.md) | To be added |  |  |  |
 | To be added | [Unhappy Happiness](works/unhappy-happiness.md) | To be added | 7:41 |  |  |
-| To be added | [Voodoom](works/voodoom.md) | To be added | 5:55 |  |  |
 | To be added | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | To be added | 3:30 |  |  |
 
 <a id="1994-epic"></a>
@@ -709,14 +709,37 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 |---|---|
 | Year | 1998 |
 | Year is based on | my own memory, Christmas in my first year at Birmingham Conservatoire |
-| For | Computer and MIDI saxophone quartet |
+| For | Four bassoons |
 | Kind | Electronic |
 | Written at | To be added |
 | Length | 8:14 |
+| Bars | 220 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=gTiZN4v8Tus) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42482550) |
 | STIM | Work number 202728476 |
 | Checked by me | not yet |
 
 Composed at Christmas 1998, in my first year at Birmingham Conservatoire. Listed in my composition portfolio of April 1999.
+
+<a id="voodoom"></a>
+
+## Voodoom
+
+| | |
+|---|---|
+| Year | 1998 |
+| Year is based on | to be added |
+| For | Four bassoons |
+| Kind | To be added |
+| Written at | To be added |
+| Length | 5:55 |
+| Bars | 165 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=JN-ht_QXETQ) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42523086) |
+| STIM | Work number 3338350, ISWC T-912.197.613-4 |
+| Checked by me | not yet |
+
+The story of this piece is still to be written.
 
 <a id="1999-tellus"></a>
 
