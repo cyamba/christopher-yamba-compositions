@@ -8,7 +8,7 @@ written_at:
 set:
 duration: 3:21
 bars:
-listen: https://www.youtube.com/watch?v=1vhogD133R0
+listen:
 score:
 page:
 stim: registered

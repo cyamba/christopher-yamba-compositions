@@ -46,7 +46,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2006 or earlier | [Rapid Eye Movement](#2006-rapid-eye-movement) | To be added | 4:37 |  |  |
 | 2006 or earlier | [Spirits Awakening](#2006-spirits-awakening) | To be added | 7:21 |  |  |
 | 2006 or earlier | [Twelvelings](#2006-twelvelings) | To be added | 1:27 |  |  |
-| 2006 | [Back to the Blues](#2006-back-to-the-blues) | Electric guitar | 3:21 | [YouTube](https://www.youtube.com/watch?v=1vhogD133R0) |  |
+| 2006 | [Back to the Blues](#2006-back-to-the-blues) | Electric guitar | 3:21 |  |  |
 | 2006 | [Deja Vu Circles](#2006-deja-vu-circles) | Piano | 3:33 | [YouTube](https://www.youtube.com/watch?v=4Yy7LkvZUuA) |  |
 | 2006 | [External Peace](#2006-external-peace) | Electric guitar | 3:05 | [YouTube](https://www.youtube.com/watch?v=clzeMb4QDTI) |  |
 | 2006 | [Honesty](#2006-honesty) | Piano | 3:00 | [YouTube](https://www.youtube.com/watch?v=3t5OgeW2wVY) |  |
@@ -1092,7 +1092,6 @@ A track on my album *Voodoo IV*.
 | Kind | Improvisation |
 | Written at | To be added |
 | Length | 3:21 |
-| Listen | [YouTube](https://www.youtube.com/watch?v=1vhogD133R0) |
 | STIM | Work number 201956122, ISWC T-346.957.318-6 |
 | Checked by me | not yet |
 
