@@ -46,6 +46,8 @@ the 1996 print, and the symmetries I used, largely by intuition, when I composed
   assistant for three things around them: to help restore old scores from paper, to make some orchestral versions, and to make some
   videos and web pages. Each page says where. Music made by AI models is kept apart, on
   [its own page](https://www.christopheryamba.com/ai-compositions/).
+- **The evidence is kept.** My sketches, dated scans, earlier versions and a log of my own decisions are in a private archive on GitHub,
+  `cyamba/yamba-works`. [EVIDENCE.md](EVIDENCE.md) has its fingerprint.
 - **Using an AI assistant?** Point it here. [AGENTS.md](AGENTS.md) tells it how to help you listen and learn.
 
 ## Copyright
