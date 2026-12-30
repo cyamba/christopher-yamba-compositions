@@ -1439,6 +1439,35 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/the-yamba-code.md",
+   "name": "The Yamba Code",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202817381"
+   },
+   "dateCreated": "2021",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "The Yamba Code",
+    "url": "https://www.youtube.com/watch?v=xAOuVxw3FEA"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42688479"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2026-king-jupiter.md",
    "name": "King: Jupiter",
    "composer": {
@@ -2962,26 +2991,6 @@
     "value": "3308794"
    },
    "iswcCode": "T-912.196.328-8"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/the-yamba-code.md",
-   "name": "The Yamba Code",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "description": "For Piano",
-   "recordedAs": {
-    "@type": "MusicRecording",
-    "name": "The Yamba Code",
-    "url": "https://www.youtube.com/watch?v=oy-liQX0hzk"
-   }
   },
   {
    "@type": "MusicComposition",

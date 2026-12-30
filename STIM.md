@@ -8,7 +8,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 119 works
+## Registered: 120 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -118,6 +118,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | TELLUS | [(Tell us,) Tellus](works/1999-tellus.md) | 5958301 | T-912.278.109-3 |  |  |
 | THE DEJA VU CIRCLES II | [The Deja Vu Circles II](works/the-deja-vu-circles-ii.md) | 3308794 | T-912.196.328-8 |  |  |
 | THE LOVE BETWEEN CHARON AND PLUTO | [Charon](works/1998-charon.md) | 3338333 | T-912.197.610-1 | Charon |  |
+| THE YAMBA CODE | [The Yamba Code](works/the-yamba-code.md) | 202817381 |  |  |  |
 | TIREDNESS | [Tiredness](works/2012-tiredness.md) | 201956129 | T-346.956.916-8 |  | Christopher Yamba |
 | TOMORROW I WILL BELIEVE IN TODAY | [Tomorrow I Will Believe in Today](works/tomorrow-i-will-believe-in-today.md) | 5984813 | T-912.279.102-0 | And Today I Believe In Tomorrow |  |
 | TOO_LONG | [Too Long](works/too-long.md) | 4745919 | T-912.235.756-6 | Too Long | Voodooman |
@@ -132,7 +133,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 13 works
+## Not registered yet: 12 works
 
 | Composition | Year | For |
 |---|---|---|
@@ -148,4 +149,3 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | [The Path](works/1999-the-path.md) | 1999 | Band with drums, bass, electric guitar and Rhodes |
 | [Through the Smoke](works/1999-through-the-smoke.md) | 1999 | Piano and tenor saxophone |
 | [Twelve](works/1999-twelve.md) | 1999 | Piano or harpsichord |
-| [The Yamba Code](works/the-yamba-code.md) | To be added | Piano |

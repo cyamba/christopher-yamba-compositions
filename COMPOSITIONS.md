@@ -60,6 +60,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2014 | [Piano Improvisation 2014-09-05](#2014-piano-improvisation-09-05) | Piano | 4:11 | [YouTube](https://www.youtube.com/watch?v=5-0HQjApumk) |  |
 | 2014 | [Piano Improvisation 2014-09-09](#2014-piano-improvisation-09-09) | Piano | 2:00 | [YouTube](https://www.youtube.com/watch?v=0mQkh0MqzTs) |  |
 | 2020 | [Circadian Light Cycles](#2020-circadian-light-cycles) | Piano | 1:01 | [YouTube](https://www.youtube.com/watch?v=MjcTy4WUFDA) |  |
+| 2021 | [The Yamba Code](#the-yamba-code) | Piano | 3:30 | [YouTube](https://www.youtube.com/watch?v=xAOuVxw3FEA) | [MuseScore](https://musescore.com/user/37966796/scores/42688479) |
 | 2026 | [King: Jupiter](#2026-king-jupiter) | Orchestra | 10:22 | [YouTube](https://www.youtube.com/watch?v=qDXoYQ8oe38) | [MuseScore](https://musescore.com/user/37966796/scores/42449496) |
 | To be added | [A Dream of Something Else](works/a-dream-of-something-else.md) | To be added | 2:33 |  |  |
 | To be added | [Above It All](works/above-it-all.md) | To be added | 2:42 |  |  |
@@ -132,7 +133,6 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | To be added | [Silent Accidents](works/silent-accidents.md) | To be added | 1:01 |  |  |
 | To be added | [Symphonia V](works/symphonia-v.md) | To be added | 25:25 |  |  |
 | To be added | [The Deja Vu Circles II](works/the-deja-vu-circles-ii.md) | To be added | 15:15 |  |  |
-| To be added | [The Yamba Code](#the-yamba-code) | Piano | 3:25 | [YouTube](https://www.youtube.com/watch?v=oy-liQX0hzk) |  |
 | To be added | [Tomorrow I Will Believe in Today](works/tomorrow-i-will-believe-in-today.md) | To be added | 3:45 |  |  |
 | To be added | [Too Long](works/too-long.md) | To be added |  |  |  |
 | To be added | [Unhappy Happiness](works/unhappy-happiness.md) | To be added | 7:41 |  |  |
@@ -1302,6 +1302,31 @@ Improvised at the piano on 9 September 2014.
 
 An immediate composition, made while playing, on 16 April 2020. It was inspired by the biology of the circadian rhythm, and by the dance between living things and the cycles of the universe.
 
+<a id="the-yamba-code"></a>
+
+## The Yamba Code
+
+| | |
+|---|---|
+| Year | 2021 |
+| Year is based on | the date the video was published |
+| For | Piano |
+| Kind | Solo |
+| Written at | To be added |
+| Length | 3:30 |
+| Bars | 118 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=xAOuVxw3FEA) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42688479) |
+| STIM | Work number 202817381 |
+| Checked by me | not yet |
+
+A piece for piano. I recorded it in May 2021. It is not the same work as [Da Yamba Code](works/2006-da-yamba-code.md), a track on my album *Voodoo IV*.
+
+### More recordings
+
+- [The Yamba Code](https://www.youtube.com/watch?v=oy-liQX0hzk) (3:25)
+- [Practising The Code](https://www.youtube.com/watch?v=-vcvRwLvlGk) (3:25)
+
 <a id="2026-king-jupiter"></a>
 
 ## King: Jupiter
@@ -1379,25 +1404,3 @@ The instrumental version of [*Internal War*](works/2004-internal-war.md). STIM h
 *Interstellar Love Path* is the recording of [The Path](works/1999-the-path.md) played backwards, with some special effects. The two are distinct compositions.
 
 STIM still lists "The Path" as another title of this work. That is still to be corrected.
-
-<a id="the-yamba-code"></a>
-
-## The Yamba Code
-
-| | |
-|---|---|
-| Year | To be added |
-| Year is based on | to be added |
-| For | Piano |
-| Kind | Solo |
-| Written at | To be added |
-| Length | 3:25 |
-| Listen | [YouTube](https://www.youtube.com/watch?v=oy-liQX0hzk) |
-| STIM | Not registered yet |
-| Checked by me | not yet |
-
-The piano recording was published in May 2021. It is not the same work as [Da Yamba Code](works/2006-da-yamba-code.md), a track on my album *Voodoo IV*.
-
-### More recordings
-
-- [Practising The Code](https://www.youtube.com/watch?v=-vcvRwLvlGk) (3:25)

@@ -1,27 +1,28 @@
 ---
 title: The Yamba Code
-year: To be added
+year: 2021
 instruments: Piano
 kind: Solo
-year_basis: to be added
+year_basis: the date the video was published
 written_at:
 set:
-duration: 3:25
-bars:
-listen: https://www.youtube.com/watch?v=oy-liQX0hzk
-score:
+duration: 3:30
+bars: 118
+listen: https://www.youtube.com/watch?v=xAOuVxw3FEA
+score: https://musescore.com/user/37966796/scores/42688479
 page:
-stim: not registered yet
-stim_title:
-stim_id:
+stim: registered
+stim_title: THE YAMBA CODE
+stim_id: 202817381
 iswc:
 stim_alt:
 stim_artist:
 checked: no
 ---
 
-The piano recording was published in May 2021. It is not the same work as [Da Yamba Code](2006-da-yamba-code.md), a track on my album *Voodoo IV*.
+A piece for piano. I recorded it in May 2021. It is not the same work as [Da Yamba Code](2006-da-yamba-code.md), a track on my album *Voodoo IV*.
 
 ## More recordings
 
+- [The Yamba Code](https://www.youtube.com/watch?v=oy-liQX0hzk) (3:25)
 - [Practising The Code](https://www.youtube.com/watch?v=-vcvRwLvlGk) (3:25)
