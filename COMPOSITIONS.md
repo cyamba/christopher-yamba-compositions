@@ -263,6 +263,14 @@ The first edition of the piece: [MuseScore](https://musescore.com/user/37966796/
 
 Named after one of Jupiter's moons. It belongs with *The Planets*.
 
+### For orchestra
+
+The original was composed for piano, cello and flute/piccolo in 1996 by Christopher Yamba. This is a version for orchestra, written by Christopher Yamba and orchestrated with Claude Code (Opus 5.6). The instruments are Muse Sounds, played by MuseScore Studio.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| For orchestra | 3:01 | [YouTube](https://www.youtube.com/watch?v=PTOQInCHYg8) | [MuseScore](https://musescore.com/user/37966796/scores/42736236) |
+
 <a id="1996-merkurius"></a>
 
 ## Merkurius
