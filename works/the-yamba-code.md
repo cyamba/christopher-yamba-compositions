@@ -26,3 +26,12 @@ A piece for piano. I recorded it in May 2021. It is not the same work as [Da Yam
 
 - [The Yamba Code](https://www.youtube.com/watch?v=oy-liQX0hzk) (3:25)
 - [Practising The Code](https://www.youtube.com/watch?v=-vcvRwLvlGk) (3:25)
+
+## For orchestra
+
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| Decoded Light | 3:43 | [YouTube](https://www.youtube.com/watch?v=VOFYFKbtR7w) | [MuseScore](https://musescore.com/user/37966796/scores/42727467) |
+| Beyond Decoded | 3:20 | [YouTube](https://www.youtube.com/watch?v=-l3XqHX6ql0) | [MuseScore](https://musescore.com/user/37966796/scores/42727560) |
