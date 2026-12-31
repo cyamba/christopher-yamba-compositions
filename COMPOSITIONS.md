@@ -60,6 +60,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2014 | [Piano Improvisation 2014-09-05](#2014-piano-improvisation-09-05) | Piano | 4:11 | [YouTube](https://www.youtube.com/watch?v=5-0HQjApumk) |  |
 | 2014 | [Piano Improvisation 2014-09-09](#2014-piano-improvisation-09-09) | Piano | 2:00 | [YouTube](https://www.youtube.com/watch?v=0mQkh0MqzTs) |  |
 | 2020 | [Circadian Light Cycles](#2020-circadian-light-cycles) | Piano | 1:01 | [YouTube](https://www.youtube.com/watch?v=MjcTy4WUFDA) |  |
+| 2021 | [Lazarus](#2021-lazarus) | Organ | 4:49 | [YouTube](https://www.youtube.com/watch?v=U444Av-2WAM) | [MuseScore](https://musescore.com/user/37966796/scores/42719847) |
 | 2021 | [The Yamba Code](#the-yamba-code) | Piano | 3:30 | [YouTube](https://www.youtube.com/watch?v=xAOuVxw3FEA) | [MuseScore](https://musescore.com/user/37966796/scores/42688479) |
 | 2026 | [King: Jupiter](#2026-king-jupiter) | Orchestra | 10:22 | [YouTube](https://www.youtube.com/watch?v=qDXoYQ8oe38) | [MuseScore](https://musescore.com/user/37966796/scores/42449496) |
 | To be added | [A Dream of Something Else](works/a-dream-of-something-else.md) | To be added | 2:33 |  |  |
@@ -1323,6 +1324,27 @@ Improvised at the piano on 9 September 2014.
 | Checked by me | not yet |
 
 An immediate composition, made while playing, on 16 April 2020. It was inspired by the biology of the circadian rhythm, and by the dance between living things and the cycles of the universe.
+
+<a id="2021-lazarus"></a>
+
+## Lazarus
+
+| | |
+|---|---|
+| Year | 2021 |
+| Year is based on | my own account |
+| For | Organ |
+| Kind | Solo |
+| Written at | To be added |
+| Length | 4:49 |
+| Bars | 41 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=U444Av-2WAM) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42719847) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/compositions/) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+Composed by me in 2021. For organ.
 
 <a id="the-yamba-code"></a>
 
