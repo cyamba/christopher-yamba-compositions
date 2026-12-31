@@ -1379,8 +1379,8 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 
 | Version | Length | Listen | Score |
 |---|---|---|---|
-| Decoded Light | 3:42 | [YouTube](https://www.youtube.com/watch?v=VOFYFKbtR7w) | [MuseScore](https://musescore.com/user/37966796/scores/42727467) |
-| Beyond Decoded | 3:19 | [YouTube](https://www.youtube.com/watch?v=-l3XqHX6ql0) | [MuseScore](https://musescore.com/user/37966796/scores/42727560) |
+| Decoded Light | 3:43 | [YouTube](https://www.youtube.com/watch?v=VOFYFKbtR7w) | [MuseScore](https://musescore.com/user/37966796/scores/42727467) |
+| Beyond Decoded | 3:20 | [YouTube](https://www.youtube.com/watch?v=-l3XqHX6ql0) | [MuseScore](https://musescore.com/user/37966796/scores/42727560) |
 
 <a id="2026-king-jupiter"></a>
 
