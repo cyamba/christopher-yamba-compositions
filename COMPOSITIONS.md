@@ -792,6 +792,14 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 
 The story of this piece is still to be written.
 
+### For orchestra
+
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| For orchestra | 5:59 | [YouTube](https://www.youtube.com/watch?v=ZZ77a38o7g8) | [MuseScore](https://musescore.com/user/37966796/scores/42719343) |
+
 <a id="1999-tellus"></a>
 
 ## (Tell us,) Tellus
