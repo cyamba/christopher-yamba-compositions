@@ -1440,6 +1440,31 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2021-lazarus.md",
+   "name": "Lazarus",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Organ",
+   "dateCreated": "2021",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Lazarus",
+    "url": "https://www.youtube.com/watch?v=U444Av-2WAM"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42719847",
+    "https://www.christopheryamba.com/compositions/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/the-yamba-code.md",
    "name": "The Yamba Code",
    "composer": {
