@@ -1101,7 +1101,7 @@
     "name": "Christopher Yamba"
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
-   "description": "For Piano",
+   "description": "For Two pianos",
    "alternateName": [
     "The Deja Vu Circles I"
    ],
@@ -1115,9 +1115,10 @@
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Deja Vu Circles",
-    "url": "https://www.youtube.com/watch?v=4Yy7LkvZUuA"
+    "url": "https://www.youtube.com/watch?v=Ykbygzv1guw"
    },
    "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42717519",
     "https://www.christopheryamba.com/compositions/"
    ]
   },
