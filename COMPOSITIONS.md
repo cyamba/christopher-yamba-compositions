@@ -47,7 +47,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2006 or earlier | [Spirits Awakening](#2006-spirits-awakening) | To be added | 7:21 |  |  |
 | 2006 or earlier | [Twelvelings](#2006-twelvelings) | To be added | 1:27 |  |  |
 | 2006 | [Back to the Blues](#2006-back-to-the-blues) | Electric guitar | 3:21 | [YouTube](https://www.youtube.com/watch?v=1vhogD133R0) |  |
-| 2006 | [Deja Vu Circles](#2006-deja-vu-circles) | Two pianos | 3:37 | [YouTube](https://www.youtube.com/watch?v=Ykbygzv1guw) | [MuseScore](https://musescore.com/user/37966796/scores/42717519) |
+| 2006 | [Deja Vu Circles](#2006-deja-vu-circles) | Two pianos | 3:38 | [YouTube](https://www.youtube.com/watch?v=Ykbygzv1guw) | [MuseScore](https://musescore.com/user/37966796/scores/42717519) |
 | 2006 | [External Peace](#2006-external-peace) | Electric guitar | 3:05 | [YouTube](https://www.youtube.com/watch?v=clzeMb4QDTI) |  |
 | 2006 | [Honesty](#2006-honesty) | Piano | 3:00 | [YouTube](https://www.youtube.com/watch?v=3t5OgeW2wVY) |  |
 | 2006 | [Symphony No. 1 (excerpt)](#2006-symphony-no-1) | Orchestra, made on a computer | 5:38 | [YouTube](https://www.youtube.com/watch?v=AHnYoazJGto) |  |
@@ -1109,7 +1109,7 @@ Improvised on the guitar over a jazz blues, on 1 August 2006.
 | For | Two pianos |
 | Kind | Chamber |
 | Written at | To be added |
-| Length | 3:37 |
+| Length | 3:38 |
 | Bars | 128 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=Ykbygzv1guw) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42717519) |

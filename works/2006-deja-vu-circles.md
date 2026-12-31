@@ -6,7 +6,7 @@ kind: Chamber
 year_basis: my own account
 written_at:
 set:
-duration: 3:37
+duration: 3:38
 bars: 128
 listen: https://www.youtube.com/watch?v=Ykbygzv1guw
 score: https://musescore.com/user/37966796/scores/42717519
