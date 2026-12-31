@@ -21,3 +21,11 @@ checked: no
 ---
 
 Composed at Christmas 1998, in my first year at Birmingham Conservatoire. Listed in my composition portfolio of April 1999.
+
+## For orchestra
+
+Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampled instruments.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| For orchestra | 8:31 | [YouTube](https://www.youtube.com/watch?v=EIE9jUfm4G8) | [MuseScore](https://musescore.com/user/37966796/scores/42718209) |
