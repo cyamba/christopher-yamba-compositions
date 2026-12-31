@@ -1341,10 +1341,12 @@ An immediate composition, made while playing, on 16 April 2020. It was inspired 
 | Listen | [YouTube](https://www.youtube.com/watch?v=U444Av-2WAM) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42719847) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/compositions/) |
-| STIM | Not registered yet |
+| STIM | Work number 203081533 |
 | Checked by me | not yet |
 
 Composed by me in 2021. For organ.
+
+One work in two versions. The original is my recording from 2021 (2:24). The second version is longer (4:49) and has both quiet organ and full organ.
 
 <a id="the-yamba-code"></a>
 

@@ -8,7 +8,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 120 works
+## Registered: 121 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -78,6 +78,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | JUPITER | [Jupiter](works/1996-jupiter.md) | 202659960 |  |  |  |
 | KAT SONG I | [Kat Song I](works/kat-song-i.md) | 5984797 | T-912.279.099-2 | Kat |  |
 | KING: JUPITER | [King: Jupiter](works/2026-king-jupiter.md) | 202661729 |  |  |  |
+| LAZARUS | [Lazarus](works/2021-lazarus.md) | 203081533 |  |  |  |
 | LISTEN TO ME | [Listen to Me](works/listen-to-me.md) | 5958322 | T-912.278.116-2 |  |  |
 | LONELY DANCE | [Lonely Dance](works/lonely-dance.md) | 5958342 | T-912.278.124-2 |  |  |
 | LOST CARAVAN | [Lost Caravan](works/1998-lost-caravan.md) | 3338360 | T-912.197.616-7 |  |  |
@@ -133,7 +134,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 13 works
+## Not registered yet: 12 works
 
 | Composition | Year | For |
 |---|---|---|
@@ -149,4 +150,3 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | [The Path](works/1999-the-path.md) | 1999 | Band with drums, bass, electric guitar and Rhodes |
 | [Through the Smoke](works/1999-through-the-smoke.md) | 1999 | Piano and tenor saxophone |
 | [Twelve](works/1999-twelve.md) | 1999 | Piano or harpsichord |
-| [Lazarus](works/2021-lazarus.md) | 2021 | Organ |
