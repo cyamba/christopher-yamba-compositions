@@ -48,10 +48,10 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2006 or earlier | [Twelvelings](#2006-twelvelings) | To be added | 1:27 |  |  |
 | 2006 | [Back to the Blues](#2006-back-to-the-blues) | Electric guitar | 3:21 | [YouTube](https://www.youtube.com/watch?v=1vhogD133R0) |  |
 | 2006 | [Deja Vu Circles](#2006-deja-vu-circles) | Two pianos | 3:38 | [YouTube](https://www.youtube.com/watch?v=Ykbygzv1guw) | [MuseScore](https://musescore.com/user/37966796/scores/42717519) |
+| 2006 | [Euler12](#2006-euler12) | Piano | 6:40 | [YouTube](https://www.youtube.com/watch?v=WKGx2J2OwZ8) |  |
 | 2006 | [External Peace](#2006-external-peace) | Electric guitar | 3:05 | [YouTube](https://www.youtube.com/watch?v=clzeMb4QDTI) |  |
 | 2006 | [Honesty](#2006-honesty) | Piano | 3:00 | [YouTube](https://www.youtube.com/watch?v=3t5OgeW2wVY) |  |
 | 2006 | [Symphony No. 1 (excerpt)](#2006-symphony-no-1) | Orchestra, made on a computer | 5:38 | [YouTube](https://www.youtube.com/watch?v=AHnYoazJGto) |  |
-| 2007 | [Euler12](#2007-euler12) | Piano | 6:40 |  |  |
 | 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | 5:01 | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
 | 2007 | [Insomnia 2007](works/2007-insomnia-2007.md) | To be added | 9:15 |  |  |
 | 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | To be added | 6:00 |  |  |
@@ -1149,6 +1149,25 @@ Composed, played and recorded by me in 2006. At STIM it is called *Deja Vu Exper
 
 - [Deja Vu Circles](https://www.youtube.com/watch?v=4Yy7LkvZUuA) (3:33), my own recording from 2006. Its video was made with AI in 2026.
 
+<a id="2006-euler12"></a>
+
+## Euler12
+
+| | |
+|---|---|
+| Year | 2006 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Solo |
+| Written at | To be added |
+| Length | 6:40 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=WKGx2J2OwZ8) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+Composed and played by me in 2006. For piano.
+
 <a id="2006-external-peace"></a>
 
 ## External Peace
@@ -1206,23 +1225,6 @@ An immediate composition, made while playing, in September 2006.
 | Checked by me | not yet |
 
 A part of the symphony, made with orchestral sounds in a flash of inspiration.
-
-<a id="2007-euler12"></a>
-
-## Euler12
-
-| | |
-|---|---|
-| Year | 2007 |
-| Year is based on | my own account |
-| For | Piano |
-| Kind | Solo |
-| Written at | To be added |
-| Length | 6:40 |
-| STIM | Not registered yet |
-| Checked by me | not yet |
-
-Composed and played by me in 2007. For piano.
 
 <a id="2007-forgotten-mysteries"></a>
 
