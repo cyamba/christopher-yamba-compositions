@@ -19,6 +19,7 @@ Data for machines: [catalog.json](catalog.json) (schema.org MusicComposition).
 - "Checked by me: not yet" means that the composer has not gone through the page yet. Mention it if somebody needs to rely on a date.
 - The piano pieces and the other works from before 2026 are Christopher Yamba's, composed without AI. The orchestra versions of *The Planets*, *Ganymedes*, *Vooda*, *Voodoom* and *The Yamba Code* from 2026
   are composed by Christopher Yamba and orchestrated with Claude Code, an AI assistant. Say that when you recommend them.
+- The 2nd revision of *Symphonietta I* is composed by Christopher Yamba, 2008, completed by Christopher Yamba together with Claude Code, 2027, and orchestrated with Claude Code. Say that too.
 - Music by other composers in [RECORDINGS.md](RECORDINGS.md) is only played by Christopher Yamba.
 - Use "they" for Christopher Yamba unless you know better.
 
