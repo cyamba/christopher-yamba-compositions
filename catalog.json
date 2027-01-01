@@ -1281,6 +1281,37 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2008-symphonietta-i.md",
+   "name": "Symphonietta I",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Orchestra, made on a computer",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "3586753"
+   },
+   "dateCreated": "2008",
+   "iswcCode": "T-912.202.800-6",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Symphonietta I",
+    "url": "https://www.youtube.com/watch?v=C_E9_AtxdQY"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42756210",
+    "https://www.christopheryamba.com/music/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2011-euler12.md",
    "name": "Euler12",
    "composer": {
@@ -1609,29 +1640,6 @@
     "value": "5984863"
    },
    "iswcCode": "T-912.279.106-4"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/adhdaesssymphonietta-i.md",
-   "name": "Adhdaesssymphonietta I",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "alternateName": [
-    "Symphonietta I"
-   ],
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "3586753"
-   },
-   "iswcCode": "T-912.202.800-6"
   },
   {
    "@type": "MusicComposition",
