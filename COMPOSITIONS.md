@@ -55,6 +55,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | 5:01 | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
 | 2007 | [Insomnia 2007](works/2007-insomnia-2007.md) | To be added | 9:15 |  |  |
 | 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | To be added | 6:00 |  |  |
+| 2007 | [Unhappy Happiness](#2007-unhappy-happiness) | Piano | 7:40 | [YouTube](https://www.youtube.com/watch?v=Cz3s2BelMy0) | [MuseScore](https://musescore.com/user/37966796/scores/42757860) |
 | 2007 | [Valentine](#2007-valentine) | Piano | 6:18 |  |  |
 | 2008 | [Qlaviaturistique](#2008-qlaviaturistique) | FL Studio | 3:00 |  |  |
 | 2008 | [Symphonietta I](#2008-symphonietta-i) | Orchestra, made on a computer | 1:26 | [YouTube](https://www.youtube.com/watch?v=C_E9_AtxdQY) | [MuseScore](https://musescore.com/user/37966796/scores/42756210) |
@@ -140,7 +141,6 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | To be added | [The Deja Vu Circles II](works/the-deja-vu-circles-ii.md) | To be added | 15:15 |  |  |
 | To be added | [Tomorrow I Will Believe in Today](works/tomorrow-i-will-believe-in-today.md) | To be added | 3:45 |  |  |
 | To be added | [Too Long](works/too-long.md) | To be added |  |  |  |
-| To be added | [Unhappy Happiness](works/unhappy-happiness.md) | To be added | 7:41 |  |  |
 | To be added | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | To be added | 3:30 |  |  |
 
 <a id="1994-epic"></a>
@@ -1252,6 +1252,29 @@ The score is transcribed from the original recording and is only a draft transcr
 | Checked by me | not yet |
 
 The video has [visuals made in code](https://github.com/cyamba/yamba-music-visuals).
+
+<a id="2007-unhappy-happiness"></a>
+
+## Unhappy Happiness
+
+| | |
+|---|---|
+| Year | 2007 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 7:40 |
+| Bars | 209 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=Cz3s2BelMy0) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42757860) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/) |
+| STIM | Work number 201956150, ISWC T-346.958.928-0 |
+| Checked by me | not yet |
+
+A piano improvisation that I played only once and recorded only once, in 2007. Part of "Captured Moments", my piano improvisations from 2006-2008.
+
+The film with the live score: [YouTube](https://www.youtube.com/watch?v=d-McR5x4FjE).
 
 <a id="2007-valentine"></a>
 

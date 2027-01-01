@@ -127,7 +127,7 @@ works in STIM's register, as it was on 1 January 2027, one to one with this cata
 | TOMORROW I WILL BELIEVE IN TODAY | [Tomorrow I Will Believe in Today](works/tomorrow-i-will-believe-in-today.md) | 5984813 | T-912.279.102-0 | And Today I Believe In Tomorrow |  |
 | TOO_LONG | [Too Long](works/too-long.md) | 4745919 | T-912.235.756-6 | Too Long | Voodooman |
 | TWELVELINGS | [Twelvelings](works/2006-twelvelings.md) | 3338220 | T-912.197.594-8 | Twelvetone Invention Nr3 | Voodoo Man |
-| UNHAPPY HAPPINESS | [Unhappy Happiness](works/unhappy-happiness.md) | 201956150 | T-346.958.928-0 |  | Christopher Yamba |
+| UNHAPPY HAPPINESS | [Unhappy Happiness](works/2007-unhappy-happiness.md) | 201956150 | T-346.958.928-0 |  | Christopher Yamba |
 | UPSIDE DOWN BLUES | [Upside Down Blues](works/2012-upside-down-blues.md) | 201956120 | T-346.959.512-4 |  | Christopher Yamba |
 | UR EN VÅRDRÖM | [Ur en vårdröm](works/1996-ur-en-vardrom.md) | 202785183 | T-347.479.058-0 |  | Christopher Yamba |
 | URANUS | [Uranus](works/1996-uranus.md) | 202727173 | T-347.431.174-1 | Uranus Resurrected | Christopher Yamba |
