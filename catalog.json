@@ -1250,6 +1250,37 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-asadhdasa.md",
+   "name": "Asadhdasa",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984688"
+   },
+   "dateCreated": "2007",
+   "iswcCode": "T-912.279.082-3",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Asadhdasa",
+    "url": "https://www.youtube.com/watch?v=e4wzVBK4dlI"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42771033",
+    "https://www.christopheryamba.com/music/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-forgotten-mysteries.md",
    "name": "Forgotten Mysteries",
    "composer": {
@@ -1823,26 +1854,6 @@
     "value": "3308769"
    },
    "iswcCode": "T-912.196.324-4"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/asadhdasa.md",
-   "name": "Asadhdasa",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "5984688"
-   },
-   "iswcCode": "T-912.279.082-3"
   },
   {
    "@type": "MusicComposition",
