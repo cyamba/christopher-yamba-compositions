@@ -150,4 +150,4 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | [The Path](works/1999-the-path.md) | 1999 | Band with drums, bass, electric guitar and Rhodes |
 | [Through the Smoke](works/1999-through-the-smoke.md) | 1999 | Piano and tenor saxophone |
 | [Twelve](works/1999-twelve.md) | 1999 | Piano or harpsichord |
-| [Euler12](works/2011-euler12.md) | 2011 | Piano |
+| [Euler12](works/2007-euler12.md) | 2007 | Piano |

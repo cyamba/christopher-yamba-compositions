@@ -51,11 +51,11 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2006 | [External Peace](#2006-external-peace) | Electric guitar | 3:05 | [YouTube](https://www.youtube.com/watch?v=clzeMb4QDTI) |  |
 | 2006 | [Honesty](#2006-honesty) | Piano | 3:00 | [YouTube](https://www.youtube.com/watch?v=3t5OgeW2wVY) |  |
 | 2006 | [Symphony No. 1 (excerpt)](#2006-symphony-no-1) | Orchestra, made on a computer | 5:38 | [YouTube](https://www.youtube.com/watch?v=AHnYoazJGto) |  |
+| 2007 | [Euler12](#2007-euler12) | Piano | 6:40 |  |  |
 | 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | 5:01 | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
 | 2007 | [Insomnia 2007](works/2007-insomnia-2007.md) | To be added | 9:15 |  |  |
 | 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | To be added | 6:00 |  |  |
 | 2008 | [Symphonietta I](#2008-symphonietta-i) | Orchestra, made on a computer | 1:26 | [YouTube](https://www.youtube.com/watch?v=C_E9_AtxdQY) | [MuseScore](https://musescore.com/user/37966796/scores/42756210) |
-| 2011 | [Euler12](#2011-euler12) | Piano | 6:40 |  |  |
 | 2012 or earlier | [Tiredness](#2012-tiredness) | Piano | 4:56 | [YouTube](https://www.youtube.com/watch?v=kbhfrbug8fE) |  |
 | 2012 or earlier | [Upside Down Blues](#2012-upside-down-blues) | Piano | 3:16 | [YouTube](https://www.youtube.com/watch?v=UbRH-VUNn4M) |  |
 | 2012 or earlier | [Winter Day Blues 1](#2012-winter-day-blues-1) | Piano | 3:32 | [YouTube](https://www.youtube.com/watch?v=BePTCk1cy-8) |  |
@@ -1207,6 +1207,23 @@ An immediate composition, made while playing, in September 2006.
 
 A part of the symphony, made with orchestral sounds in a flash of inspiration.
 
+<a id="2007-euler12"></a>
+
+## Euler12
+
+| | |
+|---|---|
+| Year | 2007 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Solo |
+| Written at | To be added |
+| Length | 6:40 |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+Composed and played by me in 2007. For piano.
+
 <a id="2007-forgotten-mysteries"></a>
 
 ## Forgotten Mysteries
@@ -1246,23 +1263,6 @@ The video has [visuals made in code](https://github.com/cyamba/yamba-music-visua
 | Checked by me | not yet |
 
 Composed by me in 2008.
-
-<a id="2011-euler12"></a>
-
-## Euler12
-
-| | |
-|---|---|
-| Year | 2011 |
-| Year is based on | my own account |
-| For | Piano |
-| Kind | Solo |
-| Written at | To be added |
-| Length | 6:40 |
-| STIM | Not registered yet |
-| Checked by me | not yet |
-
-Composed and played by me in 2011. For piano.
 
 <a id="2012-tiredness"></a>
 
