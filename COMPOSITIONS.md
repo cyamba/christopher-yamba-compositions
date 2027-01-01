@@ -54,6 +54,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2006 | [Symphony No. 1 (excerpt)](#2006-symphony-no-1) | Orchestra, made on a computer | 5:38 | [YouTube](https://www.youtube.com/watch?v=LP0Wzfni9AI) | [MuseScore](https://musescore.com/user/37966796/scores/42757119) |
 | 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | 5:01 | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
 | 2007 | [Insomnia 2007](works/2007-insomnia-2007.md) | To be added | 9:15 |  |  |
+| 2007 | [Into the Light](#2007-into-the-light) | Piano | 1:12 | [YouTube](https://www.youtube.com/watch?v=cKj-R6WXfUI) | [MuseScore](https://musescore.com/user/37966796/scores/42769050) |
 | 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | To be added | 6:00 |  |  |
 | 2007 | [Unhappy Happiness](#2007-unhappy-happiness) | Piano | 7:40 | [YouTube](https://www.youtube.com/watch?v=Cz3s2BelMy0) | [MuseScore](https://musescore.com/user/37966796/scores/42757860) |
 | 2007 | [Valentine](#2007-valentine) | Piano | 6:18 |  |  |
@@ -111,7 +112,6 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | To be added | [Intergalactic Evolution](works/intergalactic-evolution.md) | To be added | 6:18 |  |  |
 | To be added | [Internal War (Instrumental Version)](#internal-war-instrumental-version) | To be added | 2:58 |  |  |
 | To be added | [Interstellar Love Path](#interstellar-love-path) | Recording with special effects |  |  |  |
-| To be added | [Into the Light](works/into-the-light.md) | To be added | 1:12 |  |  |
 | To be added | [Introspective Archeology](works/introspective-archeology.md) | To be added | 10:00 |  |  |
 | To be added | [Invisible Sounds](works/invisible-sounds.md) | To be added | 4:12 |  |  |
 | To be added | [Kat Song I](works/kat-song-i.md) | To be added | 2:30 |  |  |
@@ -1252,6 +1252,27 @@ The score is transcribed from the original recording and is only a draft transcr
 | Checked by me | not yet |
 
 The video has [visuals made in code](https://github.com/cyamba/yamba-music-visuals).
+
+<a id="2007-into-the-light"></a>
+
+## Into the Light
+
+| | |
+|---|---|
+| Year | 2007 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 1:12 |
+| Bars | 19 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=cKj-R6WXfUI) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42769050) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/) |
+| STIM | Work number 5984681, ISWC T-912.279.081-2 |
+| Checked by me | not yet |
+
+A piano improvisation that I played only once and recorded only once, in 2007. Part of "Captured Moments", my piano improvisations from 2006-2008.
 
 <a id="2007-unhappy-happiness"></a>
 

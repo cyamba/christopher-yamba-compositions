@@ -1300,6 +1300,40 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-into-the-light.md",
+   "name": "Into the Light",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "alternateName": [
+    "As.. The Unsolved Equation Gets Solved."
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984681"
+   },
+   "dateCreated": "2007",
+   "iswcCode": "T-912.279.081-2",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Into the Light",
+    "url": "https://www.youtube.com/watch?v=cKj-R6WXfUI"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42769050",
+    "https://www.christopheryamba.com/music/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-silent-solitude-euphoria-2007.md",
    "name": "Silent (Solitude) Euphoria 2007",
    "composer": {
@@ -2586,29 +2620,6 @@
     "value": "3338288"
    },
    "iswcCode": "T-912.197.604-3"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/into-the-light.md",
-   "name": "Into the Light",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "alternateName": [
-    "As.. The Unsolved Equation Gets Solved."
-   ],
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "5984681"
-   },
-   "iswcCode": "T-912.279.081-2"
   },
   {
    "@type": "MusicComposition",

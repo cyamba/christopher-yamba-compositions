@@ -72,7 +72,7 @@ works in STIM's register, as it was on 1 January 2027, one to one with this cata
 | INTERNAL WAR | [Internal War](works/2004-internal-war.md) | 3338397 | T-001.615.792-8 | Loop Mil Potest | Voodoo Man |
 | INTERNAL WAR (INSTRUMENTAL VERSION) | [Internal War (Instrumental Version)](works/internal-war-instrumental-version.md) | 3729378 | T-001.615.799-5 |  | Voodoo Man |
 | INTERSTELLAR LOVE PATH | [Interstellar Love Path](works/interstellar-love-path.md) | 3338288 | T-912.197.604-3 | The Path | Voodoo Man |
-| INTO THE LIGHT | [Into the Light](works/into-the-light.md) | 5984681 | T-912.279.081-2 | As.. The Unsolved Equation Gets Solved. |  |
+| INTO THE LIGHT | [Into the Light](works/2007-into-the-light.md) | 5984681 | T-912.279.081-2 | As.. The Unsolved Equation Gets Solved. |  |
 | INTROSPECTIVE ARCHEOLOGY | [Introspective Archeology](works/introspective-archeology.md) | 3823613 | T-912.206.631-3 |  | Voodoo Man |
 | INVISIBLE SOUNDS | [Invisible Sounds](works/invisible-sounds.md) | 4317069 | T-002.970.025-1 | Invisible Sounds, Sounds Prelude 1 | Christopher Bawa Yamba |
 | JUPITER | [Jupiter](works/1996-jupiter.md) | 202659960 | T-347.473.648-2 |  |  |
