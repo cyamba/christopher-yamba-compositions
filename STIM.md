@@ -16,7 +16,7 @@ works in STIM's register, as it was on 1 January 2027, one to one with this cata
 | ABOVE IT ALL | [Above It All](works/above-it-all.md) | 5984808 | T-912.279.101-9 | Morning Dreams |  |
 | ACCEPTING YOU | [Accepting You](works/accepting-you.md) | 5984863 | T-912.279.106-4 |  | Voodoo Man |
 | AFTER LIFE | [After Life](works/after-life.md) | 3308769 | T-912.196.324-4 |  |  |
-| ASADHDASA | [Asadhdasa](works/asadhdasa.md) | 5984688 | T-912.279.082-3 |  |  |
+| ASADHDASA | [Asadhdasa](works/2007-asadhdasa.md) | 5984688 | T-912.279.082-3 |  |  |
 | BACK TO THE BLUES | [Back to the Blues](works/2006-back-to-the-blues.md) | 201956122 | T-346.957.318-6 |  | Christopher Yamba |
 | BACK TO VOODOO | [Back to Voodoo](works/2006-back-to-voodoo.md) | 3338197 | T-912.197.591-5 | Sacrifice To Naa-Wuni | Voodoo Man |
 | BACKWARD PATH | [Backward Path](works/2006-backward-path.md) | 3338185 | T-912.197.589-1 | Cosmic Circle Of Love | Voodoo Man |
