@@ -1205,6 +1205,22 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-euler12.md",
+   "name": "Euler12",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "dateCreated": "2007"
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-forgotten-mysteries.md",
    "name": "Forgotten Mysteries",
    "composer": {
@@ -1309,22 +1325,6 @@
     "https://musescore.com/user/37966796/scores/42756210",
     "https://www.christopheryamba.com/music/"
    ]
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2011-euler12.md",
-   "name": "Euler12",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "description": "For Piano",
-   "dateCreated": "2011"
   },
   {
    "@type": "MusicComposition",
