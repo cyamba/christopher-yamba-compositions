@@ -42,9 +42,9 @@ the 1996 print, and the symmetries I used, largely by intuition, when I composed
 
 - **The catalogue is growing.** More works from my archive are on their way. Nothing is guessed: what I have not written down yet
   says "To be added".
-- **No AI in the compositions.** I composed every work here myself, most of them many years before today's AI music tools. In 2026 I used an AI
+- **No AI in the original compositions.** I composed every work here myself, most of them many years before today's AI music tools. In 2026 I used an AI
   assistant for three things around them: to help restore old scores from paper, to make some orchestral versions, and to make some
-  videos and web pages. Each page says where. Music made by AI models is kept apart, on
+  videos and web pages. Two works are also completed with it: Julfuga 2 and the 2nd revision of Symphonietta I. Each page says where. Music made by AI models is kept apart, on
   [its own page](https://www.christopheryamba.com/ai-compositions/).
 - **The evidence is kept.** My sketches, dated scans, earlier versions and a log of my own decisions are in a private archive on GitHub,
   `cyamba/yamba-works`. [EVIDENCE.md](EVIDENCE.md) has its fingerprint.
