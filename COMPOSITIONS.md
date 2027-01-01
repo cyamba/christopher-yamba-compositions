@@ -55,7 +55,10 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | 5:01 | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
 | 2007 | [Insomnia 2007](works/2007-insomnia-2007.md) | To be added | 9:15 |  |  |
 | 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | To be added | 6:00 |  |  |
+| 2007 | [Valentine](#2007-valentine) | Piano | 6:18 |  |  |
+| 2008 | [Qlaviaturistique](#2008-qlaviaturistique) | FL Studio | 3:00 |  |  |
 | 2008 | [Symphonietta I](#2008-symphonietta-i) | Orchestra, made on a computer | 1:26 | [YouTube](https://www.youtube.com/watch?v=C_E9_AtxdQY) | [MuseScore](https://musescore.com/user/37966796/scores/42756210) |
+| 2008 | [The Beauty and the Beats](#2008-the-beauty-and-the-beats) | FL Studio | 5:19 |  |  |
 | 2012 or earlier | [Tiredness](#2012-tiredness) | Piano | 4:56 | [YouTube](https://www.youtube.com/watch?v=kbhfrbug8fE) |  |
 | 2012 or earlier | [Upside Down Blues](#2012-upside-down-blues) | Piano | 3:16 | [YouTube](https://www.youtube.com/watch?v=UbRH-VUNn4M) |  |
 | 2012 or earlier | [Winter Day Blues 1](#2012-winter-day-blues-1) | Piano | 3:32 | [YouTube](https://www.youtube.com/watch?v=BePTCk1cy-8) |  |
@@ -259,7 +262,7 @@ The first edition of the piece: [MuseScore](https://musescore.com/user/37966796/
 | Kind | Chamber |
 | Part of | The Planets |
 | Written at | To be added |
-| STIM | Work number 202614077 |
+| STIM | Work number 202614077, ISWC T-347.345.094-7 |
 | Checked by me | not yet |
 
 Named after one of Jupiter's moons. It belongs with *The Planets*.
@@ -289,7 +292,7 @@ The original was composed for piano, cello and flute/piccolo in 1996 by Christop
 | Listen | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/posts/merkurius/) |
-| STIM | Work number 202555080 |
+| STIM | Work number 202555080, ISWC T-347.300.997-7 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -348,7 +351,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=uqWlmXXAO0A) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42315264) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/posts/the-planets-on-musescore/) |
-| STIM | Work number 202555068 |
+| STIM | Work number 202555068, ISWC T-347.301.073-6 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -395,7 +398,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=52Qz0-qN6YE) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42437235) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#mars) |
-| STIM | Work number 202659879 |
+| STIM | Work number 202659879, ISWC T-347.470.757-4 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -429,7 +432,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=rRmXJ3LJI6I) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42448866) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#jupiter) |
-| STIM | Work number 202659960 |
+| STIM | Work number 202659960, ISWC T-347.473.648-2 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -462,7 +465,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Bars | 58 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=tF4mwa2Cs2Q) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42470121) |
-| STIM | Work number 202614086 |
+| STIM | Work number 202614086, ISWC T-347.351.676-2 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -514,7 +517,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=56roUkwnPlE) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42453687) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#uranus) |
-| STIM | Work number 202727173 |
+| STIM | Work number 202727173, ISWC T-347.431.174-1 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -550,7 +553,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=td1OabwN8QY) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42468594) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#neptunus) |
-| STIM | Work number 202727168 |
+| STIM | Work number 202727168, ISWC T-347.430.889-5 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -585,7 +588,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=N90-Fs_wEjM) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42449637) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#pluto) |
-| STIM | Work number 202727174 |
+| STIM | Work number 202727174, ISWC T-347.430.143-0 |
 | Checked by me | not yet |
 
 ### About the piece
@@ -638,7 +641,7 @@ For woodwind sextet: piccolo (also flute), flute, oboe, clarinet, horn and basso
 | Listen | [YouTube](https://www.youtube.com/watch?v=hUR1ZfK6qmA) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42540900) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/compositions/#ur-en-vardrom) |
-| STIM | Work number 202785183 |
+| STIM | Work number 202785183, ISWC T-347.479.058-0 |
 | Checked by me | not yet |
 
 It was written in the spring of 1996 in my room at Kapellsberg during my composition studies there. I had a dream and wrote it down immediately after waking up.
@@ -716,7 +719,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | For | 8-part choir |
 | Kind | Choir |
 | Written at | To be added |
-| STIM | Work number 202614058 |
+| STIM | Work number 202614058, ISWC T-347.350.515-2 |
 | Checked by me | not yet |
 
 Listed in my composition portfolio for Birmingham Conservatoire, dated April 1999. It is unfinished, as the title says, and parts of it live on in *Nocturnal Contemplation*.
@@ -769,7 +772,7 @@ Listed in my composition portfolio for Birmingham Conservatoire, dated April 199
 | Bars | 220 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=gTiZN4v8Tus) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42482550) |
-| STIM | Work number 202728476 |
+| STIM | Work number 202728476, ISWC T-347.429.208-1 |
 | Checked by me | not yet |
 
 Composed at Christmas 1998, in my first year at Birmingham Conservatoire. Listed in my composition portfolio of April 1999.
@@ -1250,6 +1253,40 @@ The score is transcribed from the original recording and is only a draft transcr
 
 The video has [visuals made in code](https://github.com/cyamba/yamba-music-visuals).
 
+<a id="2007-valentine"></a>
+
+## Valentine
+
+| | |
+|---|---|
+| Year | 2007 |
+| Year is based on | my own memory |
+| For | Piano |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 6:18 |
+| STIM | Work number 202817429 |
+| Checked by me | not yet |
+
+A piano improvisation, made on Valentine's Day, I think in 2007.
+
+<a id="2008-qlaviaturistique"></a>
+
+## Qlaviaturistique
+
+| | |
+|---|---|
+| Year | 2008 |
+| Year is based on | the date in the sound file |
+| For | FL Studio |
+| Kind | Electronic |
+| Written at | To be added |
+| Length | 3:00 |
+| STIM | Work number 202817506 |
+| Checked by me | not yet |
+
+An electronic piece, made in FL Studio.
+
 <a id="2008-symphonietta-i"></a>
 
 ## Symphonietta I
@@ -1270,6 +1307,23 @@ The video has [visuals made in code](https://github.com/cyamba/yamba-music-visua
 | Checked by me | not yet |
 
 Composed by me in 2008.
+
+<a id="2008-the-beauty-and-the-beats"></a>
+
+## The Beauty and the Beats
+
+| | |
+|---|---|
+| Year | 2008 |
+| Year is based on | the date in the sound file |
+| For | FL Studio |
+| Kind | Electronic |
+| Written at | To be added |
+| Length | 5:19 |
+| STIM | Work number 202817465, ISWC T-347.517.541-4 |
+| Checked by me | not yet |
+
+An electronic piece, made in FL Studio.
 
 <a id="2012-tiredness"></a>
 
@@ -1417,7 +1471,7 @@ One work in two versions. The original is my recording from 2021 (2:24). The sec
 | Bars | 118 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=xAOuVxw3FEA) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42688479) |
-| STIM | Work number 202817381 |
+| STIM | Work number 202817381, ISWC T-347.517.430-8 |
 | Checked by me | not yet |
 
 A piece for piano. I recorded it in May 2021. It is not the same work as [Da Yamba Code](works/2006-da-yamba-code.md), a track on my album *Voodoo IV*.
@@ -1453,7 +1507,7 @@ Composed by Christopher Yamba. Orchestrated with Claude Code. The sound is sampl
 | Listen | [YouTube](https://www.youtube.com/watch?v=qDXoYQ8oe38) |
 | Score | [MuseScore](https://musescore.com/user/37966796/scores/42449496) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/#jupiter) |
-| STIM | Work number 202661729 |
+| STIM | Work number 202661729, ISWC T-347.472.699-9 |
 | Checked by me | not yet |
 
 ### About the piece

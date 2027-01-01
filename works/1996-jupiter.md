@@ -14,7 +14,7 @@ page: https://www.christopheryamba.com/music/#jupiter
 stim: registered
 stim_title: JUPITER
 stim_id: 202659960
-iswc:
+iswc: T-347.473.648-2
 stim_alt:
 stim_artist:
 checked: no

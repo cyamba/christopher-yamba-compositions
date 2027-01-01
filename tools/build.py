@@ -16,7 +16,7 @@ KEYS = ["title", "year", "instruments", "kind", "year_basis", "written_at", "set
         "stim", "stim_title", "stim_id", "iswc", "stim_alt", "stim_artist", "checked"]
 NEEDED = ["title", "year", "instruments", "kind", "year_basis", "stim", "checked"]
 TBA = "To be added"
-SYNCED = "27 December 2026"
+SYNCED = "1 January 2027"
 
 
 def read(path):

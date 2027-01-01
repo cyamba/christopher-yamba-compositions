@@ -14,7 +14,7 @@ page: https://www.christopheryamba.com/music/#jupiter
 stim: registered
 stim_title: KING: JUPITER
 stim_id: 202661729
-iswc:
+iswc: T-347.472.699-9
 stim_alt:
 stim_artist:
 checked: no

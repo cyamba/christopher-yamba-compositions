@@ -143,6 +143,7 @@
     "value": "202614077"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.345.094-7",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -171,6 +172,7 @@
     "value": "202555080"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.300.997-7",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -205,6 +207,7 @@
     "value": "202555068"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.301.073-6",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -239,6 +242,7 @@
     "value": "202659879"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.470.757-4",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -273,6 +277,7 @@
     "value": "202659960"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.473.648-2",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -310,6 +315,7 @@
     "value": "202614086"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.351.676-2",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -346,6 +352,7 @@
     "value": "202727173"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.431.174-1",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -383,6 +390,7 @@
     "value": "202727168"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.430.889-5",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -420,6 +428,7 @@
     "value": "202727174"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.430.143-0",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
@@ -478,6 +487,7 @@
     "value": "202785183"
    },
    "dateCreated": "1996",
+   "iswcCode": "T-347.479.058-0",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Ur en vårdröm",
@@ -579,7 +589,8 @@
     "propertyID": "STIM work number",
     "value": "202614058"
    },
-   "dateCreated": "1998"
+   "dateCreated": "1998",
+   "iswcCode": "T-347.350.515-2"
   },
   {
    "@type": "MusicComposition",
@@ -639,6 +650,7 @@
     "value": "202728476"
    },
    "dateCreated": "1998",
+   "iswcCode": "T-347.429.208-1",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Vooda",
@@ -1314,6 +1326,51 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-valentine.md",
+   "name": "Valentine",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202817429"
+   },
+   "dateCreated": "2007"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2008-qlaviaturistique.md",
+   "name": "Qlaviaturistique",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For FL Studio",
+   "alternateName": [
+    "Klaviatur 1"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202817506"
+   },
+   "dateCreated": "2008"
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2008-symphonietta-i.md",
    "name": "Symphonietta I",
    "composer": {
@@ -1342,6 +1399,28 @@
     "https://musescore.com/user/37966796/scores/42756210",
     "https://www.christopheryamba.com/music/"
    ]
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2008-the-beauty-and-the-beats.md",
+   "name": "The Beauty and the Beats",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For FL Studio",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202817465"
+   },
+   "dateCreated": "2008",
+   "iswcCode": "T-347.517.541-4"
   },
   {
    "@type": "MusicComposition",
@@ -1552,6 +1631,7 @@
     "value": "202817381"
    },
    "dateCreated": "2021",
+   "iswcCode": "T-347.517.430-8",
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "The Yamba Code",
@@ -1581,6 +1661,7 @@
     "value": "202661729"
    },
    "dateCreated": "2026",
+   "iswcCode": "T-347.472.699-9",
    "isPartOf": {
     "@type": "CreativeWork",
     "name": "The Planets"
