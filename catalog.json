@@ -1281,6 +1281,30 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2011-euler12.md",
+   "name": "Euler12",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "dateCreated": "2011",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Euler12",
+    "url": "https://www.youtube.com/watch?v=FUo9-oxwi6I"
+   },
+   "subjectOf": [
+    "https://www.christopheryamba.com/music/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2012-tiredness.md",
    "name": "Tiredness",
    "composer": {

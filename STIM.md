@@ -134,7 +134,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 12 works
+## Not registered yet: 13 works
 
 | Composition | Year | For |
 |---|---|---|
@@ -150,3 +150,4 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | [The Path](works/1999-the-path.md) | 1999 | Band with drums, bass, electric guitar and Rhodes |
 | [Through the Smoke](works/1999-through-the-smoke.md) | 1999 | Piano and tenor saxophone |
 | [Twelve](works/1999-twelve.md) | 1999 | Piano or harpsichord |
+| [Euler12](works/2011-euler12.md) | 2011 | Piano |
