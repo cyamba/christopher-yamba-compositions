@@ -14,7 +14,7 @@ page: https://www.christopheryamba.com/posts/merkurius/
 stim: registered
 stim_title: MERKURIUS
 stim_id: 202555080
-iswc:
+iswc: T-347.300.997-7
 stim_alt: The Planets No 1 Merkurius
 stim_artist: Christopher Yamba
 checked: no

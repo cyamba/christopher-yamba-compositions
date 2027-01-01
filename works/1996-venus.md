@@ -14,7 +14,7 @@ page: https://www.christopheryamba.com/posts/the-planets-on-musescore/
 stim: registered
 stim_title: VENUS
 stim_id: 202555068
-iswc:
+iswc: T-347.301.073-6
 stim_alt:
 stim_artist: Christopher Yamba
 checked: no
