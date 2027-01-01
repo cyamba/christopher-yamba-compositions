@@ -15,7 +15,6 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | A DREAM OF SOMETHING ELSE | [A Dream of Something Else](works/a-dream-of-something-else.md) | 5958331 | T-912.278.120-8 |  |  |
 | ABOVE IT ALL | [Above It All](works/above-it-all.md) | 5984808 | T-912.279.101-9 | Morning Dreams |  |
 | ACCEPTING YOU | [Accepting You](works/accepting-you.md) | 5984863 | T-912.279.106-4 |  | Voodoo Man |
-| ADHDAESSSYMPHONIETTA I | [Adhdaesssymphonietta I](works/adhdaesssymphonietta-i.md) | 3586753 | T-912.202.800-6 | Symphonietta I |  |
 | AFTER LIFE | [After Life](works/after-life.md) | 3308769 | T-912.196.324-4 |  |  |
 | ASADHDASA | [Asadhdasa](works/asadhdasa.md) | 5984688 | T-912.279.082-3 |  |  |
 | BACK TO THE BLUES | [Back to the Blues](works/2006-back-to-the-blues.md) | 201956122 | T-346.957.318-6 |  | Christopher Yamba |
@@ -116,6 +115,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | SLEEP RESTLESS SLEEP | [Sleep Restless Sleep](works/1998-sleep-restless-sleep.md) | 3338319 | T-912.197.609-8 |  |  |
 | SPIRITS AWAKENING | [Spirits Awakening](works/2006-spirits-awakening.md) | 3338206 | T-912.197.592-6 | Awakening Spirits | Voodoo Man |
 | SYMPHONIA V | [Symphonia V](works/symphonia-v.md) | 3308798 | T-912.196.329-9 | Tien Courage, Mon Ami! |  |
+| SYMPHONIETTA I | [Symphonietta I](works/2008-symphonietta-i.md) | 3586753 | T-912.202.800-6 |  |  |
 | TELLUS | [(Tell us,) Tellus](works/1999-tellus.md) | 5958301 | T-912.278.109-3 |  |  |
 | THE DEJA VU CIRCLES II | [The Deja Vu Circles II](works/the-deja-vu-circles-ii.md) | 3308794 | T-912.196.328-8 |  |  |
 | THE LOVE BETWEEN CHARON AND PLUTO | [Charon](works/1998-charon.md) | 3338333 | T-912.197.610-1 | Charon |  |
