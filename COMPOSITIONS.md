@@ -54,7 +54,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | 5:01 | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
 | 2007 | [Insomnia 2007](works/2007-insomnia-2007.md) | To be added | 9:15 |  |  |
 | 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | To be added | 6:00 |  |  |
-| 2011 | [Euler12](#2011-euler12) | Piano | 6:40 | [YouTube](https://www.youtube.com/watch?v=FUo9-oxwi6I) |  |
+| 2011 | [Euler12](#2011-euler12) | Piano | 6:40 |  |  |
 | 2012 or earlier | [Tiredness](#2012-tiredness) | Piano | 4:56 | [YouTube](https://www.youtube.com/watch?v=kbhfrbug8fE) |  |
 | 2012 or earlier | [Upside Down Blues](#2012-upside-down-blues) | Piano | 3:16 | [YouTube](https://www.youtube.com/watch?v=UbRH-VUNn4M) |  |
 | 2012 or earlier | [Winter Day Blues 1](#2012-winter-day-blues-1) | Piano | 3:32 | [YouTube](https://www.youtube.com/watch?v=BePTCk1cy-8) |  |
@@ -1233,13 +1233,11 @@ The video has [visuals made in code](https://github.com/cyamba/yamba-music-visua
 | | |
 |---|---|
 | Year | 2011 |
-| Year is based on | my own text with the published video |
+| Year is based on | my own account |
 | For | Piano |
 | Kind | Solo |
 | Written at | To be added |
 | Length | 6:40 |
-| Listen | [YouTube](https://www.youtube.com/watch?v=FUo9-oxwi6I) |
-| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/) |
 | STIM | Not registered yet |
 | Checked by me | not yet |
 

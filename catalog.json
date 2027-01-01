@@ -1293,15 +1293,7 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano",
-   "dateCreated": "2011",
-   "recordedAs": {
-    "@type": "MusicRecording",
-    "name": "Euler12",
-    "url": "https://www.youtube.com/watch?v=FUo9-oxwi6I"
-   },
-   "subjectOf": [
-    "https://www.christopheryamba.com/music/"
-   ]
+   "dateCreated": "2011"
   },
   {
    "@type": "MusicComposition",
