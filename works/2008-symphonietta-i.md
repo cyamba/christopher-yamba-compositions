@@ -23,3 +23,12 @@ checked: no
 Composed by me in 2008.
 
 The planet film, to the same recording: [YouTube](https://www.youtube.com/watch?v=EAzgiulxTlU).
+
+## The 2nd revision, for orchestra
+
+Composed by Christopher Yamba, 2008. Completed by Christopher Yamba together with Claude Code, 2027. Orchestrated with Claude Code.
+The first 35 bars are the Symphonietta of 2008. The rest continues it.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| The continuation, 2nd revision | 2:00 | [YouTube](https://www.youtube.com/watch?v=Jp11aLS8x2Y) | [MuseScore, the whole 2nd revision](https://musescore.com/user/37966796/scores/42771174) |
