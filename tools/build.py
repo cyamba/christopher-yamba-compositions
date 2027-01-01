@@ -50,7 +50,7 @@ def link(text, url):
 
 def compositions(works):
     out = ["# Compositions by Christopher Yamba", "",
-           "All music © Christopher Yamba. All rights reserved. I composed every work here myself. The orchestra versions from 2026 are orchestrated with Claude Code, an AI assistant. The other works are made without AI. This page is built from the files in [works/](works/), oldest first, and then those whose year is not written down yet.",
+           "All music © Christopher Yamba. All rights reserved. I composed every work here myself. The orchestra versions from 2026 are orchestrated with Claude Code, an AI assistant. Julfuga 2 and the 2nd revision of Symphonietta I are also completed with Claude Code. The other works are made without AI. This page is built from the files in [works/](works/), oldest first, and then those whose year is not written down yet.",
            "**To be added** means that I have not written it down yet. **Checked by me: not yet** means that the page was written from my old papers and published texts with help from an AI assistant, and I have not gone through it yet.", "",
            "| Year | Title | For | Length | Listen | Score |", "|---|---|---|---|---|---|"]
     out += [f"| {w['year']} | [{w['title']}]({'works/' + w['id'] + '.md' if bare(w) else '#' + w['id']}) | {w['instruments']} | {w['duration']} "
