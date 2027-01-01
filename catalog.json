@@ -1136,6 +1136,11 @@
    },
    "creditText": "© Christopher Yamba. All rights reserved.",
    "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "202817527"
+   },
    "dateCreated": "2006",
    "recordedAs": {
     "@type": "MusicRecording",
@@ -1224,8 +1229,12 @@
    "recordedAs": {
     "@type": "MusicRecording",
     "name": "Symphony No. 1 (excerpt)",
-    "url": "https://www.youtube.com/watch?v=AHnYoazJGto"
-   }
+    "url": "https://www.youtube.com/watch?v=LP0Wzfni9AI"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42757119",
+    "https://www.christopheryamba.com/music/"
+   ]
   },
   {
    "@type": "MusicComposition",
@@ -1302,6 +1311,37 @@
    },
    "dateCreated": "2007",
    "iswcCode": "T-912.279.098-1"
+  },
+  {
+   "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-unhappy-happiness.md",
+   "name": "Unhappy Happiness",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "201956150"
+   },
+   "dateCreated": "2007",
+   "iswcCode": "T-346.958.928-0",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Unhappy Happiness",
+    "url": "https://www.youtube.com/watch?v=Cz3s2BelMy0"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42757860",
+    "https://www.christopheryamba.com/music/"
+   ]
   },
   {
    "@type": "MusicComposition",
@@ -3100,26 +3140,6 @@
     "value": "4745919"
    },
    "iswcCode": "T-912.235.756-6"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/unhappy-happiness.md",
-   "name": "Unhappy Happiness",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "201956150"
-   },
-   "iswcCode": "T-346.958.928-0"
   },
   {
    "@type": "MusicComposition",
