@@ -1163,7 +1163,7 @@ Composed, played and recorded by me in 2006. At STIM it is called *Deja Vu Exper
 | Length | 6:40 |
 | Listen | [YouTube](https://www.youtube.com/watch?v=WKGx2J2OwZ8) |
 | Read more | [christopheryamba.com](https://www.christopheryamba.com/music/) |
-| STIM | Not registered yet |
+| STIM | Work number 202817527 |
 | Checked by me | not yet |
 
 Composed and played by me in 2006. For piano.

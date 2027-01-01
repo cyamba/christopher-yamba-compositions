@@ -8,7 +8,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 121 works
+## Registered: 122 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -44,6 +44,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | EPIC | [Epic](works/1994-epic.md) | 392908 | T-347.244.671-8 | 1994, Epic - Piano Konsert Foer Orkester Och Piano | Christopher Yamba |
 | EST BLUES | [EST Blues](works/est-blues.md) | 3586764 | T-912.202.801-7 | Esbjoern Svensson Blues |  |
 | ETERNAL MORNING HYMN | [Eternal Morning Hymn](works/eternal-morning-hymn.md) | 5984909 | T-912.279.110-0 |  |  |
+| EULER12 | [Euler12](works/2006-euler12.md) | 202817527 |  |  | Christopher Yamba |
 | EXPLORE AND COLLECT | [Explore and Collect](works/explore-and-collect.md) | 201956151 | T-346.955.411-4 |  | Christopher Yamba |
 | EXTERNAL PEACE | [External Peace](works/2006-external-peace.md) | 201956114 | T-346.956.193-7 |  | Christopher Yamba |
 | FANTASI FÖR FÖLJT | [Fantasi för flöjt](works/1995-fantasi-for-flojt.md) | 392926 | T-347.244.845-2 | Fantasi Foer Foeljt - 1995 | Christopher Yamba |
@@ -134,7 +135,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |
 
-## Not registered yet: 13 works
+## Not registered yet: 12 works
 
 | Composition | Year | For |
 |---|---|---|
@@ -150,4 +151,3 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | [The Path](works/1999-the-path.md) | 1999 | Band with drums, bass, electric guitar and Rhodes |
 | [Through the Smoke](works/1999-through-the-smoke.md) | 1999 | Piano and tenor saxophone |
 | [Twelve](works/1999-twelve.md) | 1999 | Piano or harpsichord |
-| [Euler12](works/2006-euler12.md) | 2006 | Piano |
