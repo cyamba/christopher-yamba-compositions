@@ -14,7 +14,7 @@ page: https://www.christopheryamba.com/music/#neptunus
 stim: registered
 stim_title: NEPTUNUS
 stim_id: 202727168
-iswc:
+iswc: T-347.430.889-5
 stim_alt: Neptunus (The Planets No. 8)
 stim_artist: Christopher Yamba
 checked: no

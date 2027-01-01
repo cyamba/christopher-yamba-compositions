@@ -14,7 +14,7 @@ page: https://www.christopheryamba.com/music/#uranus
 stim: registered
 stim_title: URANUS
 stim_id: 202727173
-iswc:
+iswc: T-347.431.174-1
 stim_alt: Uranus Resurrected
 stim_artist: Christopher Yamba
 checked: no

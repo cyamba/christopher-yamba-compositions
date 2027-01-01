@@ -14,7 +14,7 @@ page: https://www.christopheryamba.com/music/#pluto
 stim: registered
 stim_title: PLUTO
 stim_id: 202727174
-iswc:
+iswc: T-347.430.143-0
 stim_alt: Pluto (The Planets No. 9)
 stim_artist: Christopher Yamba
 checked: no

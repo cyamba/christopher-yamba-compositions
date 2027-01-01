@@ -14,7 +14,7 @@ page:
 stim: registered
 stim_title: GANYMEDES
 stim_id: 202614077
-iswc:
+iswc: T-347.345.094-7
 stim_alt:
 stim_artist: Christopher Yamba
 checked: no

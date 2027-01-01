@@ -1,14 +1,14 @@
 # STIM
 
 [STIM](https://www.stim.se/en) is the Swedish society that looks after the rights of composers. I am a member. This page matches my
-works in STIM's register, as it was on 27 December 2026, one to one with this catalogue.
+works in STIM's register, as it was on 1 January 2027, one to one with this catalogue.
 
 - **One work at STIM, one file here.** Recordings and arrangements stand inside their composition.
 - **I composed all of it myself.** One work, *King: Jupiter*, is orchestrated with Claude Code, an AI assistant. The others are made without AI.
 - The **work number** is STIM's own. The **ISWC** is the international number of a composition, like the ISBN of a book. New works get theirs later.
 - Nothing is guessed. An empty field is empty at STIM too.
 
-## Registered: 122 works
+## Registered: 125 works
 
 | Title at STIM | In this catalogue | Work number | ISWC | Alternative titles at STIM | Artist at STIM |
 |---|---|---|---|---|---|
@@ -53,7 +53,7 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | FORGOTTEN MYSTERIES | [Forgotten Mysteries](works/2007-forgotten-mysteries.md) | 201956111 | T-346.955.409-0 |  | Christopher Yamba |
 | FROM SYMPHONY NO. 1 | [Symphony No. 1 (excerpt)](works/2006-symphony-no-1.md) | 201956113 | T-346.956.915-7 |  | Christopher Yamba |
 | FUNKADELIC BEACHIOLOGY | [Funkadelic Beachiology](works/funkadelic-beachiology.md) | 3338059 | T-912.197.575-5 | Beachadelic Funkiology |  |
-| GANYMEDES | [Ganymedes](works/1990s-ganymedes.md) | 202614077 |  |  | Christopher Yamba |
+| GANYMEDES | [Ganymedes](works/1990s-ganymedes.md) | 202614077 | T-347.345.094-7 |  | Christopher Yamba |
 | GOOD NIGHTY BLUES | [Good Nighty Blues](works/good-nighty-blues.md) | 201956140 | T-346.956.917-9 |  | Christopher Yamba |
 | GOT TO | [Got To](works/got-to.md) | 201956159 | T-346.956.919-1 |  | Christopher Yamba |
 | H ADD JAZZ | [H Add Jazz](works/h-add-jazz.md) | 5984697 | T-912.279.083-4 | J-As-Z Add Adhd |  |
@@ -75,21 +75,21 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | INTO THE LIGHT | [Into the Light](works/into-the-light.md) | 5984681 | T-912.279.081-2 | As.. The Unsolved Equation Gets Solved. |  |
 | INTROSPECTIVE ARCHEOLOGY | [Introspective Archeology](works/introspective-archeology.md) | 3823613 | T-912.206.631-3 |  | Voodoo Man |
 | INVISIBLE SOUNDS | [Invisible Sounds](works/invisible-sounds.md) | 4317069 | T-002.970.025-1 | Invisible Sounds, Sounds Prelude 1 | Christopher Bawa Yamba |
-| JUPITER | [Jupiter](works/1996-jupiter.md) | 202659960 |  |  |  |
+| JUPITER | [Jupiter](works/1996-jupiter.md) | 202659960 | T-347.473.648-2 |  |  |
 | KAT SONG I | [Kat Song I](works/kat-song-i.md) | 5984797 | T-912.279.099-2 | Kat |  |
-| KING: JUPITER | [King: Jupiter](works/2026-king-jupiter.md) | 202661729 |  |  |  |
+| KING: JUPITER | [King: Jupiter](works/2026-king-jupiter.md) | 202661729 | T-347.472.699-9 |  |  |
 | LAZARUS | [Lazarus](works/2021-lazarus.md) | 203081533 |  |  |  |
 | LISTEN TO ME | [Listen to Me](works/listen-to-me.md) | 5958322 | T-912.278.116-2 |  |  |
 | LONELY DANCE | [Lonely Dance](works/lonely-dance.md) | 5958342 | T-912.278.124-2 |  |  |
 | LOST CARAVAN | [Lost Caravan](works/1998-lost-caravan.md) | 3338360 | T-912.197.616-7 |  |  |
-| MARS | [Mars](works/1996-mars.md) | 202659879 |  |  |  |
-| MERKURIUS | [Merkurius](works/1996-merkurius.md) | 202555080 |  | The Planets No 1 Merkurius | Christopher Yamba |
+| MARS | [Mars](works/1996-mars.md) | 202659879 | T-347.470.757-4 |  |  |
+| MERKURIUS | [Merkurius](works/1996-merkurius.md) | 202555080 | T-347.300.997-7 | The Planets No 1 Merkurius | Christopher Yamba |
 | MOVE ON | [Move On](works/1999-move-on.md) | 3338370 | T-002.968.159-1 |  | Modjo Sweet |
 | MR KEEP TRYIN MAN | [Mr Keep Tryin Man](works/mr-keep-tryin-man.md) | 5958376 | T-912.278.132-2 |  | Modjo Sweet |
 | MULTIDIMENSIONALL GENIUS | [Multidimensionall Genius](works/multidimensionall-genius.md) | 3338298 | T-912.197.605-4 |  | Voodoo Man |
 | NEAR DEATH EXPERIENCE | [Near Death Experience](works/near-death-experience.md) | 3338310 | T-912.197.607-6 |  | Voodoo Man |
-| NEPTUNUS | [Neptunus](works/1996-neptunus.md) | 202727168 |  | Neptunus (The Planets No. 8) | Christopher Yamba |
-| NEVER FINISHED | [Never Finished](works/1998-never-finished.md) | 202614058 |  |  | Christopher Yamba |
+| NEPTUNUS | [Neptunus](works/1996-neptunus.md) | 202727168 | T-347.430.889-5 | Neptunus (The Planets No. 8) | Christopher Yamba |
+| NEVER FINISHED | [Never Finished](works/1998-never-finished.md) | 202614058 | T-347.350.515-2 |  | Christopher Yamba |
 | NO MORE INNOCENSE | [No More Innocense](works/no-more-innocense.md) | 5984733 | T-912.279.089-0 |  |  |
 | NO WHERE TO GO AGAIN | [No Where to Go Again](works/no-where-to-go-again.md) | 5958357 | T-912.278.128-6 |  |  |
 | NOTHING BUT EXISTING | [Nothing but Existing](works/nothing-but-existing.md) | 3823623 | T-912.206.632-4 |  | Voodoo Man |
@@ -100,16 +100,17 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | PHRYGIANITY | [Phrygianity](works/phrygianity.md) | 5958315 | T-912.278.114-0 |  |  |
 | PIANO IMPROVISATION 2014-09-05 | [Piano Improvisation 2014-09-05](works/2014-piano-improvisation-09-05.md) | 201956136 | T-346.959.515-7 |  | Christopher Yamba |
 | PIANO IMPROVISATION 2014-09-09 | [Piano Improvisation 2014-09-09](works/2014-piano-improvisation-09-09.md) | 201956135 | T-346.957.319-7 |  | Christopher Yamba |
-| PLUTO | [Pluto](works/1996-pluto.md) | 202727174 |  | Pluto (The Planets No. 9) | Christopher Yamba |
+| PLUTO | [Pluto](works/1996-pluto.md) | 202727174 | T-347.430.143-0 | Pluto (The Planets No. 9) | Christopher Yamba |
 | PRELUDIUM AD REQUIEM | [Preludium ad Requiem](works/preludium-ad-requiem.md) | 201956166 | T-346.959.517-9 |  | Christopher Yamba |
 | PRIMAL | [Primal](works/primal.md) | 5997965 | T-912.279.662-7 |  |  |
 | PYTHON ISLAND | [Python Island](works/python-island.md) | 5997952 | T-912.279.659-2 | Yambaleon | Modjo Sweet |
+| QLAVIATURISTIQUE | [Qlaviaturistique](works/2008-qlaviaturistique.md) | 202817506 |  | Klaviatur 1 | Christopher Yamba |
 | RAPID EYE MOVEMENT | [Rapid Eye Movement](works/2006-rapid-eye-movement.md) | 3338244 | T-912.197.597-1 |  | Voodoo Man |
 | REBORN ONCE AGAIN | [Reborn Once Again](works/reborn-once-again.md) | 3400763 | T-912.198.955-7 |  |  |
 | REBORN ONCE AGAIN II | [Reborn Once Again II](works/reborn-once-again-ii.md) | 3400770 | T-912.198.956-8 | Second Reborn Child |  |
 | RIGHT | [Right](works/right.md) | 5984702 | T-912.279.084-5 | Left Out |  |
 | RUNNING FROM THE ANGEL | [Running from the Angel](works/running-from-the-angel.md) | 5984874 | T-912.279.107-5 | Running | Voodoo Man |
-| SATURNUS | [Saturnus](works/1996-saturnus.md) | 202614086 |  | Saturnus (The Planets No. 6) | Christopher Yamba |
+| SATURNUS | [Saturnus](works/1996-saturnus.md) | 202614086 | T-347.351.676-2 | Saturnus (The Planets No. 6) | Christopher Yamba |
 | SEA OF SUNLIGHT | [Sea of Sunlight](works/sea-of-sunlight.md) | 5958380 | T-912.278.134-4 |  |  |
 | SILENT (SOLITUDE) EUPHORIA 2007 | [Silent (Solitude) Euphoria 2007](works/2007-silent-solitude-euphoria-2007.md) | 5984791 | T-912.279.098-1 | In Your Life, Silent Euphoria 2007, Solitude |  |
 | SILENT ACCIDENTS | [Silent Accidents](works/silent-accidents.md) | 3308762 | T-912.196.323-3 | Unforseen |  |
@@ -118,19 +119,21 @@ works in STIM's register, as it was on 27 December 2026, one to one with this ca
 | SYMPHONIA V | [Symphonia V](works/symphonia-v.md) | 3308798 | T-912.196.329-9 | Tien Courage, Mon Ami! |  |
 | SYMPHONIETTA I | [Symphonietta I](works/2008-symphonietta-i.md) | 3586753 | T-912.202.800-6 |  |  |
 | TELLUS | [(Tell us,) Tellus](works/1999-tellus.md) | 5958301 | T-912.278.109-3 |  |  |
+| THE BEAUTY AND THE BEATS | [The Beauty and the Beats](works/2008-the-beauty-and-the-beats.md) | 202817465 | T-347.517.541-4 |  | Christopher Yamba |
 | THE DEJA VU CIRCLES II | [The Deja Vu Circles II](works/the-deja-vu-circles-ii.md) | 3308794 | T-912.196.328-8 |  |  |
 | THE LOVE BETWEEN CHARON AND PLUTO | [Charon](works/1998-charon.md) | 3338333 | T-912.197.610-1 | Charon |  |
-| THE YAMBA CODE | [The Yamba Code](works/the-yamba-code.md) | 202817381 |  |  |  |
+| THE YAMBA CODE | [The Yamba Code](works/the-yamba-code.md) | 202817381 | T-347.517.430-8 |  |  |
 | TIREDNESS | [Tiredness](works/2012-tiredness.md) | 201956129 | T-346.956.916-8 |  | Christopher Yamba |
 | TOMORROW I WILL BELIEVE IN TODAY | [Tomorrow I Will Believe in Today](works/tomorrow-i-will-believe-in-today.md) | 5984813 | T-912.279.102-0 | And Today I Believe In Tomorrow |  |
 | TOO_LONG | [Too Long](works/too-long.md) | 4745919 | T-912.235.756-6 | Too Long | Voodooman |
 | TWELVELINGS | [Twelvelings](works/2006-twelvelings.md) | 3338220 | T-912.197.594-8 | Twelvetone Invention Nr3 | Voodoo Man |
 | UNHAPPY HAPPINESS | [Unhappy Happiness](works/2007-unhappy-happiness.md) | 201956150 | T-346.958.928-0 |  | Christopher Yamba |
 | UPSIDE DOWN BLUES | [Upside Down Blues](works/2012-upside-down-blues.md) | 201956120 | T-346.959.512-4 |  | Christopher Yamba |
-| UR EN VÅRDRÖM | [Ur en vårdröm](works/1996-ur-en-vardrom.md) | 202785183 |  |  | Christopher Yamba |
-| URANUS | [Uranus](works/1996-uranus.md) | 202727173 |  | Uranus Resurrected | Christopher Yamba |
-| VENUS | [Venus](works/1996-venus.md) | 202555068 |  |  | Christopher Yamba |
-| VOODA | [Vooda](works/1998-vooda.md) | 202728476 |  |  |  |
+| UR EN VÅRDRÖM | [Ur en vårdröm](works/1996-ur-en-vardrom.md) | 202785183 | T-347.479.058-0 |  | Christopher Yamba |
+| URANUS | [Uranus](works/1996-uranus.md) | 202727173 | T-347.431.174-1 | Uranus Resurrected | Christopher Yamba |
+| VALENTINE | [Valentine](works/2007-valentine.md) | 202817429 |  |  | Christopher Yamba |
+| VENUS | [Venus](works/1996-venus.md) | 202555068 | T-347.301.073-6 |  | Christopher Yamba |
+| VOODA | [Vooda](works/1998-vooda.md) | 202728476 | T-347.429.208-1 |  |  |
 | VOODOOM | [Voodoom](works/voodoom.md) | 3338350 | T-912.197.613-4 | Na-Wuni |  |
 | WINGS OF FREEDOM DREAM DESERTS | [Wings of Freedom Dream Deserts](works/wings-of-freedom-dream-deserts.md) | 5984945 | T-912.279.114-4 |  |  |
 | WINTER DAY BLUES 1 | [Winter Day Blues 1](works/2012-winter-day-blues-1.md) | 201956121 | T-346.959.514-6 |  | Christopher Yamba |

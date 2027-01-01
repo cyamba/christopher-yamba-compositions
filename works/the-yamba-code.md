@@ -14,7 +14,7 @@ page:
 stim: registered
 stim_title: THE YAMBA CODE
 stim_id: 202817381
-iswc:
+iswc: T-347.517.430-8
 stim_alt:
 stim_artist:
 checked: no

@@ -14,7 +14,7 @@ page: https://www.christopheryamba.com/compositions/#ur-en-vardrom
 stim: registered
 stim_title: UR EN VÅRDRÖM
 stim_id: 202785183
-iswc:
+iswc: T-347.479.058-0
 stim_alt:
 stim_artist: Christopher Yamba
 checked: no
