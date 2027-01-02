@@ -33,7 +33,7 @@ works in STIM's register, as it was on 1 January 2027, one to one with this cata
 | CRYSTAL HARP IDEAS | [Crystal Harp Ideas](works/crystal-harp-ideas.md) | 201956149 | T-346.958.927-9 |  | Christopher Yamba |
 | DA YAMBA CODE | [Da Yamba Code](works/2006-da-yamba-code.md) | 3338232 | T-912.197.595-9 | The Da Yamba Code | Voodoo Man |
 | DAD ADDS HA | [Dad Adds Ha](works/dad-adds-ha.md) | 5984674 | T-002.969.425-4 | As Add Adhd I |  |
-| DAD HAD SAD | [Dad Had Sad](works/dad-had-sad.md) | 5984679 | T-002.969.426-5 | As Add Adhd Ii |  |
+| DAD HAD SAD | [Dad Had Sad](works/2007-dad-had-sad.md) | 5984679 | T-002.969.426-5 | As Add Adhd Ii |  |
 | DEATH WISH | [Death Wish](works/death-wish.md) | 5984880 | T-912.279.108-6 |  |  |
 | DEJA VU EXPERIMENT | [Deja Vu Circles](works/2006-deja-vu-circles.md) | 3308787 | T-912.196.327-7 | The Deja Vu Circles I |  |
 | DISTANT COLORS | [Distant Colors](works/distant-colors.md) | 201956161 | T-346.958.929-1 |  | Christopher Yamba |

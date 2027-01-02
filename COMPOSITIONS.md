@@ -53,6 +53,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 2006 | [Honesty](#2006-honesty) | Piano | 3:00 | [YouTube](https://www.youtube.com/watch?v=3t5OgeW2wVY) |  |
 | 2006 | [Symphony No. 1 (excerpt)](#2006-symphony-no-1) | Orchestra, made on a computer | 5:38 | [YouTube](https://www.youtube.com/watch?v=LP0Wzfni9AI) | [MuseScore](https://musescore.com/user/37966796/scores/42757119) |
 | 2007 | [Asadhdasa](#2007-asadhdasa) | Piano | 2:29 | [YouTube](https://www.youtube.com/watch?v=e4wzVBK4dlI) | [MuseScore](https://musescore.com/user/37966796/scores/42771033) |
+| 2007 | [Dad Had Sad](#2007-dad-had-sad) | Piano | 4:07 |  | [MuseScore](https://musescore.com/user/37966796/scores/42789702) |
 | 2007 | [Forgotten Mysteries](#2007-forgotten-mysteries) | To be added | 5:01 | [YouTube](https://www.youtube.com/watch?v=6oslZeqAU2Q) |  |
 | 2007 | [Insomnia 2007](works/2007-insomnia-2007.md) | To be added | 9:15 |  |  |
 | 2007 | [Into the Light](#2007-into-the-light) | Piano | 1:12 | [YouTube](https://www.youtube.com/watch?v=cKj-R6WXfUI) | [MuseScore](https://musescore.com/user/37966796/scores/42769050) |
@@ -85,7 +86,6 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | To be added | [Cottonfield Blues](works/cottonfield-blues.md) | To be added | 3:28 |  |  |
 | To be added | [Crystal Harp Ideas](works/crystal-harp-ideas.md) | To be added | 2:36 |  |  |
 | To be added | [Dad Adds Ha](works/dad-adds-ha.md) | To be added | 2:40 |  |  |
-| To be added | [Dad Had Sad](works/dad-had-sad.md) | To be added | 4:07 |  |  |
 | To be added | [Death Wish](works/death-wish.md) | To be added | 7:16 |  |  |
 | To be added | [Distant Colors](works/distant-colors.md) | To be added | 3:17 |  |  |
 | To be added | [Don't Forget](works/dont-forget.md) | To be added | 4:44 |  |  |
@@ -1254,6 +1254,26 @@ The score is transcribed from the original recording and is only a draft transcr
 | Checked by me | not yet |
 
 A piano improvisation that I played only once and recorded only once, in 2007. It is about palindromes. Part of "Captured Moments", my piano improvisations from 2006-2008.
+
+<a id="2007-dad-had-sad"></a>
+
+## Dad Had Sad
+
+| | |
+|---|---|
+| Year | 2007 |
+| Year is based on | my own account |
+| For | Piano |
+| Kind | Improvisation |
+| Written at | To be added |
+| Length | 4:07 |
+| Bars | 153 |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42789702) |
+| Read more | [christopheryamba.com](https://www.christopheryamba.com/music/) |
+| STIM | Work number 5984679, ISWC T-002.969.426-5 |
+| Checked by me | not yet |
+
+A piano improvisation that I played only once and recorded only once, in 2007. Part of "Captured Moments", my piano improvisations from 2006-2008.
 
 <a id="2007-forgotten-mysteries"></a>
 

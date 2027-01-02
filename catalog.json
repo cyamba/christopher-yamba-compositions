@@ -1281,6 +1281,35 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-dad-had-sad.md",
+   "name": "Dad Had Sad",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Piano",
+   "alternateName": [
+    "As Add Adhd Ii"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "STIM work number",
+    "value": "5984679"
+   },
+   "dateCreated": "2007",
+   "iswcCode": "T-002.969.426-5",
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42789702",
+    "https://www.christopheryamba.com/music/"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/2007-forgotten-mysteries.md",
    "name": "Forgotten Mysteries",
    "composer": {
@@ -2066,29 +2095,6 @@
     "value": "5984674"
    },
    "iswcCode": "T-002.969.425-4"
-  },
-  {
-   "@type": "MusicComposition",
-   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/dad-had-sad.md",
-   "name": "Dad Had Sad",
-   "composer": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "copyrightHolder": {
-    "@type": "Person",
-    "name": "Christopher Yamba"
-   },
-   "creditText": "© Christopher Yamba. All rights reserved.",
-   "alternateName": [
-    "As Add Adhd Ii"
-   ],
-   "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "STIM work number",
-    "value": "5984679"
-   },
-   "iswcCode": "T-002.969.426-5"
   },
   {
    "@type": "MusicComposition",
