@@ -9,6 +9,7 @@ All music © Christopher Yamba. All rights reserved. I composed every work here 
 | 1994 | [Guitar piece (title to be found)](#1994-guitar-piece) | Guitar |  |  |  |
 | 1995 | [Experiment nr 1, för klarinett](#1995-experiment-nr-1) | Clarinet |  |  |  |
 | 1995 | [Fantasi för flöjt](#1995-fantasi-for-flojt) | Flute | 5:30 |  |  |
+| 1995 | [Fuga Monstrum](#1995-fuga-monstrum) | Bells and strings, or strings and winds | 2:58 | [YouTube](https://www.youtube.com/watch?v=aZTx5zAtE14) | [MuseScore](https://musescore.com/user/37966796/scores/42792501) |
 | 1995 | [Julfuga 2](#1995-julfuga-2) | Violin and cello | 1:49 | [YouTube](https://www.youtube.com/watch?v=a7g53OOfqS8) | [MuseScore](https://musescore.com/user/37966796/scores/42516948) |
 | 1996 | [Ganymedes](#1990s-ganymedes) | Piano, piccolo and cello |  |  |  |
 | 1996 | [Merkurius](#1996-merkurius) | Piano | 1:32 | [YouTube](https://www.youtube.com/watch?v=4FjGE0QK_YU) | [MuseScore](https://musescore.com/user/37966796/scores/42342861) |
@@ -208,6 +209,35 @@ The title is Swedish for "Experiment No. 1, for clarinet". The handwritten and s
 | Checked by me | not yet |
 
 The title is Swedish for "Fantasy for flute". The handwritten manuscript is preserved.
+
+<a id="1995-fuga-monstrum"></a>
+
+## Fuga Monstrum
+
+| | |
+|---|---|
+| Year | 1995 |
+| Year is based on | my own account |
+| For | Bells and strings, or strings and winds |
+| Kind | Chamber |
+| Written at | To be added |
+| Length | 2:58 |
+| Bars | 83 |
+| Listen | [YouTube](https://www.youtube.com/watch?v=aZTx5zAtE14) |
+| Score | [MuseScore](https://musescore.com/user/37966796/scores/42792501) |
+| STIM | Not registered yet |
+| Checked by me | not yet |
+
+Fuga Monstrum, composed by Christopher Yamba in 1995.
+
+### Two versions
+
+Orchestrated with Claude Code (Opus 5.6). The instruments are Muse Sounds, played by MuseScore Studio.
+
+| Version | Length | Listen | Score |
+|---|---|---|---|
+| For bells, xylophone, marimba, piano and plucked strings | 2:58 | [YouTube](https://www.youtube.com/watch?v=aZTx5zAtE14) | [MuseScore](https://musescore.com/user/37966796/scores/42792501) |
+| For strings, woodwinds and brass | 2:58 | [YouTube](https://www.youtube.com/watch?v=Qvwdr3w5Hxw) | [MuseScore](https://musescore.com/user/37966796/scores/42792519) |
 
 <a id="1995-julfuga-2"></a>
 
