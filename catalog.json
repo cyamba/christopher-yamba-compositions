@@ -101,6 +101,30 @@
   },
   {
    "@type": "MusicComposition",
+   "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1995-fuga-monstrum.md",
+   "name": "Fuga Monstrum",
+   "composer": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "copyrightHolder": {
+    "@type": "Person",
+    "name": "Christopher Yamba"
+   },
+   "creditText": "© Christopher Yamba. All rights reserved.",
+   "description": "For Bells and strings, or strings and winds",
+   "dateCreated": "1995",
+   "recordedAs": {
+    "@type": "MusicRecording",
+    "name": "Fuga Monstrum",
+    "url": "https://www.youtube.com/watch?v=aZTx5zAtE14"
+   },
+   "subjectOf": [
+    "https://musescore.com/user/37966796/scores/42792501"
+   ]
+  },
+  {
+   "@type": "MusicComposition",
    "@id": "https://github.com/cyamba/christopher-yamba-compositions/blob/main/works/1995-julfuga-2.md",
    "name": "Julfuga 2",
    "composer": {
